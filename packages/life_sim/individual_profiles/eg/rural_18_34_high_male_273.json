@@ -1,0 +1,43 @@
+{
+  "full_name": "Karim Abdel-Aziz Al-Shawy",
+  "sub_location": "Ezbet Al-Bakr, Girga district, Sohag Governorate",
+  "occupation_detail": "Agricultural land steward and informal produce trader; manages 45 feddan of family-owned cotton and maize holdings; sells surplus harvests directly to regional wholesale markets and small retailers in Girga town; no formal employment contract, income entirely from crop cycles and occasional resale margins",
+  "monthly_net_income_usd": 1050,
+  "household_detail": "Wife (Amira, 29, housewife); four children ages 3, 6, 9, and 12; wife's elderly mother (Umm Amira, 68, lives with household); extended family compound shares water well and threshing equipment with brother's household",
+  "personal_facts": [
+    "Completed secondary education at Al-Azhar Institute in Sohag before marriage at age 22; wife is semi-literate and manages household budget and children's schooling expenses",
+    "Does not own a personal mobile phone but borrows brother's phone to check cotton futures prices via SMS alerts from agricultural cooperative; relies on face-to-face negotiation with traders at the weekly Girga market",
+    "Recently invested 8,000 EGP (~$250 USD equivalent) in a small diesel-powered irrigation pump after the family well's traditional shaduf mechanism failed during last summer's drought; this single expense consumed three months of surplus savings",
+    "Worries intensely about his youngest child's recurring respiratory infections, which he attributes to dust and agricultural chemical exposure; has considered relocating to Cairo for better healthcare access but fears losing control of the family land to tenant farmers",
+    "Is the eldest son and primary custodian of father's land legacy; brothers defer major agricultural decisions to him, making him the de facto patriarch despite his age; this responsibility brings both pride and constant financial pressure"
+  ],
+  "financial_history_note": "In 2021, Karim took a 15,000 EGP informal loan from a local moneylender (at 8% monthly interest) to fund emergency repairs on the cotton harvest equipment; he repaid it within eight months from crop sales, but the experience left him deeply cautious about formal bank borrowing and convinced him to build a cash buffer in a hidden household safe rather than trust the banking system.",
+  "disposition": "cautious",
+  "disposition_reason": "Years of managing climate risk, commodity price volatility, and family dependence on a single income source have made Karim perpetually vigilant about downside scenarios and resistant to rapid change.",
+  "political_orientation": "conservative",
+  "gender_role_orientation": "moderate_traditional",
+  "religiosity": "observant",
+  "employment_sector": "self_employed",
+  "ethnic_background": "Arab Egyptian, Upper Egyptian (Sa'idi)",
+  "inflation_impact_note": "The tripling of diesel fuel prices since 2022 has forced Karim to reduce irrigation frequency by 30%, threatening maize yields; simultaneously, fertilizer costs have risen 40%, compressing his per-feddan profit margins by an estimated 18% despite stable crop prices.",
+  "resilience_note": "His extended family's shared agricultural infrastructure (well, threshing equipment, grain storage) buffers individual crop failures; additionally, his wife's mother's modest pension (150 EGP/month) covers basic food staples, creating a small but reliable household safety net during lean months.",
+  "risk_tolerance": "low",
+  "debt_attitude": "averse",
+  "brand_loyalty_vs_price": "strong_price_sensitivity",
+  "tech_adoption_tier": "late_adopter",
+  "entertainment_preferences": {
+    "sports": [
+      "Al-Ahly SC (Egyptian football/soccer)",
+      "Wrestling matches broadcast on satellite TV during Ramadan"
+    ],
+    "music_genres": [
+      "Sha'abi (working-class popular music)",
+      "Quranic recitation and Quran memorization radio broadcasts"
+    ],
+    "favorite_artists": [
+      "Ahmed Adaweyya (classic sha'abi)",
+      "Abdul Basit Abdul Samad (Quranic reciter)"
+    ],
+    "media_habits": "Watches satellite TV (Nile TV and private channels) in the evenings after fieldwork; listens to FM radio during long market trips; consumes occasional Facebook content via borrowed smartphone but distrusts online commerce and news from digital sources"
+  }
+}

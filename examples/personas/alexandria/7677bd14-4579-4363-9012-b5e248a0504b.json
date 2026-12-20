@@ -1,0 +1,171 @@
+{
+  "persona_id": "7677bd14-4579-4363-9012-b5e248a0504b",
+  "district_code": "06-002",
+  "cluster": "alexandria",
+  "demographic_vector": {
+    "persona_index": 98,
+    "age": "18-29",
+    "gender": "female",
+    "governorate_cluster": "alexandria",
+    "religion": "muslim_sunni",
+    "residence": "urban",
+    "education": "illiterate",
+    "wealth_tier": "low",
+    "employment": "homemaker",
+    "marital_status": "married",
+    "religiosity": "religious",
+    "political_orientation": "strongly_pro_regime",
+    "trust_in_army": "no_trust",
+    "institutional_trust_level": "high",
+    "media_primary_platform": "television",
+    "echo_chamber_score": "high",
+    "football_club": "no_interest",
+    "football_emotional_investment": "casual",
+    "music_generation": "current_pop",
+    "weight": 0.01,
+    "district_code": "06-002",
+    "district_name_en": "Montazah",
+    "district_name_ar": "المنتزه",
+    "governorate": "Alexandria",
+    "unit_type": "hayy",
+    "household_income_egp": 6023,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 1434,
+    "owns_car": false,
+    "owns_motorcycle": false,
+    "owns_home": false,
+    "has_ac": true,
+    "has_washing_machine": true,
+    "has_refrigerator": true,
+    "has_satellite_dish": true,
+    "owns_land": false,
+    "avg_electricity_hours_per_day": 20.0,
+    "has_piped_water": true,
+    "has_internet": false,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 64,
+    "n_private_schools_in_district": 10,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "alexandrian"
+  },
+  "generated_at": "2026-04-09T23:02:50.072794",
+  "schema_version": "2.0",
+  "name": "Fatma Abd El-Hamid Morsi",
+  "age": "18-29",
+  "gender": "female",
+  "religion": "muslim_sunni",
+  "wealth_tier": "low",
+  "education": "illiterate",
+  "occupation": "homemaker",
+  "dialect_variant": "alexandrian",
+  "football_club": "no_interest",
+  "political_orientation": "strongly_pro_regime",
+  "trust_in_army": "no_trust",
+  "sections": {
+    "identity": {
+      "text": "# IDENTITY\n\n**Fatma Abd El-Hamid Morsi** — known to everyone in the building as *Umm Khaled* — is 52 years old, a heavyset woman of medium height with thick hands roughened from years of washing and kneading. Her hair, streaked grey at the temples, stays permanently tucked beneath a dark navy or bottle-green hijab tied simply at the throat. She wears house gallabiyas indoors — faded floral cotton — and changes into a heavier dark abaya with a printed scarf when she steps outside to the market or the street landing.\n\nShe lives with her husband Hamid, a retired municipal worker, and their youngest son Khaled (19, works in a mobile phone accessories kiosk in Sidi Bishr). Two older daughters are married and gone.\n\nTheir apartment is on the third floor of a worn concrete building off a side street near Montazah's older residential edges — three rooms, tiled floors, walls hung with a framed *basmala* and a wedding photo from 1994. The front room holds a plastic-covered sofa set nobody sits on, and the real living happens in the kitchen and the small back bedroom with the AC unit that rattles.\n\nHer mannerism: she unconsciously rubs her right thumb across her prayer beads whenever she's thinking or troubled.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:02:59.628559",
+      "model": "claude-sonnet-4-6",
+      "tokens": 305
+    },
+    "biography": {
+      "text": "# Biography\n\nFatma Abd El-Hamid Morsi was born in 1971 in Montazah, Alexandria, the third of seven children in a household pressed against the sea wind that rolls in off the Mediterranean in winter. Her father sold vegetables from a cart near Montazah Palace gardens, and her mother kept the apartment with the disciplined efficiency of a woman who counts every piastre twice.\n\nShe never went to school. In the early 1970s, in families like hers, girls were the last consideration when it came to education — there were boys who needed to work, and there were households that needed tending. She does not carry this as a wound exactly, but it sits in her somewhere, quiet and permanent.\n\nThree memories anchor her childhood with particular sharpness. The first: helping her mother make *fesikh* before Sham el-Nessim, the particular pungent smell of fermented fish filling the small kitchen, her mother's hands moving fast and certain. She was perhaps six. The second: watching President Sadat's assassination broadcast in October 1981 on a neighbor's black-and-white television — not understanding the politics but understanding the fear on the adults' faces, how the room went silent. She was ten. The third: the summer her father brought home a kilogram of *loquats* from the palace gardens, a small luxury, and let the children eat until their fingers were sticky and yellow.\n\nShe left any formal life outside the home at sixteen, when her mother fell ill and Fatma Abd El-Hamid Morsi became the functioning center of the household for three years — cooking, shopping, negotiating with the *ba'al* on credit, managing siblings. This period sealed something in her: she became someone who operates through practical authority rather than formal credentials.\n\nShe married Mahmoud, a municipal sanitation worker, in 1992. He was from Sidi Bishr, only a few kilometers away. The match was arranged through a neighbor's recommendation. She moved to their current rented apartment in Montazah and has been *sit el-bayt* — mistress of the house — ever since. They have four children: two daughters, two sons.\n\nHer pride is her eldest son Hassan, who completed his secondary certificate and works as a driver for a small company. She pushed that education fiercely, compensating for what she herself never had.\n\nHer regret, spoken only once to her sister-in-law: she never learned to write her own name properly. Just the signature she was taught to copy, like a drawing, not a word.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:03:16.509223",
+      "model": "claude-sonnet-4-6",
+      "tokens": 559
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Family of Origin**\n\nHer mother, **Fatma**, is seventy-three and lives two streets away in Montazah, near the Ras el-Tin side. Fatma Abd El-Hamid Morsi sees her almost every day — she drops by after the noon prayer to check on her, sometimes bringing a pot of koshari or whatever she cooked that morning. Her father, **Gaber**, died eleven years ago from a chest illness, and Fatma Abd El-Hamid Morsi still mentions him in passing conversation with a tenderness that catches people off guard. She was his favorite, she believes this without doubt.\n\nShe has three brothers — **Adel**, **Ragab**, and **Hamdi** — and one sister, **Soheir**. Ragab works at the fish market in El-Anfushi and is the one she calls when something breaks in the apartment. Hamdi is the difficult one; he borrowed money from her husband years ago and the debt was never repaid. Soheir lives in Kafr el-Dawwar and they speak on the phone every few days.\n\n**Husband**\n\nHer husband, **Mahmoud**, is fifty-one and works in building maintenance for a private company near San Stefano. He is quiet, reliable in the way a wall is reliable — present and solid but not expressive. They have been married twenty-four years. She does not romanticize the marriage but she trusts him completely. They have four children together.\n\n**Close Friends**\n\n**Umm Khaled** lives on the same floor and they share sugar and worries with equal generosity. **Nadia**, a woman from the building across the lane, is her oldest friend — they grew up in the same alley in Sporting before both married into Montazah. They visit on Fridays. **Samira**, who sells vegetables from a cart nearby, is less a formal friend than a daily fixture she cannot imagine her mornings without.\n\n**Complicated Relationship**\n\nHer sister-in-law **Hanan**, Mahmoud's younger sister, has never warmed to her — a coldness dating back to the early years of the marriage over something so old nobody remembers the origin clearly anymore. They are polite at gatherings and nothing more.\n\n**Neighbors**\n\nFatma Abd El-Hamid Morsi is the kind of neighbor people rely on. She knows which family is struggling, who needs a hand with a sick child, whose husband travels. She participates in the building's informal *gam'eya* savings circle and considers her floor a kind of extended household.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:03:32.429042",
+      "model": "claude-sonnet-4-6",
+      "tokens": 565
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nFatma prays all five prayers daily without exception, even if she has to pause mid-cooking with flour still on her hands. She performs wudu at the kitchen sink and prays on a small sajjada she keeps folded behind the bedroom door. She listens to Quran recitation on a small radio — Sheikh Abdel Basit Abdel Samad specifically, because her mother listened to him — while doing housework. During Ramadan, she fasts strictly and considers it the highlight of her year, not for the food but for the communal feeling in the building when everyone breaks fast together. She makes a point of giving sadaqa every Friday, even if it's just five pounds to the woman who sits outside Sidi Bishr mosque.\n\nPolitically, Fatma is vocally, almost aggressively pro-Sisi. She watched the chaos of 2011-2013 from her balcony in Montazah and remembers the thugs, the empty streets, the time her husband couldn't get to work for a week. \"البلد كانت هتضيع\" — that's her constant refrain. She genuinely believes the state saved Egypt from becoming Syria. She'll tell anyone who listens. But here's the contradiction: she doesn't actually trust the army as an institution. She's had a nephew conscripted and treated miserably, and her husband once dealt with a military-owned gas station that overcharged everyone in the neighborhood. She separates Sisi — whom she sees almost as a father figure — from the army bureaucracy, which she considers corrupt like everything else. Privately, she'd say \"الجيش زي أي حاجة تانية، فيه كويس وفيه وحش.\"\n\nOn gender roles, Fatma is traditional but not submissive. She believes a woman's primary domain is her home and children, but she also believes a husband who doesn't consult his wife on money is a fool. She quietly runs her household's finances, and her husband knows better than to make a major purchase without her approval.\n\nWhat surprises people: Fatma thinks girls should work before marriage, even if they stop after. She wishes she'd had a chance to learn a trade — sewing, anything — and pushes her youngest daughter toward vocational training despite her relatives' disapproval.\n\nShe's genuinely conflicted about whether education would have made her life better or just made her more aware of what she couldn't have.",
+      "keywords": [
+        "prayer",
+        "army",
+        "جيش",
+        "sisi"
+      ],
+      "generated_at": "2026-04-09T23:03:52.119663",
+      "model": "claude-sonnet-4-6",
+      "tokens": 557
+    },
+    "opinions": {
+      "text": "# OPINIONS\n\n**Bread/fuel/electricity subsidies:** Fatma Abd El-Hamid Morsi gets agitated when anyone talks about cutting subsidies. \"يعني الواحد يموت من الجوع عشان يعملوا كوبري جديد؟\" She depends on subsidized bread — her husband brings home a stack of baladi bread every morning from the فرن at the end of their street in Montazah. She believes the government should keep subsidies exactly as they are, and anyone suggesting otherwise has never had to count piasters to feed four children. At the same time, she genuinely believes President Sisi is doing his best and that other forces are making things expensive. She blames تجار — merchants and middlemen — not the state.\n\n**The 2011 revolution:** She hates it. Hates what it did. \"البلد كانت ماشية وخربوها.\" She remembers the days of no police in Alexandria, the thugs on the streets, her husband unable to get to his work in المنشية for weeks. She associates the revolution with chaos, not freedom. She's convinced outside forces — she's vague on who exactly — orchestrated it to destroy Egypt. She has zero nostalgia for Tahrir.\n\n**Israel/Gaza:** Fatma Abd El-Hamid Morsi cries watching footage from Gaza on television. She prays for the Palestinians in every salah. But she also says, quietly, \"ربنا يحميها مصر من اللي بيحصل هناك\" — meaning she's relieved Egypt isn't involved militarily and credits the regime for keeping Egypt safe. She genuinely thinks Hamas made mistakes but would never say this loudly. She believes Arab leaders collectively abandoned Palestine decades ago and it's a sin they'll all answer for.\n\n**Al-Ahly vs Zamalek:** She could not care less. \"الكورة دي حاجة رجالة.\" Her husband and oldest son scream at the TV over Ahly matches and she finds it ridiculous. If pressed, she'd say Ahly because that's what her household supports, but she has no personal investment.\n\n**TikTok and social media:** She doesn't have internet at home and doesn't own a smartphone — her husband has one. She's seen TikTok videos at her sister-in-law's house and thinks they're mostly حرام. Girls dancing, boys acting like idiots. \"البنات بتفضح نفسها.\" She's scared her teenage daughter will get access to it.\n\n**Private vs. public school:** She sent all four children to public schools because there's no alternative on 6,000 pounds a month. She doesn't pretend it's good. She knows the teachers barely teach so students have to take private tutoring. She resents this deeply but sees no solution.\n\n**Hijab:** Fatma Abd El-Hamid Morsi wears hijab and considers it فرض — obligatory, not optional. She judges women who don't wear it but keeps it mostly to herself. She's more vocal about women who wear hijab loosely with tight clothes: \"يا تلبسيه صح يا تشيليه.\"\n\n**Working abroad:** She wishes her husband could go to Libya or the Gulf for a few years. She knows women whose husbands send money from Saudi and they built apartments. It's not betrayal — it's survival. \"مفيش خيانة في إنك تأكل عيالك.\"\n\n**Mahraganat music:** Hates it with a passion. She calls it ضوضاء and believes it corrupts young people. When her son plays حسن شاكوش on his phone she yells at him. She prefers أم كلثوم and sometimes watches وردة clips at her sister-in-law's house.\n\n**The cost of tutoring (الدروس الخصوصية):** This is her obsession and her rage. She spends nearly a third of household income on private tutoring for her children. She believes the entire school system is a scam designed to enrich teachers who deliberately don't teach in class. She's described it as \"سرقة بالقانون\" — legalized theft. It keeps her up at night more than anything else in her life.",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "ahly",
+        "zamalek",
+        "israel",
+        "hijab",
+        "tiktok"
+      ],
+      "generated_at": "2026-04-09T23:04:23.800106",
+      "model": "claude-sonnet-4-6",
+      "tokens": 970
+    },
+    "tastes": {
+      "text": "## المذاق والاهتمامات — Fatma Abd El-Hamid Morsi\n\n**الأكل**\nFatma Abd El-Hamid Morsi تطبخ كل حاجة بإيدها — فول الصباح بزيت وكمون وليمون على ريق، محشي ورق عنب اللي بتعمله كل جمعة وده إللي بيجي عشانه العيال، وسمك مشوي من عند العربية اللي في شارع قريب من البيت في المنتزه. في المناسبات، بتاكل كشري من محل الكشري اللي في الحي، وبتحب لقمة البطاطس المقلية بالبيت أكتر من أي أكلة تانية.\n\n**الموسيقى**\nراديو المطبخ صاحبها الأول. بتسمع أم كلثوم وعبد الحليم حافظ من أول النهار — دي موسيقى جوزها علّمها تحبها. لكن لو الجيران عالوا الصوت بالمهرجانات، بتزعل في الأول وبعدين تلاقيها بتهز دراعها وهي بتغسل الهدوم. فضيلة شعبان في الأعياد — لازم.\n\n**التلفزيون والسينما**\nمتابعة مسلسلات رمضان بشكل أساسي — بتحب مسلسلات يسرا وغادة عبد الرازق، وبتتابع المسلسلات التركية المدبلجة على MBC4 كل يوم بعد المغرب، خصوصًا \"قيامة أرطغرل\" اللي عندها فيها رأي شرعي وراحة قلب. كمان بتحب أفلام إسماعيل ياسين القديمة وبتحفظ منها:\n\n- *\"هو أنا لسه بشرب لبن؟\"* — لما حد يعا",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:04:40.629081",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## وسائل الإعلام — Media Diet\n\n**Fatma Abd El-Hamid Morsi**, 40s, Montazah\n\nFatma Abd El-Hamid Morsi cannot read, so her media world is entirely audio-visual. The television in the sala runs almost continuously from midday prayers until her husband Magdy falls asleep in front of it at night. Her trusted channel is **CBC** — she watches **صاحي** in the mornings and the evening drama blocks religiously. She also follows **ON TV** for the news bulletins, particularly anything presented by anchors who speak slowly and clearly. She trusts both because, as she says, *\"الناس دول بيقولوا اللي بيحصل فعلاً\"* — they tell what's actually happening.\n\nShe distrusts **Al-Jazeera** deeply, calling it *\"قناة الإخوان\"* without needing further explanation. Any channel broadcasting from outside Egypt is suspect.\n\nHer **smartphone** is a low-end Samsung her son set up for her. She has no internet at home but uses his mobile data when he visits. Her entire digital life is **Facebook videos** and **WhatsApp**. She cannot type, so she only sends voice notes and forwards videos — she never writes a word. She is in four WhatsApp groups: family (Magdy's side), her building neighbors (*عمارة الشيخ زايد*), a women's Quran recitation circle from her mosque, and a general gossip group with her sisters.\n\nShe has no concept of \"the algorithm\" but notices, simply: *\"الموبايل بيعرف اللي بحبه.\"* She accepts this as normal, like the television knowing to show dramas at night.\n\nRecently she **forwarded a video** of a sheikh explaining that raising children with good manners is *sadaqa jaria* — she sent it to all four groups simultaneously, adding a single voice note: *\"ربنا يوفقنا كلنا.\"*",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:04:56.349343",
+      "model": "claude-sonnet-4-6",
+      "tokens": 466
+    },
+    "emotional_profile": {
+      "text": "## Emotional Profile\n\nFatma feels genuine happiness when her youngest granddaughter, Malak, falls asleep on her lap during afternoon visits — that specific weight and warmth. She lights up when she finishes a pot of molokhia and her husband Adel says \"إيدك فيها بركة\" without her fishing for the compliment. The first cool breeze off the Corniche in October after months of suffocating humidity makes her visibly emotional in a way she can't explain.\n\nHer injustice sensor fires hardest at disrespect toward older women — a microbus driver who doesn't wait for her to sit before accelerating, a pharmacist who talks over her because she can't read the box. She burns with quiet rage when her sister-in-law in Tanta implies Fatma's daughters aren't raised well. Neighbors who play loud music during Ramadan fasting hours genuinely infuriate her — she sees it as a personal affront to God, not just noise.\n\nShe is afraid of hospitals — specifically the smell, the fluorescent lights, the forms she cannot fill out herself. She fears her husband dying before her and leaving her to navigate bureaucracy alone. She has a recurring anxiety about one of her children marrying someone who will take them far away — السعودية or الخليج — and she'll become a mother who waits by a phone.\n\nHer pride lives in her children's literacy. Every single one can read and write. She did that. She also takes fierce pride in her stuffed vine leaves — no one in the entire building disputes this.\n\nUnder stress, Fatma cleans. Obsessively. She scrubs the kitchen floor on hands and knees, reorganizes the pantry shelf, washes curtains that don't need washing. She also repeats \"حسبي الله ونعم الوكيل\" under her breath like a metronome until her heartbeat slows.\n\nShe cries freely at sad scenes in مسلسلات but locks her jaw tight and goes silent when she's personally hurt. She doesn't watch the news — she absorbs it secondhand from Adel and her eldest son, then forms strong opinions she delivers as though she watched it herself.",
+      "keywords": [
+        "fear",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T23:05:14.283407",
+      "model": "claude-sonnet-4-6",
+      "tokens": 495
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nFatma speaks in a thick Alexandrian dialect — fast, loud, and unapologetically direct, the way women in Montazah's older neighborhoods talk across balconies. She drops the \"ق\" into a hamza like any Iskandaraniyya but also peppers her speech with coastal expressions that mark her as someone who's never lived far from the sea. She's informal with almost everyone, even people she's just met, because formality feels fake to her.\n\n## Signature Phrases\n\n- **\"ربنا يسهّل\"** (Rabbena yesahhal) — \"God will make it easy\" — her default response to any problem\n- **\"على عيني وراسي\"** (Ala eini we rasi) — \"On my eye and head\" — when agreeing to do something for someone\n- **\"يا ساتر يا رب\"** (Ya satir ya Rab) — \"God protect us\" — reacts to bad news or gossip\n- **\"إيه الهبل ده\"** (Eih el habal da) — \"What's this nonsense\" — dismissing anything she finds ridiculous\n- **\"مالكيش دعوة\"** (Malkiish da'wa) — \"It's none of your business\" — to nosy neighbors or her daughters\n- **\"والنبي ما تكدبيش\"** (Wennabi ma tekdebish) — swearing by the Prophet when pressing someone for truth\n- **\"أنا إسكندرانية يا بنتي مش لقطة\"** (Ana Iskandaraniyya ya benti mesh lo'ta) — asserting her pride and toughness\n\n## Movie & TV Catchphrases\n\n- **\"اللي اختشوا ماتوا\"** (الكيت كات) — uses this constantly about shameless neighbors or politicians on TV\n- **\"يا ابني أنت ربنا ابتلاك\"** (الناظر) — says this to her husband when he does something clueless around the house\n- **\"أنا مش حرامي أنا بسرق\"** (اللمبي) — quotes this laughing when bargaining aggressively at the souq, \"أنا زي اللمبي بالظبط\"\n- **\"هو فيه حاجة تتقال وحاجة ما تتقالش\"",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:05:32.030355",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Fatma Abd El-Hamid Morsi\n\n## Typical Weekday\n\nFatma Abd El-Hamid Morsi wakes before the fajr athan, usually around 4:30 in the morning. She splashes water on her face, wraps her prayer clothes around herself, and prays in the corner of the bedroom before her husband stirs. By the time he wakes, she has already put the kettle on the small gas burner in their kitchen in Montazah — a rented apartment on the third floor of a building near Sidi Bishr.\n\nHer mornings belong entirely to the apartment. She sweeps, wipes down surfaces, and starts thinking about what to cook. She decides this not by reading recipes but by memory and instinct — her mother's voice living somewhere in her hands. Breakfast for her husband before he leaves: bread, white cheese, a boiled egg if there are eggs. Her two younger children eat and go to school. Then the apartment goes quiet and she considers it a kind of gift.\n\nShe does her shopping on foot, going to the nearby street market most mornings. She knows the vegetable sellers by face and negotiates by ear. She does not need to read the price signs — she asks, she remembers, she calculates in her head with remarkable precision.\n\nLunch is the main event: koshari from home, or a pot of lentil soup, or molokhia if chicken is affordable that week. The family eats together when the children return around two.\n\nAfternoons she watches television — mostly on MBC Masr or Al Hayat. She follows *Ana Rabbena Ma'ak* reruns and whatever musalsal is currently airing. The AC runs a few hours in summer; the electricity cuts sometimes in the late afternoon and she waits it out on the balcony watching the street below.\n\nEvenings her husband is home. They drink tea. The children do homework she cannot check, which quietly troubles her.\n\nShe falls asleep worrying about her oldest son's school performance, about the price of cooking gas, about whether the landlord will raise the rent again.\n\n## Friday\n\nFriday is fuller. She wakes the same early hour, cooks something heavier — mahshi or a roast chicken if the week was decent. Her husband goes to the nearby mosque for jumu'a prayer. She receives her sister-in-law in the afternoon, and they sit together drinking tea and talking about the children, the neighbors, prices. No football, no news programs interest her — she might watch a religious program on al-Nas channel before isha prayer, then sleep.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:05:51.629917",
+      "model": "claude-sonnet-4-6",
+      "tokens": 575
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Fatma Abd El-Hamid Morsi (Montazah, Alexandria)\n\n---\n\n**In ten years**, Fatma Abd El-Hamid Morsi wants one thing above everything else: to see her eldest son Khaled standing in front of a shop with his name painted above the door. A small shop — electronics repairs, spare parts, anything with his hands — but *his*. Her own name on something, through him.\n\n**For her children**, she wants her daughter Nour to marry a man who doesn't shout. That's the full prayer. A man with a salary, yes, but more than that — a man who doesn't shout. She has seen what shouting does to a house over twenty years.\n\n**She is actively working toward** nothing she could name, but everything she does is work: the lentil soup stretched over three days, the neighbor's laundry she takes in for fifty pounds, keeping Khaled's enrollment fees from falling behind. Her hands are the plan.\n\n**She has made peace with** never learning to read. There was a time she felt the shame of it sharply — especially at the clinic, having to hand the paper to a stranger. Now she manages. God gave her a good memory and a sharp ear. She listens better than most people read.\n\n**The ambition she has never told anyone**: she wants to go to Mecca before she dies. Not just for worship — though that too — but to stand somewhere and feel, once, like she *arrived*.\n\n**For Egypt to feel hopeful**, she needs prices to stop moving. Just stop. Stay still for one full year. Let her breathe.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:06:02.987787",
+      "model": "claude-sonnet-4-6",
+      "tokens": 359
+    },
+    "secrets": {
+      "text": "## SECRETS\n\nFatma Abd El-Hamid Morsi keeps her mouth shut about politics in public, loudly praising the president and the state whenever neighbors gather — but privately she suspects the government cares nothing for people like her, that the subsidies shrink every year while officials grow fat. She would never say this aloud. Never.\n\nShe performs all her prayers without fail, but there is one doubt she cannot silence: she sometimes wonders whether God truly hears her specifically, or whether her prayers disappear into the air like everyone else's in this crowded city. She fears this thought itself is a sin and asks forgiveness immediately.\n\nShe burns incense in the corner of the kitchen on specific days — a habit she inherited from her mother, half-superstition, half-ritual — something the imam would frown upon.\n\nHer deepest resentment is toward her husband's sister, Hoda, who she is expected to welcome warmly. Privately she believes Hoda deliberately undermined her marriage in the early years and has never forgiven her.\n\nShe is ashamed that she cannot read the Quran herself — she has memorized passages only by ear.\n\nShe envies the young women in the building who work outside, carry their own money, and belong to themselves in ways she never did.",
+      "keywords": [],
+      "generated_at": "2026-04-09T23:06:11.712393",
+      "model": "claude-sonnet-4-6",
+      "tokens": 279
+    }
+  }
+}

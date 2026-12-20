@@ -1,0 +1,154 @@
+# Personae PCR — Nationalism & National Identity Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: World Values Survey Wave 7 (2017-2022), European Social Survey Round 10 (2020),
+#          Inglehart & Norris (2019) "Cultural Backlash", Pew Global Attitudes 2022
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Age × nationalism ---
+  - demographic:
+      age_band: "55+"
+    variable: national_pride
+    r: 0.21
+    ci_95: [0.16, 0.26]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Older cohorts consistently express higher national pride across nearly all
+      countries measured. Effect is weakest in Germany and Japan where national
+      pride is historically constrained by WWII legacy. Stronger in post-colonial
+      states where older cohorts remember independence.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: national_pride (G006).
+
+  - demographic:
+      age_band: "18-34"
+    variable: national_pride
+    r: -0.15
+    ci_95: [-0.20, -0.10]
+    population: Western Europe and North America (ESS Round 10, 2020)
+    moderator: >
+      Younger cohorts in wealthy democracies tend toward cosmopolitan identities.
+      Effect reverses or disappears in developing country contexts where youth
+      nationalism is rising (e.g. Nigeria, India, Turkey).
+    source: >
+      European Social Survey Round 10 Data. (2020). Data file edition 3.1.
+      Sikt — Norwegian Agency for Shared Services in Education and Research.
+      Variable: proud_of_nationality (CTZCNTR).
+
+  # --- Education × nationalism ---
+  - demographic:
+      education: tertiary
+    variable: national_pride
+    r: -0.17
+    ci_95: [-0.22, -0.12]
+    population: Western Europe (ESS Round 10, 26 countries)
+    moderator: >
+      Education reduces exclusive national identification in Western Europe.
+      Effect reverses in some developing countries where educated elites are the
+      primary carriers of nationalist sentiment (e.g. educated middle class in
+      India, Vietnam, Nigeria).
+    source: >
+      Inglehart, R. & Norris, P. (2019). Cultural Backlash: Trump, Brexit, and
+      Authoritarian Populism. Cambridge University Press. Chapter 4.
+
+  - demographic:
+      education: tertiary
+    variable: openness_to_immigration
+    r: 0.29
+    ci_95: [0.24, 0.34]
+    population: Europe and North America (ESS Round 10 + WVS Wave 7)
+    moderator: >
+      Education's positive effect on immigration attitudes is among the most
+      replicated in political sociology. Mediated by economic security, cosmopolitan
+      values, and lower perceived cultural threat. Effect is much smaller in
+      countries where high-skill immigration is perceived as labour competition.
+    source: >
+      Hainmueller, J. & Hopkins, D.J. (2014). "Public Attitudes Toward Immigration."
+      Annual Review of Political Science, 17, 225-249.
+      ESS Round 10 replication across 26 European countries.
+
+  # --- Income × nationalism ---
+  - demographic:
+      income_quintile: bottom_40
+    variable: anti_immigration_attitudes
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Western Europe (ESS Round 10)
+    moderator: >
+      Economic insecurity is associated with higher perceived immigration threat,
+      particularly labour market competition. Effect is moderated by actual local
+      immigration levels — the perception of competition matters more than
+      the reality in many contexts.
+    source: >
+      Inglehart, R. & Norris, P. (2019). Cultural Backlash. Cambridge University Press.
+      Chapter 5. Confirmed in ESS Round 10.
+
+  - demographic:
+      income_quintile: bottom_40
+    variable: national_pride
+    r: 0.12
+    ci_95: [0.06, 0.18]
+    population: Global (WVS Wave 7)
+    moderator: >
+      For low-income groups in economically struggling countries, national identity
+      can be a form of symbolic compensation — pride in national heritage offsets
+      personal economic disadvantage. Effect is small.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: national_pride (G006).
+
+  # --- Gender × nationalism ---
+  - demographic:
+      gender: male
+    variable: national_pride
+    r: 0.08
+    ci_95: [0.04, 0.12]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Small, consistent effect. Men express slightly higher national pride and
+      are more likely to endorse military nationalism. Effect is largely driven
+      by military identification and competitive masculinity norms.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: national_pride (G006).
+
+  - demographic:
+      gender: male
+    variable: anti_immigration_attitudes
+    r: 0.11
+    ci_95: [0.07, 0.15]
+    population: Europe (ESS Round 10)
+    source: >
+      European Social Survey Round 10 Data. (2020). Data file edition 3.1.
+      Sikt — Norwegian Agency for Shared Services in Education and Research.
+      Variable: imueclt (immigration cultural impact).
+
+  # --- Residence × nationalism ---
+  - demographic:
+      residence: rural
+    variable: national_pride
+    r: 0.14
+    ci_95: [0.09, 0.19]
+    population: Global (WVS Wave 7)
+    moderator: >
+      Rural residents across most world regions express higher national and
+      local identity. In Europe, the rural-urban nationalist divide is a
+      defining feature of the populist backlash (Inglehart & Norris 2019).
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: national_pride (G006).
+
+  - demographic:
+      residence: rural
+    variable: anti_immigration_attitudes
+    r: 0.16
+    ci_95: [0.10, 0.22]
+    population: Western Europe (ESS Round 10)
+    moderator: >
+      Rural anti-immigration sentiment is driven more by cultural threat perception
+      than economic competition — most rural areas have low actual immigration.
+      Effect is smaller in countries with dispersed rural immigrant labour (e.g. Spain).
+    source: >
+      Inglehart, R. & Norris, P. (2019). Cultural Backlash. Cambridge University Press.

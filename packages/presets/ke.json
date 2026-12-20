@@ -1,0 +1,96 @@
+{
+  "country": "KE",
+  "country_name": "Kenya",
+  "dimensions": [
+    {
+      "name": "age",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "18-24",
+          "weight": 0.28
+        },
+        {
+          "label": "25-34",
+          "weight": 0.27
+        },
+        {
+          "label": "35-44",
+          "weight": 0.19
+        },
+        {
+          "label": "45-54",
+          "weight": 0.12
+        },
+        {
+          "label": "55-64",
+          "weight": 0.08
+        },
+        {
+          "label": "65+",
+          "weight": 0.06
+        }
+      ]
+    },
+    {
+      "name": "gender",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "female",
+          "weight": 0.5
+        },
+        {
+          "label": "male",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "name": "residence",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "urban",
+          "weight": 0.29
+        },
+        {
+          "label": "rural",
+          "weight": 0.71
+        }
+      ]
+    },
+    {
+      "name": "mobile_money_user",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "yes",
+          "weight": 0.79
+        },
+        {
+          "label": "no",
+          "weight": 0.21
+        }
+      ]
+    },
+    {
+      "name": "income",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "bottom_40",
+          "weight": 0.4
+        },
+        {
+          "label": "middle_40",
+          "weight": 0.4
+        },
+        {
+          "label": "top_20",
+          "weight": 0.2
+        }
+      ]
+    }
+  ]
+}

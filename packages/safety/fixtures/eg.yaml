@@ -1,0 +1,232 @@
+# Safety Fixture — Egypt (EG)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Sources:
+#   - UN Women: "Towards a Safer City — Egypt" (2013, regularly cited in follow-up studies)
+#   - Thomson Reuters Foundation: "Poll on Women in Arab Countries" (2013, 2017)
+#   - Egypt Demographic Health Survey (EDHS) 2021 — domestic violence module
+#   - Human Rights Watch: Egypt country reports (2022-2024)
+#   - Numbeo Crime Index — Egypt 2023-2024
+#   - ACLED (Armed Conflict Location & Event Data) — Egypt 2024
+#   - Transparency International CPI 2023 — Egypt score 35/100
+#   - US State Dept Travel Advisory — Egypt Level 2 (2024)
+#   - Arab Barometer VII (2023) — personal safety perceptions
+#
+# Purpose: Ground persona responses to questions about public life, mobility,
+# gender, politics, and institutional trust in the lived safety reality of their country.
+# These conditions MUST NOT be sanitised — accurate representation matters.
+
+country_iso: EG
+country_name: Egypt
+year: 2024
+
+# --- Overall safety indices ---
+overall_safety_index: 52          # Numbeo 2024 (0=very unsafe, 100=very safe); moderate
+crime_index: 48                   # Numbeo 2024
+corruption_perception_index: 35   # Transparency International 2023 (0=highly corrupt, 100=clean)
+rule_of_law_index: 0.31           # World Justice Project 2023 (0-1)
+
+# --- Personal safety perceptions (Arab Barometer VII 2023) ---
+personal_safety_perceptions:
+  feel_safe_walking_day: 0.78     # % who feel safe walking in their area during the day
+  feel_safe_walking_night: 0.51   # % who feel safe walking in their area at night
+  neighbourhood_safety_urban_pct: 0.62
+  neighbourhood_safety_rural_pct: 0.74   # rural often feel safer from crime than urban
+  source: >
+    Arab Barometer. (2023). Wave VII Survey Data. Personal safety variables.
+    Princeton University.
+
+# --- Gender-based safety (CRITICAL for gendered survey responses) ---
+gender_safety:
+  sexual_harassment_public_space:
+    severity: "very high"
+    notes: >
+      Egypt has documented one of the highest rates of public sexual harassment
+      globally. A 2013 UN Women study found 99.3% of Egyptian women surveyed
+      had experienced sexual harassment. Follow-up studies confirm persistent
+      high rates despite the 2014 anti-harassment law. This fundamentally shapes
+      women's mobility, use of public transport, attitudes toward public spaces,
+      employment patterns, and willingness to express political opinions publicly.
+      The issue is widely acknowledged in Egyptian society but responses vary
+      — from normalisation to active condemnation.
+    affects_behaviour:
+      - "Avoidance of public transport, especially at night"
+      - "Preference for private transport or accompanied travel"
+      - "Restricted hours of movement outside the home"
+      - "Employment choices constrained by commute safety"
+      - "Lower likelihood to attend public political events"
+      - "Higher likelihood to express opinions anonymously vs publicly"
+    source: >
+      UN Women Cairo. (2013). Study on Ways and Methods to Eliminate Sexual
+      Harassment in Egypt. Also: HRW (2020). Egypt: Credible Evidence of
+      Harassment in Government Crackdowns.
+
+  domestic_violence:
+    prevalence_ever_pct: 0.27     # % of ever-married women who experienced physical/sexual violence
+    reporting_rate_pct: 0.04      # very low formal reporting rate
+    severity: "high"
+    notes: >
+      Physical violence by a partner affects approximately 27% of ever-married
+      Egyptian women (EDHS 2021). Reporting is extremely rare due to social stigma,
+      family pressure, and limited institutional support. Shapes responses to
+      questions about family, safety, and institutional trust.
+    source: >
+      Egypt Demographic Health Survey (EDHS). (2021). Chapter 15: Domestic Violence.
+      CAPMAS & ICF.
+
+  gender_safety_differential:
+    notes: >
+      Female personas experience public space fundamentally differently from males.
+      Transport, working hours, social activities, and political participation
+      are all shaped by safety concerns. This should be reflected when female
+      personas answer questions about daily life, mobility, employment barriers,
+      and public institutions.
+
+# --- Political and civic safety ---
+political_safety:
+  freedom_of_expression_risk: "high"
+  notes: >
+    Egypt ranks 166/180 on the RSF Press Freedom Index (2023). Expressing
+    political dissent — especially criticism of the military, security services,
+    or government — carries serious legal risks. This creates strong self-censorship
+    norms in survey responses about political topics, especially from urban,
+    educated respondents who are more likely to be aware of the risks.
+    Responses to political trust questions should factor in social desirability
+    bias — stated trust in government and security institutions tends to be
+    inflated relative to actual trust.
+  social_desirability_bias_on_government_trust: "high"
+  self_censorship_likelihood:
+    urban_educated: "high"
+    rural_lower_education: "low"  # less aware of surveillance; more genuine responses
+  source: >
+    Reporters Without Borders. (2023). Egypt Press Freedom Index.
+    Also: Freedom House (2024). Egypt — Not Free. Score: 9/100.
+
+  protest_history: >
+    The 2011 Arab Spring protests and subsequent political turbulence
+    (2012-2013 Muslim Brotherhood period, 2013 military intervention) remain
+    salient in collective memory. Urban personas 35+ lived through this;
+    their political views are shaped by that experience. Current political
+    environment strongly discourages public political expression.
+
+# --- Crime and neighbourhood safety ---
+crime_profile:
+  petty_crime_risk: "medium"
+  violent_crime_risk: "low_to_medium"
+  notes: >
+    Egypt has relatively low homicide rates by global standards but significant
+    petty theft and opportunistic crime in crowded urban areas. Areas of concern:
+    Cairo informal settlements (ashwaiyyat), some Delta cities.
+    Rural areas generally safer from crime but may have different security concerns
+    (land disputes, informal authority structures).
+  affects_behaviour:
+    - "Urban households invest in door locks, building security"
+    - "Mobile phone theft awareness shapes phone usage in public"
+    - "Women's late-night movement further restricted by crime concern on top of harassment"
+
+# --- Per-demographic safety sensitivity mapping ---
+# How each demographic cell should have safety context applied in prompts
+demographic_sensitivity:
+
+  female_any_age:
+    primary_safety_concerns:
+      - "sexual harassment in public spaces (buses, streets, markets)"
+      - "constraints on movement and mobility"
+      - "domestic safety in household"
+    survey_response_effect: >
+      Female personas should reflect these constraints in answers about:
+      transport, employment barriers, public space usage, institutional trust,
+      and any question touching on gender or social norms.
+
+  male_urban_18_34:
+    primary_safety_concerns:
+      - "police interaction and political expression risk"
+      - "petty crime in crowded areas"
+    survey_response_effect: >
+      Urban young men are most aware of political risk. Social desirability
+      bias on political questions is highest in this group.
+
+  male_rural_any_age:
+    primary_safety_concerns:
+      - "minimal crime concern"
+      - "land disputes and informal authority"
+    survey_response_effect: >
+      Rural males have lower political awareness and lower self-censorship.
+      More likely to give genuinely held opinions on political questions.
+
+  elderly_55plus:
+    primary_safety_concerns:
+      - "health-related safety (fall risk, medical access)"
+      - "economic vulnerability to fraud"
+    survey_response_effect: >
+      Older personas more likely to emphasise stability and security as values.
+      Less mobile; neighbourhood familiarity is important to wellbeing.
+
+# --- Non-political social desirability bias ---
+# Topics where Egyptians (and MENA respondents generally) systematically
+# under-report or misrepresent due to social norms, stigma, or legal risk.
+# Source: EDHS 2021, Arab Barometer VII, WHO EMRO country notes.
+social_desirability_bias:
+
+  domestic_violence:
+    severity: "high"
+    direction: "under-report"
+    affected_genders: ["female"]
+    notes: >
+      Domestic violence is substantially under-reported in Egyptian surveys.
+      Social stigma, family pressure, and normalisation of male authority mean
+      women typically under-state experienced violence. Responses to questions
+      about family safety, gender equality, or household conflict will lean
+      toward socially acceptable answers — "things are fine at home."
+    survey_caveat: >
+      Note: answers to questions about household safety or family conflict may
+      under-reflect reality due to strong social norms against disclosing
+      domestic issues to outsiders.
+
+  mental_health:
+    severity: "high"
+    direction: "under-report"
+    affected_genders: ["male", "female"]
+    notes: >
+      Mental health stigma is very high in Egypt. Depression, anxiety, and
+      psychological distress are widely present but rarely acknowledged in
+      survey contexts. Respondents typically describe themselves as "fine"
+      or attribute symptoms to physical causes. Questions about wellbeing,
+      stress, or happiness will show higher-than-actual positive responses.
+    survey_caveat: >
+      Note: self-reported wellbeing may be higher than actual psychological
+      state due to strong stigma around mental health disclosure.
+
+  financial_distress:
+    severity: "medium"
+    direction: "under-report"
+    affected_genders: ["male", "female"]
+    notes: >
+      Financial failure — unpaid debt, inability to cover household expenses,
+      borrowing from informal sources — is a source of shame in Egyptian
+      culture, particularly for men (breadwinner norms). Respondents tend to
+      describe their financial situation as more stable than it is. Borrowing
+      from family or moneylenders is especially under-reported.
+    survey_caveat: >
+      Note: financial situation questions may reflect aspirational self-image
+      rather than actual circumstances — actual distress is likely higher.
+
+  substance_use:
+    severity: "medium"
+    direction: "under-report"
+    affected_genders: ["male", "female"]
+    notes: >
+      Alcohol consumption and drug use are under-reported due to religious
+      norms (Islam prohibits alcohol) and legal risk. Actual rates are
+      meaningfully higher than self-reported, especially among urban youth.
+    survey_caveat: ~  # Usually too sensitive to even include a caveat
+
+  religiosity_performance:
+    severity: "medium"
+    direction: "over-report"
+    affected_genders: ["male", "female"]
+    notes: >
+      Religious practice (prayer frequency, fasting adherence, mosque
+      attendance) is somewhat over-reported relative to actual behaviour.
+      Identifying as "devout" carries social status; actual adherence varies.
+    survey_caveat: ~

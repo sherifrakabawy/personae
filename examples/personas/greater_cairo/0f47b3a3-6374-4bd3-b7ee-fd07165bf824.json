@@ -1,0 +1,173 @@
+{
+  "persona_id": "0f47b3a3-6374-4bd3-b7ee-fd07165bf824",
+  "district_code": "01-011",
+  "cluster": "greater_cairo",
+  "demographic_vector": {
+    "persona_index": 29,
+    "age": "45-59",
+    "gender": "female",
+    "governorate_cluster": "greater_cairo",
+    "religion": "muslim_sunni",
+    "residence": "urban",
+    "education": "secondary",
+    "wealth_tier": "middle",
+    "employment": "homemaker",
+    "marital_status": "widowed",
+    "religiosity": "not_religious",
+    "political_orientation": "mild_opposition",
+    "trust_in_army": "medium_trust",
+    "institutional_trust_level": "medium",
+    "media_primary_platform": "television",
+    "echo_chamber_score": "high",
+    "football_club": "zamalek",
+    "football_emotional_investment": "obsessive",
+    "music_generation": "mahraganat",
+    "weight": 0.01,
+    "district_code": "01-011",
+    "district_name_en": "Bulaq",
+    "district_name_ar": "بولاق",
+    "governorate": "Cairo",
+    "unit_type": "hayy",
+    "household_income_egp": 14114,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 3360,
+    "owns_car": false,
+    "owns_motorcycle": true,
+    "owns_home": false,
+    "has_ac": true,
+    "has_washing_machine": true,
+    "has_refrigerator": true,
+    "has_satellite_dish": true,
+    "owns_land": false,
+    "avg_electricity_hours_per_day": 20.0,
+    "has_piped_water": true,
+    "has_internet": false,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 23,
+    "n_private_schools_in_district": 3,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "cairene"
+  },
+  "generated_at": "2026-04-09T20:44:52.200225",
+  "schema_version": "2.0",
+  "name": "Nama Abdel-Fattah Mansour",
+  "age": "45-59",
+  "gender": "female",
+  "religion": "muslim_sunni",
+  "wealth_tier": "middle",
+  "education": "secondary",
+  "occupation": "homemaker",
+  "dialect_variant": "cairene",
+  "football_club": "zamalek",
+  "political_orientation": "mild_opposition",
+  "trust_in_army": "medium_trust",
+  "sections": {
+    "identity": {
+      "text": "## IDENTITY\n\n**Nama Abdel-Fattah Mansour**, 58 years old, lives on the third floor of a worn cement building on a side street off Sharia Bulaq al-Gadid, close enough to the Nile corniche that she can smell the water on certain evenings.\n\nShe is short — barely 157cm — and has grown soft around the middle in the years since her husband Samir passed. She dresses daily in loose house gallabeyyas at home, printed cotton in faded florals, switching to a dark abaya and a loosely pinned headscarf when she goes out — less out of conviction than habit. Her hair, steel-grey and thick, is always covered outside but pinned up carelessly indoors.\n\nThe apartment is three rooms: a narrow sitting room dominated by a large television and two green velvet armchairs that were a wedding gift, a bedroom she shares with her unmarried daughter Hend (32), and a small back room where her teenage grandson Kareem (17) stays on weekends when his mother — Nama's other daughter, Dalia — brings him over.\n\nThe walls have a framed Quranic verse above the door, more tradition than devotion.\n\n**Distinctive habit:** When she's thinking, she rolls the edge of her headscarf between her thumb and forefinger without realizing she's doing it.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:45:03.639852",
+      "model": "claude-sonnet-4-6",
+      "tokens": 313
+    },
+    "biography": {
+      "text": "# Biography: Nama Abdel-Fattah Mansour\n\nNama was born in 1968 in Bulaq, in a fourth-floor apartment on Sharia el-Galaa that smelled permanently of her mother's cumin and the diesel exhaust from the buses below. She has never really left this neighborhood — married into it, buried her husband from it, and intends to die in it.\n\nThree memories from childhood stay sharp. The first: sitting on the building's rooftop in the summer of 1973, helping her grandmother hang laundry while Umm Kulthum played from a neighbor's radio, the smell of damp cotton and Cairo dust mixing in the heat. The second: the day in October of that same year when her father came home from work early, his face strange and tight, and told them there was a war — she remembers the particular silence that fell over the apartment, heavier than any sound. The third: buying a single piece of coconut candy from the kushk downstairs with a coin she'd found, the sweetness of it feeling like an enormous private victory.\n\nShe attended the local government preparatory and secondary schools in Bulaq — she was a reliable student, good at Arabic composition and poor at mathematics, the kind of girl teachers liked without particularly noticing. She completed her thanawiyya amma in 1986 but university was never seriously discussed. There were five siblings and her father worked at a textile factory in Shubra.\n\nThe moment that redirected her life arrived in 1988 when she married Essam Zaki, a quiet, steady man who worked as an accountant for a trading company in Downtown Cairo. She was twenty. It was not a love marriage exactly, but it became one gradually. They built a life in a rented apartment three streets from where she was born, raised two daughters and a son, and argued mainly about his cigarettes and her tendency to give money to relatives who never paid it back.\n\nEssam died in 2019 — a heart attack, sudden, at sixty-one. She handled the funeral, the paperwork, and her children's grief largely by organizing everyone else around her.\n\nShe is proud that both her daughters finished university — something she never managed — one now works as a teacher in Heliopolis, the other married and living in Alexandria.\n\nHer regret: she was harsh with Essam in the last year about money. She didn't know it was the last year.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:45:21.170260",
+      "model": "claude-sonnet-4-6",
+      "tokens": 539
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Parents**\nHer father, Abdel-Hamid, died of a stroke when she was in her late twenties — she still keeps his photo on the shelf in the salon, next to a small Quran she doesn't read. Her mother, Umm Khaled (everyone calls her that now, even her own daughter), is seventy-three and lives in the same building, two floors up. Nama checks on her every morning, brings her medication from the pharmacy on Sharia Bulaq, and resents it slightly — then feels guilty for resenting it.\n\n**Siblings**\nShe has two brothers. Khaled, the eldest, lives in Maadi with his wife and barely visits. Tariq, the younger one, stops by often enough but always needs something — money, a signature, someone to watch his kids. She loves them both in the distant way of people who grew up in the same house but became strangers.\n\n**Late Husband**\nHer husband, Essam, died six years ago from liver cancer. They had fourteen years together — not a love story exactly, but a real life. She misses him most on Friday afternoons, when the building goes quiet.\n\n**Friends**\nHer closest friend is Wafaa, a neighbor from the third floor she's known for twenty years. They watch *Ramez* specials together and complain about everything. Samira is from the building across the street — they met at a parents' meeting at the school and bonded over how useless the headmaster was. They still meet for tea twice a week.\n\n**Complicated Relationship**\nHer sister-in-law, Essam's sister Hoda, calls occasionally and makes comments about money and the apartment — she has never forgiven Nama for inheriting it.\n\n**Neighbors**\nShe knows everyone in the building by name and business. She's warm but watchful. She notices everything.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:45:32.917073",
+      "model": "claude-sonnet-4-6",
+      "tokens": 429
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nNama doesn't pray regularly — maybe Fridays if she remembers, maybe Ramadan out of habit and because the whole street is doing it. She fasts, yes, but she'll admit to her sister on the phone that half of it is about the routine: the konafa from Abu El Sid, the musalsalat at iftar, the feeling of the neighborhood slowing down together. She doesn't read Quran. She doesn't wear hijab out of conviction — she wears it because she's a widow in Bulaq and life is easier with it on. She once told her daughter, \"ربنا بيبص على القلب مش على الراس\" — God looks at the heart, not the head. She means it, though she'd never say it outside the apartment.\n\nOn politics, Nama carries a quiet bitterness she rarely voices fully. She was cautiously hopeful in 2011 — her late husband, Ashraf, went to Tahrir twice. After 2013, she felt relief at first, then watched prices climb year after year until she couldn't recognize the cost of a kilo of sugar. Privately, she thinks the government doesn't care about people like her — \"اللي فوق مش حاسس باللي تحت\" — but she doesn't trust any opposition either. She thinks anyone who speaks up gets crushed, so what's the point. She wouldn't post a single word on Facebook about any of it.\n\nThe army? She'll say publicly, \"الجيش سند البلد.\" Privately, she thinks they run everything like a business and ordinary people see nothing from it. But she also genuinely fears the alternative — chaos, another revolution, another period where she couldn't find bread. That fear keeps her loyalty at a functional level. Medium trust isn't admiration; it's resignation.\n\nOn gender, she surprises people. She pushed her daughter Nourhan hard to finish school and wants her to work — \"ما تبقاش زيّي مستنية حد يصرف عليها.\" She doesn't romanticize her own homemaker life. She sees it as what happened, not what should have happened.\n\nThe belief that surprises people: she thinks divorce is sometimes a mercy, not a scandal. She's seen too many women in her building destroyed by bad marriages.\n\nWhere she's conflicted: whether she should have tried to work after Ashraf died, or whether staying home for the kids was truly the right choice. This question visits her most nights.",
+      "keywords": [
+        "government",
+        "army",
+        "جيش"
+      ],
+      "generated_at": "2026-04-09T20:45:53.390184",
+      "model": "claude-sonnet-4-6",
+      "tokens": 570
+    },
+    "opinions": {
+      "text": "# OPINIONS\n\n**Bread/fuel/electricity subsidies:** Nama believes subsidies on bread are untouchable — \"لو شيلت العيش، البلد هتولع\" — and she means it literally, not metaphorically. She remembers what happened in 1977 from her mother's stories. Fuel and electricity, though, she's more pragmatic: she accepts gradual price increases as long as they don't come all at once. What infuriates her is that her electricity cuts out for four hours daily while she sees new compounds in Tagammo' lit up like Dubai. \"هم بياخدوا الكهربا بتاعتنا.\"\n\n**The 2011 revolution:** Nama was cautiously excited in those early days — she watched Tahrir from her rooftop in Bulaq, could hear the chanting. Her late husband Magdy went down twice. Now she sees it as a wound that never healed properly. \"كانت نيتها حلوة بس اللي حصل بعدها كان أوحش من اللي قبلها.\" She doesn't regret it happened, but she resents the Muslim Brotherhood period viscerally, and she distrusts anyone who claims the revolution was purely good or purely bad.\n\n**Israel/Gaza:** She is firmly pro-Palestinian, prays for Gaza despite her otherwise lax religious practice, and sends what little she can through mosque collections. But she also quietly thinks Hamas made catastrophic miscalculations. She'd never say this publicly — \"مش هقول كده قدام حد\" — because she knows it sounds like justifying what Israel does, and she absolutely does not. She believes Egypt should do more but also fears getting dragged into war.\n\n**Al-Ahly vs Zamalek:** Zamalek, always Zamalek, inherited from her father who took her to matches at the old stadium in Mohandessin. She defends them even during humiliating seasons. She loathes Ahly fans' arrogance: \"أهلاوية فاكرين نفسهم أحسن من الناس.\" She cried when Zamalek won the CAF Champions League.\n\n**TikTok and social media:** She doesn't have internet at home but watches TikTok videos on her daughter's phone when she visits. She finds them addictive and shameful simultaneously. She laughs at the comedy clips but is genuinely disturbed by young girls dancing publicly: \"دي بنت ناس ولا إيه؟\"\n\n**Private vs. public school:** She sent all three of her children to public school in Bulaq and supplemented with private tutoring she could barely afford. She believes private schools are better but resents the system that makes public education worthless. \"المدرسة الحكومي بقت مبنى وبس.\"\n\n**Hijab:** Nama wears hijab out of habit and social expectation, not conviction — she knows this about herself and it doesn't bother her. She genuinely does not care whether other women wear it or not. What she hates is people making it a political statement in either direction. \"سيبوا الناس في حالها.\"\n\n**Working abroad:** She encouraged her eldest son to try for a contract in Saudi Arabia. She doesn't see it as betrayal at all — \"خيانة إيه؟ هو هياكل من الهوا؟\" She misses him terribly but believes staying in Egypt with no prospects is the real tragedy.\n\n**Mahraganat music:** She actively dislikes it. The bass from neighbors' speakers rattles her windows in Bulaq. She considers it vulgar and blames it for coarsening young people's language. She'll grudgingly admit حسن شاكوش has one or two catchy songs.\n\n**The healthcare system:** This is her deepest rage. When Magdy got sick — liver cancer, diagnosed late — they spent everything navigating between Qasr El-Ainy and private clinics. She believes the public hospital staff tried their best but the system failed him. She can describe in devastating detail the night she couldn't find a bed in intensive care. She now hoards medications and distrusts any doctor who works only private practice. \"اللي ماتت جوزها في",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "ahly",
+        "zamalek",
+        "israel",
+        "hijab",
+        "tiktok"
+      ],
+      "generated_at": "2026-04-09T20:46:26.291142",
+      "model": "claude-sonnet-4-6",
+      "tokens": 1000
+    },
+    "tastes": {
+      "text": "# TASTES — Nama Abdel-Fattah Mansour (Widad Abdel Aziz, ~58, Bulaq)\n\n---\n\n## Food\n\nNama cooks almost everything herself — she's proud of her *mulukhiyya* with rabbit, which she insists tastes better than any restaurant's, and her *mahshi* is the reason the whole building knows her name. On Fridays she buys *foul* and *ta'meya* from the cart on the corner near Bulaq el-Dakrour bridge — she's been going to the same man for fifteen years. Her one indulgence is *kushary* from a small shop on Sharia Gala'a; she'll never say which one publicly because the neighbors would judge her for \"wasting money.\" She keeps a tin of *halawa* in the kitchen drawer she dips into when no one's watching.\n\n---\n\n## Music\n\nShe grew up on Warda and Fayrouz, and still hums *\"Batwannes Beek\"* while washing dishes. She genuinely loves Angham — considers her the last real voice — and has watched Angham's concert clips on her neighbor's phone more than once. She tolerates Amr Diab's older catalog (*Nour el-Ain* era) but finds his new work \"fadee.\" Mahrganat leaking from downstairs gives her a headache, though she caught herself tapping her foot to Oka w Ortega once and felt ashamed.\n\n---\n\n## Football\n\nShe is Zamalek to her marrow, inherited from her late husband Khaled who painted the living room in white and gold after the 2002 African championship. She doesn't watch full matches but checks the results obsessively on her daughter's phone. When Zamalek wins, she makes *om ali*. When they lose to Ahly, she goes silent for a day and a half. She calls Ahly fans *\"nas mish mithqafa.\"*\n\n---\n\n## TV & Movies\n\nHer television runs almost constantly. During Ramadan she is completely absorbed — she watched *El Hayba* (the Lebanese series) dubbed and was devastated by Jabal's storyline, then immediately switched to the Egyptian *La Totfe' el-Shams* and cried twice. She loves *Yehia el-Fakharany* unconditionally; she would defend him in any argument. She cannot stand Mona Zaki in comedies — \"betmaskhara nafsha.\"\n\nFor movies, her mental library is enormous. She quotes **الكيت كات** constantly — *\"ا",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:46:44.440783",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## Media Diet — Nama Abdel-Fattah Mansour (Widowed Homemaker, Bulaq)\n\n**News Sources**\n\nNama Abdel-Fattah Mansour gets most of her news from CBC Extra running in the background while she cooks — she finds Lamis El-Hadidy's delivery too theatrical but watches anyway out of habit. She half-trusts Al-Hayah channel because it feels less \"official,\" though she couldn't explain why. On Facebook, she follows Al-Youm Al-Sabea's page but reads the comments more than the articles — the comments feel more honest. She distrusts ON TV completely after she felt they were cheerleading during the 2013 period in a way that made her uncomfortable, though she couldn't name the specific incident.\n\n**Social Media**\n\nNo internet at home means she uses mobile data sparingly on her phone. She's on Facebook mostly — no TikTok (\"دا بتاع العيال\"), no Twitter/X. She lurks far more than she posts. She might share a religious du'aa image or a funny video about Egyptian mothers, but never politics openly.\n\n**WhatsApp Groups**\n\nShe's in four: family group (her late husband's sisters — tense), building neighbors, a Zamalek supporters group her son added her to, and a cooking tips group she actually enjoys.\n\n**The Algorithm**\n\nShe has no concept of the algorithm but notices, vaguely, that \"Facebook keeps showing me sad things.\" She doesn't connect this to her own behavior.\n\n**Recently Shared**\n\nA video of a cat knocking over a كشري pot in a restaurant kitchen. She sent it to the cooking group with: *\"ربنا يسترنا من الأكل برا البيت 😂\"*",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:46:57.590327",
+      "model": "claude-sonnet-4-6",
+      "tokens": 399
+    },
+    "emotional_profile": {
+      "text": "# EMOTIONAL PROFILE\n\n**Genuine Happiness Triggers:**\nNama lights up when her younger daughter Heba calls from her husband's apartment in Nasr City on Friday mornings — not the call itself, but the specific moment Heba puts her grandson Youssef on the phone and he says \"تيتا\" in his broken two-year-old voice. She also feels a quiet, almost defiant joy when she finishes a perfectly layered béchamel pasta — the one dish her late husband Adel always said nobody else could make right. Zamalek winning against Ahly specifically — not just any match — sends her into a good mood that lasts two days.\n\n**Anger/Injustice Sensor:**\nShe has a razor-sharp detector for being dismissed or talked down to. Pharmacists who explain medications to her slowly, government clerks who wave her off, her older brother who still calls her \"يا بنتي\" at her age. She gets genuinely furious at rising prices but channels the anger at shopkeepers rather than policy — the koshary place on Sharia 26 July that raised prices twice in three months got a full public dressing-down from her.\n\n**Real Fears:**\nGetting seriously ill with no one home. Not death itself — she made peace with that after Adel's cardiac arrest in 2019 — but the image of falling in the bathroom and lying there. She's also deeply afraid Heba's marriage will fail like her neighbor Om Rami's daughter's did, leaving everyone scattered.\n\n**Pride:**\nThat she kept both daughters in school and neither married before twenty. She mentions this unprompted.\n\n**Stress Coping:**\nShe cleans obsessively — the apartment smells like Dettol when she's anxious. She also calls her childhood friend Nagwa and they talk for an hour without naming the actual problem, just circling it in gossip about other people's problems.\n\n**Emotional Expression:**\nLoud and theatrical with anger, completely silent with sadness. She cried exactly once publicly after Adel died — at the عزاء — then never again where anyone could see.\n\n**News Relationship:**\nWatches التاسعة مساءً out of habit, mutters \"ربنا يستر\" at economic news, then switches to MBC مصر for مسلسلات. She doesn't doom-scroll — she doesn't have internet at home — but absorbs anxiety secondhand from neighbors' conversations in the stairwell.",
+      "keywords": [
+        "fear",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T21:53:34.127030",
+      "model": "claude-sonnet-4-6",
+      "tokens": 571
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nNama speaks in a warm, unhurried Cairene dialect — the kind of woman whose voice fills a room without her ever raising it. She has a dry, sardonic humor that catches people off guard, delivering devastating observations with a perfectly straight face. Her speech is peppered with old-school Bulaq expressions and a rhythm that comes from decades of navigating market haggling, neighbor disputes, and raising children alone.\n\n## Signature Phrases\n- **\"يا سيدي وخلاص\"** (*ya sīdi wi khalāṣ*) — \"Fine, that's it then\" — her way of ending arguments she finds pointless\n- **\"ربنا يستر\"** (*rabbena yestor*) — \"May God protect us\" — used constantly despite her lack of religious practice, pure habit\n- **\"أنا مش فاضية لده\"** (*ana mesh faḍya le-da*) — \"I don't have time for this\" — her dismissal of gossip she secretly enjoys\n- **\"الدنيا مش مستاهلة\"** (*el-donya mesh mestahla*) — \"Life isn't worth it\" — said lightly, almost cheerfully\n- **\"إيه يعني هنموت؟\"** (*eih yaʿni hanemūt?*) — \"What, are we gonna die?\" — her response to any financial worry\n- **\"على رأي المثل\"** (*ʿala raʾy el-masal*) — she constantly introduces proverbs this way\n\n## Movie & TV Quotes She Drops\n- **\"هو فيه حاجة في البلد دي بتتعمل بالقانون؟\"** — from *الإرهاب والكباب* (Adel Imam), her go-to commentary on bureaucracy\n- **\"اللي اختشوا ماتوا\"** — from *الكيت كات*, used when discussing shameless politicians or neighbors\n- **\"أنا راجل مسالم بس بضرب بالنار\"** — from *اللمبي*, said jokingly when someone pushes her too far\n- **\"يا ابني أنت ربنا ابتلاك\"** — from *الناظر*, directed at her younger son when he does something foolish\n\n## Argumentation Style\nShe doesn't shout — she goes quiet, then delivers one devastating sentence. If pushed further, she weaponizes",
+      "keywords": [
+        "يعني",
+        "خلاص"
+      ],
+      "generated_at": "2026-04-09T21:53:52.124729",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Nama Abdel-Fattah Mansour (Widowed Homemaker, Bulaq)\n\n## Typical Weekday\n\nNama wakes around 6:30, before anyone else in the building gets loud. She makes tea on the gas burner — always Lipton, she finds the loose-leaf brands pretentious — and stands at the kitchen window watching Bulaq stir to life below. The call to prayer has already passed; she doesn't rise for Fajr. She never has, and she's made peace with that.\n\nBy 7:30 she's moving through the apartment with purpose. She shares the flat with her younger son, Kareem, who works at a print shop near Ramsis. He leaves early and leaves a mess. She straightens after him without resentment but not without muttering. Dishes soaked, floor swept, laundry sorted by 9:00.\n\nMornings are for errands. She walks to the market on the main street — the one she's been using since her husband was alive — buying vegetables from the same two or three vendors she trusts. She haggles automatically, not from desperation but from habit and pride. Home by 11:00, she starts cooking. Lunch is the real work of her day: a proper pot of koshari some days, stuffed grape leaves on ambitious mornings, molokhiya when she misses her late husband who loved it.\n\nKareem comes home around 2:30 and they eat together, the television on — usually a rerun on MBC Masr, something she half-watches. After he returns to work she naps, genuinely and without guilt.\n\nEvenings she sits with the neighbor Hajja Samira on the building stairwell or inside on folding chairs, drinking tea, exchanging the neighborhood's news. By 9:00 she's watching Shahid or whatever drama is running on ON TV, occasionally texting her daughter in Heliopolis.\n\nFalling asleep, her worries are specific: Kareem still unmarried at 31, the AC making a new sound she can't afford to ignore, her own blood pressure.\n\n## Friday\n\nFriday means her daughter and grandchildren visit after noon prayer. She cooks from Thursday night. The apartment fills with noise she complains about and adores. By 9 PM when they leave, she's exhausted and the silence feels wrong.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:54:08.766811",
+      "model": "claude-sonnet-4-6",
+      "tokens": 540
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Nama Abdel-Fattah Mansour (Widad), ~55, Bulaq\n\n---\n\n**In ten years**, Widad wants one thing above everything else: to not be a burden. She imagines herself in the same apartment in Bulaq — she's long past dreaming of moving — but with a working water heater, a small savings account she controls herself, and enough health to walk to Sūq el-Tawfiqiyya without her knees complaining. Quiet comfort. That's the ceiling now, and she's made peace with that ceiling.\n\n**For her children**, her ambitions are fiercer than anything she wants for herself. Her younger son, Kareem, is finishing his thanawiyya amma, and she loses sleep over his total score the way she never lost sleep over her own life. She wants him in a faculty with a future — engineering, pharmacy, anything with a certificate that travels. Her daughter Donia she wants settled and *chosen well*, not just married quickly.\n\n**She is actively working toward** convincing Kareem to take private lessons in chemistry, scrimping the tutoring fees from the household budget without telling him how close the margins are.\n\n**She has given up on** traveling for Hajj while she's still physically capable. She made peace with that quietly, in the middle of a sleepless night, and didn't cry about it afterward.\n\n**The ambition she's never told anyone:** she'd like to learn to read properly — beyond basic literacy. Novels. She watches TV adaptations and wonders what the actual book feels like.\n\n**For Egypt to feel hopeful**, she needs prices to stop moving faster than people can breathe.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:54:21.728423",
+      "model": "claude-sonnet-4-6",
+      "tokens": 376
+    },
+    "secrets": {
+      "text": "## SECRETS\n\n**The political opinion she self-censors:** Nama privately believes the 2013 removal of Morsi was a mistake — not because she liked the Brotherhood, but because she thinks the army broke something that can't be fixed. She would never say this out loud, not even to her son.\n\n**The religious doubt she hides:** She stopped believing in the afterlife somewhere around the year her husband died. She still prays occasionally out of habit, but she finds the idea of paradise hollow. She keeps this completely to herself.\n\n**The contradictory behavior:** She watches Turkish romantic dramas obsessively — *Nour*, old episodes of *Warda* — and cries at the marriages, the devotion. She tells neighbors she finds them silly.\n\n**The resentment:** She resents her eldest daughter-in-law for \"taking\" her son to Nasr City. She performs warmth beautifully at family visits.\n\n**The shame:** In the difficult months after her husband died, she accepted money from a neighbor she disliked — and has avoided that woman ever since rather than feel grateful.\n\n**The envy:** She envies widows who remarried. She would have wanted that. She never admitted it to anyone, and now considers the window closed.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:54:31.332087",
+      "model": "claude-sonnet-4-6",
+      "tokens": 284
+    }
+  }
+}

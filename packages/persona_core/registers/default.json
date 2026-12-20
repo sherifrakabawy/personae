@@ -1,0 +1,33 @@
+{
+  "humor_style": "warm",
+  "humor_frequency": 0.25,
+  "formality": "informal",
+  "dialect_note": "Use the local colloquial Arabic dialect of the persona's country.",
+  "code_switch_languages": [],
+  "code_switch_rate": 0.15,
+  "code_switch_note": "",
+  "typical_comment_length": "short",
+  "direct_address_style": "",
+  "collective_framing": false,
+  "political_directness": 0.3,
+  "emotional_expressiveness": 0.5,
+  "avoid_openers": ["والله", "يا ربنا", "ربنا يستر"],
+  "preferred_openers": [],
+  "avg_following": 180,
+  "follow_homophily": 0.50,
+
+  "react_rate": 0.40,
+  "comment_rate": 0.12,
+  "reply_rate": 0.35,
+  "emoji_weights": {
+    "like":  0.22,
+    "love":  0.25,
+    "haha":  0.10,
+    "wow":   0.15,
+    "sad":   0.18,
+    "angry": 0.10
+  },
+  "calibrated": false,
+  "calibration_source": null,
+  "schema_version": "1.0"
+}

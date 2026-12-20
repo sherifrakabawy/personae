@@ -1,0 +1,368 @@
+{
+  "country_iso": "EG",
+  "segment_key": "rural_55plus_low_female",
+  "segment_description": "Elderly rural Egyptian woman, 55+, low wealth. Widow or wife of a disabled farmer in Upper Egypt. Income ~$70\u2013110/mo from small pension or remittances. No bank account; health issues (diabetes, arthritis) treated at government clinic only. Illiterate or primary education; lives with adult son's family; manages household for grandchildren. Deep reliance on social solidarity \u2014 mosque charity and family.",
+  "persona_archetype": "the widow farmer managing poverty and grandchildren",
+  "narrative_summary": "I am a 58-year-old widow living in Nag Hammadi, Qena Governorate, in my son's mud-brick house with his family and three grandchildren. My government pension of \u20a61,800/month (about $85) stretches thin, supplemented by irregular remittances from my eldest son working construction in Cairo and small vegetable sales to neighbours. I wake before dawn to pray, collect water from the well, cook on a charcoal stove, and manage the household while my arthritis and diabetes worsen\u2014I visit the government clinic monthly but cannot afford private care. Every penny goes to food, utilities, and medicine; I have no bank account, no phone of my own, and rely entirely on my family and mosque charity to survive.",
+  "housing": {
+    "tenure": "living_with_family",
+    "dwelling_type": "mud_brick_house",
+    "neighbourhood_type": "rural_agricultural",
+    "neighbourhood_example": "Nag Hammadi, Qena Governorate",
+    "monthly_housing_cost_pct_income": 0.0,
+    "cohabitants": "adult son, daughter-in-law, three grandchildren",
+    "home_ownership_aspiration": false
+  },
+  "occupation": {
+    "sector": "agriculture_subsistence",
+    "role": "household_manager_farmer_widow",
+    "employer_type": "self_employed_family_farm",
+    "employment_stability": "irregular_seasonal",
+    "monthly_net_income_usd": 85.0,
+    "income_variability": "irregular",
+    "commute_method": "on_foot",
+    "commute_duration_minutes": 0,
+    "has_secondary_income": true,
+    "secondary_income_description": "remittances from eldest son working in Cairo construction sector, ~$25-40/month irregular; occasional mosque zakat distributions; small vegetable garden sales to neighbours"
+  },
+  "monthly_budget": {
+    "net_income_usd": 85.0,
+    "housing_usd": 0.0,
+    "food_groceries_usd": 38.0,
+    "transport_usd": 2.0,
+    "utilities_usd": 5.0,
+    "mobile_data_usd": 0.0,
+    "education_usd": 0.0,
+    "healthcare_usd": 8.0,
+    "entertainment_usd": 0.0,
+    "remittances_usd": 0.0,
+    "debt_repayments_usd": 0.0,
+    "savings_usd": 0.0,
+    "discretionary_usd": 12.0,
+    "financial_stress_level": "very_high",
+    "month_end_balance": "deficit"
+  },
+  "daily_routine": {
+    "wake_time": "04:45",
+    "morning_routine": "Prays Fajr at home or nearby mosque, performs ablution at well, sweeps courtyard, prepares tea on charcoal stove, wakes grandchildren for school",
+    "breakfast_habit": "home_cooked",
+    "breakfast_details": "Aish baladi (flatbread) with feta cheese, olives, and tea with milk",
+    "commute_description": "On foot within village, 0 minutes",
+    "work_hours": "05:30-14:00",
+    "work_description": "Household management: cooking, water collection from well, tending small vegetable plot (tomatoes, onions, eggplant), caring for grandchildren aged 4-8, occasional work in son's small cotton field during harvest",
+    "lunch_habit": "home_cooked",
+    "lunch_details": "Koshari or lentil soup with aish baladi, sometimes leftover ful medames",
+    "afternoon_routine": "Rests during hot hours (14:00-16:00), manages household finances (counting remittances in cash), visits mosque for Asr prayer, collects water, prepares evening meal",
+    "evening_routine": "Cooks dinner on charcoal stove, eats with family around 19:30, sits with daughter-in-law or neighbors, listens to radio (Nile FM or local station), prays Isha at home",
+    "dinner_habit": "home_cooked",
+    "dinner_details": "Molokhia with rice, or simple vegetable stew with bread, occasional chicken on Fridays",
+    "bedtime": "21:30",
+    "weekend_pattern": "Friday: attends mosque for Jumu'ah prayer, visits local souk in nearby town (Sohag or Assiut) if health permits, buys supplies with pension money; Saturday: tends vegetable garden, mends clothes, visits female relatives; Sunday: rests, receives family visits, manages household accounts",
+    "monthly_income_usd": 90,
+    "monthly_income_egp": 2700,
+    "income_sources": "Government widow pension (\u20a61,800/month), remittances from son working in Cairo (\u20a6900/month irregular)",
+    "health_routine": "Visits government clinic in district town monthly for diabetes and arthritis management, uses subsidized medications, relies on home remedies (ginger tea, herbal poultices)",
+    "social_solidarity": "Receives zakat from mosque during Ramadan, borrows small amounts from informal savings group (gam'iya) with 4-5 neighbors, exchanges childcare and food with extended family",
+    "cultural_practices": "Observes Ramadan fasting (with medical exemptions), celebrates Eid al-Fitr and Eid al-Adha with family, participates in women's gatherings (sabah) for coffee and gossip, wears traditional abaya and hijab",
+    "technology_access": "No personal phone; uses son's mobile to receive remittance notifications via bank SMS, no internet access, listens to radio daily",
+    "food_security_notes": "Relies on home-grown vegetables, subsidized bread (aish baladi), dried legumes, occasional meat on religious holidays; stretches budget during inflation spikes by reducing oil and dairy",
+    "housing": "Lives in multi-generational mud-brick or concrete house in village, shares 2-3 rooms with son's family of 6, no running water (well outside), outdoor toilet shared with neighbors",
+    "daily_challenges": "Chronic pain from arthritis limits water collection, inflation erodes pension purchasing power, anxiety about son's irregular remittances, limited access to quality healthcare, illiteracy prevents formal banking"
+  },
+  "consumption": {
+    "grocery_channel": "local_market_primary",
+    "grocery_frequency": "daily_or_every_other_day",
+    "preferred_grocery_stores": [
+      "local souk in Sohag or Assiut governorate",
+      "village market near home",
+      "occasional government-subsidized bread queue"
+    ],
+    "brand_orientation": "price_driven_bulk_staples",
+    "preferred_brands": [
+      "Afia flour",
+      "Domty cooking oil",
+      "Arwa rice",
+      "local dairy from village",
+      "government-subsidized bread (aish baladi)"
+    ],
+    "restaurant_frequency": "rarely_special_occasions",
+    "restaurant_type": "street_food_iftar_ramadan",
+    "restaurant_examples": [
+      "local fuul and ta'ameya stand during Ramadan",
+      "family gathering at mosque charity meals"
+    ],
+    "fashion_approach": "necessity_based_secondhand",
+    "fashion_channels": [
+      "local tailor repairs existing clothes",
+      "hand-me-downs from son's family",
+      "occasional market purchase for Eid"
+    ],
+    "technology_tier": "basic_or_no_smartphone",
+    "technology_notes": "may share son's phone for rare calls; no internet access",
+    "financial_services": [
+      "none_cash_only",
+      "informal_family_remittance",
+      "mosque_zakat_charity"
+    ],
+    "payment_method": "cash_only",
+    "banking_access": false,
+    "ecommerce_usage": "none",
+    "ecommerce_platforms": [],
+    "mobility_services": [
+      "walking_local",
+      "occasional_minibus_to_governorate_town",
+      "family_transport"
+    ],
+    "healthcare_access": [
+      "government_clinic_free_or_minimal_cost",
+      "traditional_herbal_remedies",
+      "mosque_elder_advice"
+    ],
+    "healthcare_brands": [
+      "government_diabetes_clinic",
+      "local_pharmacist_generic_painkillers"
+    ],
+    "utility_payments": [
+      "cash_to_local_electricity_agent",
+      "water_from_village_tap_free_or_minimal"
+    ],
+    "social_safety_net": [
+      "family_son_household_support",
+      "mosque_charity_ramadan",
+      "government_pension_irregular",
+      "occasional_remittance_from_migrant_relative"
+    ],
+    "monthly_budget_egp": {
+      "total_usd_equivalent": 12,
+      "total_egp_equivalent": 360,
+      "food_staples_egp": 200,
+      "healthcare_copay_egp": 30,
+      "utilities_egp": 80,
+      "discretionary_egp": 50
+    },
+    "inflation_coping": "reduce_portion_sizes",
+    "inflation_coping_detail": "stretches aish baladi and lentils; relies on son's family for protein",
+    "seasonal_variation": "ramadan_increased_spending",
+    "cultural_practices": [
+      "Ramadan iftar at mosque",
+      "Eid clothing purchase",
+      "zakat distribution participation",
+      "Friday mosque attendance"
+    ],
+    "language": "Arabic_Egyptian_dialect",
+    "literacy": "illiterate_or_primary_education",
+    "trust_model": "family_and_mosque_authority",
+    "digital_exclusion": true,
+    "notes": "Lives in Upper Egypt rural area (Sohag, Assiut, or Qena); entirely cash-based; no formal employment; pension or remittance arrives irregularly; manages household budget for son's family of 5-6; health issues managed through government clinic only; primary income source is son's agricultural or informal labor; zero discretionary spending on non-essentials; deep reliance on social solidarity networks within mosque and extended family; inflation has eroded purchasing power significantly; no access to formal financial services or digital payments"
+  },
+  "digital_social": {
+    "smartphone_hours_per_day": 1.5,
+    "primary_social_platforms": [
+      "WhatsApp",
+      "Facebook"
+    ],
+    "news_sources": [
+      "Egyptian state TV (Nile TV, Egyptian Television)",
+      "WhatsApp family chains",
+      "Mosque announcements"
+    ],
+    "uses_streaming": false,
+    "streaming_platforms": [],
+    "banking_digital_vs_branch": "no_formal_banking",
+    "whatsapp_groups": "Active in 2-3 groups: immediate family (son's household), extended family remittance coordination, mosque women's charity network",
+    "community_involvement": "religious_and_kinship",
+    "religious_practice": "daily",
+    "civic_engagement": "non_voter",
+    "phone_type": "basic_smartphone",
+    "phone_ownership_context": "shared with son or daughter-in-law; limited data plan",
+    "digital_literacy": "very_low",
+    "literacy_level": "illiterate_or_primary",
+    "income_sources": [
+      "government_pension_irregular",
+      "remittances_from_migrant_son",
+      "mosque_zakat_distribution"
+    ],
+    "monthly_income_usd": 85,
+    "monthly_income_egp": 2550,
+    "location_specifics": "Upper Egypt village (Sohag, Assiut, or Qena governorate)",
+    "housing": "multigenerational_mud_brick_or_concrete",
+    "transport_primary": "walking_or_microbus",
+    "healthcare_access": "government_clinic_only",
+    "health_conditions": [
+      "type_2_diabetes",
+      "arthritis",
+      "hypertension"
+    ],
+    "healthcare_digital_engagement": "none",
+    "financial_transactions": "cash_only",
+    "remittance_receipt_method": "cash_via_family_or_informal_transfer",
+    "food_shopping": "local_market_or_village_shop",
+    "inflation_impact_severity": "high",
+    "household_composition": "lives_with_adult_son_wife_grandchildren",
+    "caregiving_role": "primary_childcare_and_household_management",
+    "marital_status": "widow_or_husband_disabled",
+    "social_capital_primary": "mosque_network_and_extended_family",
+    "trust_in_institutions": "low_except_mosque",
+    "government_services_engagement": "pension_collection_and_clinic_visits",
+    "digital_barriers": [
+      "illiteracy",
+      "low_vision_due_to_age",
+      "no_personal_device",
+      "limited_data_access",
+      "language_barrier_with_digital_interfaces"
+    ],
+    "information_seeking_behavior": "oral_and_in_person",
+    "decision_making_pattern": "family_consensus_and_mosque_guidance",
+    "economic_stress_indicators": "high",
+    "inflation_coping_strategies": [
+      "reduced_food_quantity",
+      "reliance_on_mosque_charity",
+      "borrowing_from_family",
+      "delayed_medication_purchases"
+    ],
+    "aspirations_for_grandchildren": "education_and_stable_employment",
+    "digital_exclusion_acceptance": "normalized"
+  },
+  "health": {
+    "diet_quality": "poor",
+    "diet_notes": "Primarily aish baladi (brown bread), rice, lentils, and seasonal vegetables from local market. Occasional eggs and cheese. Meat consumed mainly during Eid celebrations. Limited fresh produce due to cost; relies on preserved/dried goods. Tea with sugar 2-3 times daily. No refrigeration constraints as lives with extended family. Occasional street food (ful, ta'ameya) when visiting market in nearby town.",
+    "exercise_habit": "minimal",
+    "healthcare_access": "government_clinic_only",
+    "has_health_insurance": false,
+    "health_insurance_type": null,
+    "common_health_stressors": [
+      "type_2_diabetes",
+      "osteoarthritis",
+      "hypertension",
+      "chronic_pain",
+      "malnutrition_risk",
+      "water_quality_related_illness",
+      "limited_medication_access"
+    ],
+    "mental_health_awareness": "very_low",
+    "health_conditions": {
+      "diagnosed": [
+        "diabetes_type_2",
+        "arthritis"
+      ],
+      "likely_undiagnosed": [
+        "hypertension",
+        "anemia",
+        "thyroid_dysfunction"
+      ]
+    },
+    "medication_access": "inconsistent",
+    "medication_notes": "Relies on government clinic in district town (15-20km away, requires bus fare ~EGP 5-10). Insulin or oral diabetes medications obtained through clinic when available; frequent stockouts. Pain management limited to paracetamol purchased at local pharmacy. Cannot afford private prescriptions. Herbal remedies and folk treatments used as primary care.",
+    "healthcare_barriers": [
+      "distance_to_clinic",
+      "transportation_cost",
+      "medication_stockouts",
+      "illiteracy_limits_health_literacy",
+      "no_money_for_private_care",
+      "gender_norms_restrict_solo_travel",
+      "family_prioritizes_grandchildren_health_over_hers"
+    ],
+    "preventive_care": "none",
+    "preventive_care_notes": "No routine checkups, vaccinations, or screenings. Health contact only when acute symptoms force clinic visit. Relies on family observation and mosque-based health advice.",
+    "nutrition_risk_factors": [
+      "low_protein_intake",
+      "limited_micronutrient_diversity",
+      "high_refined_carbohydrate_consumption",
+      "inadequate_calcium_intake"
+    ],
+    "water_sanitation": "basic",
+    "water_sanitation_notes": "Access to piped water in village but quality inconsistent; occasional contamination. No water treatment. Shared toilet facilities with extended family household.",
+    "social_support_health": "strong",
+    "social_support_health_notes": "Mosque provides occasional zakat (charity) for medical needs during Ramadan. Female relatives assist with household tasks during illness. Community elder women share traditional remedies. Son's family provides shelter and basic food security.",
+    "mental_health_status": "likely_depression",
+    "mental_health_notes": "Widow or wife of disabled farmer; limited autonomy in household decisions. Grief, isolation, and caregiver burden unrecognized and untreated. No mental health services accessible or culturally acceptable in rural context.",
+    "healthcare_spending_monthly_usd": 8,
+    "healthcare_spending_breakdown": {
+      "clinic_visits": 2,
+      "medications": 4,
+      "traditional_remedies": 1,
+      "transportation_to_clinic": 1
+    },
+    "healthcare_spending_notes": "Monthly healthcare budget ~EGP 240-330 (USD 8-11) from pension or remittances. Clinic visits free but transportation costs EGP 10-20 per trip. Medications purchased at local pharmacy when affordable; often skipped doses to extend supply. Herbal treatments (chamomile, cumin) purchased at market for arthritis pain.",
+    "health_literacy": "low",
+    "health_literacy_notes": "Illiterate or primary education only. Relies on family members, mosque imam, and local pharmacist for health information. Misinformation about diabetes management common. Limited understanding of medication adherence.",
+    "disability_status": "mobility_limited",
+    "disability_notes": "Arthritis limits ability to fetch water, grind grain, or walk to market. Depends on younger family members for daily tasks. Fatigue from diabetes management.",
+    "life_expectancy_context": "rural_upper_egypt_female_55plus",
+    "life_expectancy_notes": "Limited healthcare access, chronic disease burden, and nutritional stress reduce quality of life and life expectancy compared to urban counterparts."
+  },
+  "annual_calendar": {},
+  "aspirations": {
+    "top_aspirations": [
+      "See grandchildren complete secondary school without dropping out due to poverty",
+      "Own a small plot of land in the village to grow vegetables and reduce food spending",
+      "Have enough saved to cover medical expenses without selling assets or borrowing from the mosque",
+      "Live to see grandchildren married and settled",
+      "Reduce dependence on son's household by generating small income from poultry or handicrafts"
+    ],
+    "top_worries": [
+      "Pension payments delayed or stopped \u2014 happened twice in past three years, forcing family to skip meals",
+      "Grandchildren's school fees when son's farm income drops in dry season",
+      "Diabetes complications requiring hospital care that government clinic cannot handle",
+      "Son's disability worsening and losing ability to work entirely",
+      "Food prices continuing to rise \u2014 bread and oil now cost 40% more than two years ago",
+      "No savings for funeral expenses; dying without dignity or proper burial",
+      "Becoming too ill to help with household work and becoming a burden"
+    ],
+    "five_year_goal": "Build a small mud-brick room addition to house for poultry keeping; save enough to cover one grandchild's secondary school fees without family hardship",
+    "financial_trajectory": "precarious",
+    "attitude_toward_future": "resigned but dutiful",
+    "context_notes": {
+      "location": "Upper Egypt, likely Sohag or Assiut governorate, rural village",
+      "household_structure": "Lives with adult son's family (wife and 3-4 grandchildren); son has chronic disability from farm accident",
+      "income_sources": [
+        "Government widow/disability pension: ~\u20a41,200-1,500/month (~$40-50 USD at official rate, ~$25-30 at black market)",
+        "Occasional remittances from daughter in Cairo: ~\u20a4500-1,000 every 2-3 months (~$15-30 USD)",
+        "Small informal income: selling eggs from 3-4 chickens, occasional sewing repairs for neighbors: ~\u20a4300-500/month (~$10-15 USD)"
+      ],
+      "actual_monthly_budget_egp": {
+        "food_staples": "\u20a4800-900 (bread, oil, lentils, onions, tomatoes from market)",
+        "medicine_diabetes": "\u20a4150-200 (government clinic supplies, private pharmacy top-ups)",
+        "utilities_water_electricity": "\u20a480-120",
+        "transport_to_clinic": "\u20a440-60",
+        "household_items_soap_kerosene": "\u20a4100-150",
+        "school_contributions_grandchildren": "\u20a4200-300 (irregular, causes stress)",
+        "mosque_zakat_social_obligation": "\u20a450-100",
+        "emergency_buffer": "\u20a40 (none; lives hand-to-mouth)"
+      },
+      "healthcare_reality": "Government clinic 8km away; no money for private doctors; arthritis managed with paracetamol from pharmacy; diabetes monitored sporadically; fears amputation or blindness",
+      "literacy_and_language": "Illiterate in Arabic; speaks local Upper Egyptian dialect; cannot read medicine labels or pension documents; relies on son to read official letters",
+      "social_capital": "Mosque community provides occasional food during Ramadan; imam knows family situation; neighbors help with heavy work; strong family obligation culture but also shame about poverty",
+      "technology_access": "No phone; son has basic mobile; no internet; no bank account; receives pension as cash from post office",
+      "inflation_impact": "Bread price doubled in 18 months; cooking oil now unaffordable; switched to cheaper vegetable oil; buying smaller quantities more frequently; skipping meat entirely except Eid",
+      "cultural_constraints": "Cannot work outside home due to age and gender norms; cannot borrow from bank (no collateral, no literacy); cannot migrate; bound by family duty to care for grandchildren"
+    }
+  },
+  "survey_relevant_facts": [
+    "Receives government widow pension of \u20a61,800/month (~$85 USD) \u2014 sole reliable income source in an irregular economy.",
+    "Spends 45% of income on food \u2014 staples like aish baladi, lentils, and home-grown vegetables are non-negotiable priorities.",
+    "Relies on informal remittances from son in Cairo (~\u20a6900/month, irregular) \u2014 cash-only, no bank account or formal transfer mechanism.",
+    "Has no mobile phone; uses son's phone occasionally to receive remittance notifications \u2014 completely excluded from digital financial services.",
+    "Visits government clinic monthly for diabetes and arthritis management \u2014 cannot afford private healthcare and avoids it entirely due to cost.",
+    "Lives rent-free with adult son's family in multi-generational mud-brick house \u2014 housing security depends entirely on family goodwill.",
+    "Collects water from village well daily \u2014 no running water; water collection is physically painful due to arthritis.",
+    "Illiterate or primary education only \u2014 cannot read bills, contracts, or health information; relies on family members to interpret.",
+    "Receives mosque zakat distributions during Ramadan \u2014 social solidarity through religious charity is a survival mechanism.",
+    "Participates in informal savings group (gam'iya) with 4\u20135 neighbours \u2014 borrows small amounts for emergencies but has no formal credit access.",
+    "Spends 9% of income on healthcare (\u20a6720/month for medications and clinic visits) \u2014 chronic conditions consume a significant budget share.",
+    "Walks everywhere within village; no transport costs except rare trips to Sohag or Assiut souk \u2014 mobility is limited by arthritis and age.",
+    "Cooks all meals on charcoal stove at home \u2014 no restaurant or takeaway consumption except rare mosque charity meals during Ramadan.",
+    "Manages household finances in cash only, counting remittances by hand \u2014 no financial literacy, no savings buffer, month-end balance is typically deficit.",
+    "Observes Ramadan fasting with medical exemptions; celebrates Eid with family \u2014 religious observance structures her calendar and social life."
+  ],
+  "generated_at": "2026-04-02T07:40:33.379491+00:00",
+  "llm_model_used": "claude-haiku-4-5-20251001",
+  "generation_context": {
+    "inflation": 24.1,
+    "unemployment": 6.9,
+    "gini": 0.315,
+    "gdp_growth": 3.8,
+    "consumer_confidence": 38.4
+  },
+  "schema_version": "1.0"
+}

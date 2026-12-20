@@ -1,0 +1,68 @@
+version: "3.9"
+
+services:
+  personae-db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: personae
+      POSTGRES_PASSWORD: personae
+      POSTGRES_DB: personae
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U personae"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  personae-queue:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  personae-api:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://personae:personae@personae-db:5432/personae
+      REDIS_URL: redis://personae-queue:6379/0
+    ports:
+      - "8000:8000"
+    volumes:
+      - files_data:/data/files
+    depends_on:
+      personae-db:
+        condition: service_healthy
+      personae-queue:
+        condition: service_healthy
+    command: >
+      sh -c "uvicorn personae.main:app --host 0.0.0.0 --port 8000 &
+             celery -A personae.tasks.celery_app worker --loglevel=info"
+
+  personae-web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - personae-api
+
+  personae-files:
+    image: alpine:3.19
+    volumes:
+      - files_data:/data/files
+    command: ["sh", "-c", "mkdir -p /data/files && tail -f /dev/null"]
+
+volumes:
+  db_data:
+  files_data:

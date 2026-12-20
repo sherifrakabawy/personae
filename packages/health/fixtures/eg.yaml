@@ -1,0 +1,216 @@
+# Health Fixture — Egypt (EG)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Sources:
+#   - WHO Country Profile Egypt 2023 (https://www.who.int/countries/egy/)
+#   - Egypt Demographic Health Survey (EDHS) 2021 — CAPMAS / ICF
+#   - Global Burden of Disease (GBD) 2021 — IHME
+#   - UNICEF Egypt Country Statistics 2023
+#   - Egypt Health Issues Program Reports (Ministry of Health, 2022-2024)
+#   - Lancet Egypt studies: NCD burden, maternal health, mental health (2020-2023)
+#
+# Purpose: ground individual health conditions in demographic probability.
+# Fields map to individual_generator.py health_profile output schema.
+
+country_iso: EG
+country_name: Egypt
+year: 2024
+
+# --- National burden indicators ---
+life_expectancy_years: 71.9       # WHO 2023
+infant_mortality_per_1000: 17.4   # UNICEF 2023
+maternal_mortality_per_100k: 54   # EDHS 2021
+universal_health_coverage_index: 58  # WHO UHC service coverage index (0-100)
+
+# --- Major disease burden (% of disability-adjusted life years, GBD 2021) ---
+disease_burden:
+  cardiovascular: 0.32      # leading cause of death and disability
+  lower_respiratory: 0.08
+  diabetes: 0.07
+  mental_disorders: 0.09
+  musculoskeletal: 0.06
+  ncds_total: 0.76          # non-communicable diseases dominate
+
+# --- Condition prevalence by demographic cell ---
+# Each cell: probability a person in this segment HAS the condition
+# Used by individual_generator.py to randomly assign health conditions
+
+conditions:
+
+  # Diabetes (Type 2) — Egypt has one of the highest rates globally
+  diabetes_type2:
+    notes: >
+      Egypt ranks 9th globally for diabetes prevalence (IDF 2022).
+      Strong age and wealth gradient. Urban diet and sedentary lifestyle
+      are key drivers. Often undiagnosed in rural/low-income segments.
+    by_age:
+      "18-34": 0.06
+      "35-54": 0.22
+      "55+":   0.38
+    by_gender_modifier:
+      female: +0.03   # slightly higher in women; hormonal and gestational factors
+      male:   0.00
+    by_residence_modifier:
+      urban: +0.04    # urban diet, sedentary lifestyle
+      rural: -0.02
+    source: >
+      International Diabetes Federation. (2022). IDF Diabetes Atlas, 10th ed.
+      Egypt country profile. Also: EDHS 2021, blood glucose measurement.
+
+  # Hypertension
+  hypertension:
+    notes: >
+      Highly prevalent, largely uncontrolled. Awareness rates are low outside
+      urban middle-class. Salt-heavy diet and stress are primary drivers.
+    by_age:
+      "18-34": 0.08
+      "35-54": 0.30
+      "55+":   0.55
+    by_gender_modifier:
+      male: +0.04
+      female: 0.00
+    by_residence_modifier:
+      urban: +0.02
+      rural: 0.00
+    source: >
+      Fouad, M. et al. (2022). Hypertension prevalence and awareness in Egypt.
+      Journal of Hypertension, 40(3). Also: EDHS 2021.
+
+  # Hepatitis C — historically very high, mass treatment campaign since 2018
+  hepatitis_c:
+    notes: >
+      Egypt had the world's highest HCV prevalence (15-20% in older cohorts)
+      due to mass injection campaigns in the 1960s-1980s. Egypt's 100 Million
+      Health programme (2018-2022) screened and treated ~4 million patients.
+      New infections have dropped dramatically; prevalence now concentrated in 55+.
+    by_age:
+      "18-34": 0.02
+      "35-54": 0.06
+      "55+":   0.14
+    by_gender_modifier:
+      male: +0.02   # men more exposed to IV drug use and informal medical settings
+      female: 0.00
+    by_residence_modifier:
+      rural: +0.02  # legacy of rural injection campaigns
+      urban: 0.00
+    source: >
+      Waked, I. et al. (2020). Egypt's hepatitis C elimination strategy.
+      The Lancet Gastroenterology & Hepatology, 5(9). Also: MoH Egypt (2022).
+
+  # Anaemia (especially women of reproductive age)
+  anaemia:
+    notes: >
+      Iron-deficiency anaemia is widespread, especially in women and children.
+      Affects energy, cognitive performance, and work capacity.
+    by_age:
+      "18-34": 0.28
+      "35-54": 0.22
+      "55+":   0.18
+    by_gender_modifier:
+      female: +0.18   # significantly higher in women; menstruation + poor diet
+      male:   -0.12
+    by_residence_modifier:
+      rural: +0.06    # lower dietary diversity
+      urban: 0.00
+    source: >
+      EDHS (2021). Anaemia prevalence by age and gender. Table 11.2.
+      Also: UNICEF Egypt Nutrition Report 2023.
+
+  # Obesity / overweight
+  obesity_overweight:
+    notes: >
+      Egypt has very high overweight/obesity rates, driven by dietary transition
+      (increased refined carbohydrates, reduced physical activity). Particularly
+      prevalent in urban women 35+. This affects mobility, self-perception,
+      and responses to questions about body image and health.
+    by_age:
+      "18-34": 0.35
+      "35-54": 0.62
+      "55+":   0.65
+    by_gender_modifier:
+      female: +0.10   # higher prevalence in women 35+
+      male:   -0.05
+    by_residence_modifier:
+      urban: +0.06
+      rural: -0.04
+    source: >
+      Global Burden of Disease Collaborators. (2021). Burden of obesity in Egypt.
+      Lancet. Also: NCD Risk Factor Collaboration (2022). Egypt obesity data.
+
+  # Mental health — depression / anxiety (often undiagnosed, stigmatised)
+  depression_anxiety:
+    notes: >
+      Significant underdiagnosis due to stigma and limited mental health
+      infrastructure. Economic stress from inflation and unemployment are
+      current major drivers. Women and youth 18-34 are disproportionately
+      affected. Rarely reported in surveys directly; manifests as fatigue,
+      sleep problems, and somatic complaints.
+    by_age:
+      "18-34": 0.18
+      "35-54": 0.15
+      "55+":   0.12
+    by_gender_modifier:
+      female: +0.08   # women bear higher load of economic stress + social constraint
+      male:   0.00
+    by_residence_modifier:
+      urban: +0.03    # economic stress concentration
+      rural: 0.00
+    source: >
+      GBD 2021 Mental Disorders Collaborators. (2022). Global Burden of
+      Mental Disorders. The Lancet Psychiatry. Egypt sub-analysis.
+      Also: Arab Barometer VII (2023) — mental health self-report questions.
+
+  # Musculoskeletal / chronic pain (relevant for manual labour workers)
+  musculoskeletal_pain:
+    notes: >
+      Common in manual labour sectors (agriculture, construction, informal).
+      Often not formally diagnosed or treated. Affects work capacity and
+      quality of life without appearing in official statistics.
+    by_age:
+      "18-34": 0.08
+      "35-54": 0.22
+      "55+":   0.40
+    by_gender_modifier:
+      male: +0.05     # higher physical labour exposure
+      female: 0.00
+    by_residence_modifier:
+      rural: +0.04    # agricultural labour
+      urban: 0.00
+    source: >
+      GBD 2021 Musculoskeletal Collaborators. (2022). Egypt burden estimate.
+      Also: ILO occupational health reports, Egypt informal sector (2022).
+
+# --- Healthcare access by demographic ---
+healthcare_access:
+  notes: >
+    Egypt has a mixed public-private healthcare system. The Comprehensive Health
+    Insurance Law (2018) is being rolled out province by province. Most low-income
+    Egyptians use public health units (often overcrowded) or pay out-of-pocket for
+    private clinics. Catastrophic health expenditure affects ~9% of households.
+
+  by_wealth_tier:
+    low:
+      primary_care_access: "public_only"
+      insurance_coverage_pct: 0.22
+      avg_out_of_pocket_pct_income: 0.12
+      catastrophic_expenditure_risk: "high"
+    lower_middle:
+      primary_care_access: "public_or_private_basic"
+      insurance_coverage_pct: 0.41
+      avg_out_of_pocket_pct_income: 0.09
+      catastrophic_expenditure_risk: "medium"
+    upper_middle:
+      primary_care_access: "private_preferred"
+      insurance_coverage_pct: 0.68
+      avg_out_of_pocket_pct_income: 0.06
+      catastrophic_expenditure_risk: "low"
+    high:
+      primary_care_access: "private_comprehensive"
+      insurance_coverage_pct: 0.89
+      avg_out_of_pocket_pct_income: 0.04
+      catastrophic_expenditure_risk: "very_low"
+
+  source: >
+    WHO Egypt Health System Performance Assessment (2023).
+    Egypt Comprehensive Health Insurance Authority (CHIA) annual report 2023.
+    World Bank health financing data.

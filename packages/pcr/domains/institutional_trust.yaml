@@ -1,0 +1,134 @@
+# Personae PCR — Institutional Trust Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: World Values Survey Wave 7 (2017-2022), Edelman Trust Barometer 2022/23,
+#          Pew Research Global Attitudes 2022, Afrobarometer Round 9 (2021-23)
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Age × institutional trust ---
+  - demographic:
+      age_band: "18-34"
+    variable: trust_in_national_government
+    r: -0.14
+    ci_95: [-0.18, -0.10]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Effect is stronger in high-income democracies where young cohorts have
+      experienced prolonged austerity or political polarisation. Reverses in
+      some authoritarian contexts where youth may be more politically conformist.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: confidence_in_government. Table 3.2.
+
+  - demographic:
+      age_band: "55+"
+    variable: trust_in_national_government
+    r: 0.19
+    ci_95: [0.14, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Strong in post-war cohorts in Western Europe and Japan. Weaker in Sub-Saharan
+      Africa where older cohorts have lived through multiple governance failures.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: confidence_in_government.
+
+  # --- Education × institutional trust ---
+  - demographic:
+      education: tertiary
+    variable: trust_in_media
+    r: -0.21
+    ci_95: [-0.26, -0.16]
+    population: Global (Reuters Institute Digital News Report, 46 countries, 2023)
+    moderator: >
+      Highly educated respondents are more likely to perceive media as biased.
+      Effect is strongest in polarised media environments (US, UK, Brazil).
+      Reverses in high-trust Nordic media ecosystems.
+    source: >
+      Newman, N., Fletcher, R., Robertson, C.T., Eddy, K., & Nielsen, R.K. (2023).
+      Reuters Institute Digital News Report 2023. Reuters Institute, University of Oxford.
+
+  - demographic:
+      education: tertiary
+    variable: trust_in_national_government
+    r: -0.09
+    ci_95: [-0.14, -0.04]
+    population: OECD countries (Pew Research Global Attitudes, 2022)
+    moderator: >
+      Small negative effect reflects critical evaluation skills. Nearly zero in
+      countries with highly educated pro-government civil servant classes (e.g. Singapore).
+    source: >
+      Pew Research Center. (2022). "Confidence in the National Government."
+      Global Attitudes Survey Spring 2022. Washington, D.C.
+
+  # --- Income × institutional trust ---
+  - demographic:
+      income_quintile: bottom_40
+    variable: trust_in_police
+    r: -0.24
+    ci_95: [-0.29, -0.19]
+    population: Sub-Saharan Africa (Afrobarometer Round 9, 34 countries, 2021-23)
+    moderator: >
+      Effect driven by Nigeria, Kenya, South Africa where low-income groups have
+      disproportionate negative police contact. Weaker in Rwanda and Botswana.
+    source: >
+      Afrobarometer. (2023). Round 9 Merged Dataset (2021-2023).
+      Variable: trust_police. Accra: Afrobarometer Data Center.
+
+  - demographic:
+      income_quintile: top_20
+    variable: trust_in_judicial_system
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      High-income respondents have more positive experiences with formal legal
+      institutions. Effect much weaker in countries with perceived elite capture
+      of judiciary.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: confidence_in_courts.
+
+  # --- Gender × institutional trust ---
+  - demographic:
+      gender: female
+    variable: trust_in_military
+    r: -0.12
+    ci_95: [-0.16, -0.08]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Consistent across regions. Gap is smaller in countries with mandatory
+      military service for both genders (e.g. Israel, Norway).
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: confidence_in_armed_forces.
+
+  # --- Residence × institutional trust ---
+  - demographic:
+      residence: rural
+    variable: trust_in_local_government
+    r: 0.11
+    ci_95: [0.06, 0.16]
+    population: Sub-Saharan Africa (Afrobarometer Round 9)
+    moderator: >
+      Rural residents often have more personal relationships with local chiefs
+      and councillors. Pattern weakens where rural areas are systematically
+      underserviced by local government.
+    source: >
+      Afrobarometer. (2023). Round 9 Merged Dataset (2021-2023).
+      Variable: trust_local_government. Accra: Afrobarometer Data Center.
+
+  # --- Edelman: business trust by sector ---
+  - demographic:
+      employment_sector: technology
+    variable: trust_in_employer
+    r: 0.23
+    ci_95: [0.17, 0.29]
+    population: Global (Edelman Trust Barometer 2023, 28 countries)
+    moderator: >
+      Technology sector employees consistently report higher employer trust than
+      government or media employees. Effect weakest in US post-2022 tech layoffs.
+    source: >
+      Edelman. (2023). 2023 Edelman Trust Barometer. Chicago: Edelman.
+      Section: Employer Trust by Sector.

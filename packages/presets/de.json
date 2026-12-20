@@ -1,0 +1,98 @@
+{
+  "country": "DE",
+  "country_name": "Germany",
+  "dimensions": [
+    {
+      "name": "age",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "18-24",
+          "weight": 0.09
+        },
+        {
+          "label": "25-34",
+          "weight": 0.14
+        },
+        {
+          "label": "35-44",
+          "weight": 0.15
+        },
+        {
+          "label": "45-54",
+          "weight": 0.17
+        },
+        {
+          "label": "55-64",
+          "weight": 0.18
+        },
+        {
+          "label": "65+",
+          "weight": 0.27
+        }
+      ]
+    },
+    {
+      "name": "gender",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "female",
+          "weight": 0.51
+        },
+        {
+          "label": "male",
+          "weight": 0.49
+        }
+      ]
+    },
+    {
+      "name": "education",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "Hauptschule",
+          "weight": 0.18
+        },
+        {
+          "label": "Realschule",
+          "weight": 0.28
+        },
+        {
+          "label": "Abitur",
+          "weight": 0.25
+        },
+        {
+          "label": "university degree",
+          "weight": 0.26
+        }
+      ]
+    },
+    {
+      "name": "income",
+      "distribution": "categorical",
+      "categories": [
+        {
+          "label": "bottom_20",
+          "weight": 0.2
+        },
+        {
+          "label": "lower_middle_20",
+          "weight": 0.2
+        },
+        {
+          "label": "middle_20",
+          "weight": 0.2
+        },
+        {
+          "label": "upper_middle_20",
+          "weight": 0.2
+        },
+        {
+          "label": "top_20",
+          "weight": 0.2
+        }
+      ]
+    }
+  ]
+}

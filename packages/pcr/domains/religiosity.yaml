@@ -1,0 +1,143 @@
+# Personae PCR — Religiosity Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: World Values Survey Wave 7 (2017-2022), Pew Research "The Global Religious
+#          Landscape" (2012, updated 2022), Norris & Inglehart (2011),
+#          Afrobarometer Round 9 (2021-23)
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Age × religiosity ---
+  - demographic:
+      age_band: "55+"
+    variable: religious_practice_frequency
+    r: 0.27
+    ci_95: [0.22, 0.32]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      One of the most robust age effects in comparative religion. Strongest in
+      secular Western Europe (where cohort effects dominate) and in Sub-Saharan
+      Africa (where older generations are more observant). Weaker in Muslim-majority
+      countries where religious practice is high across all age groups.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: frequency_attending_services (F028).
+
+  - demographic:
+      age_band: "18-34"
+    variable: religious_practice_frequency
+    r: -0.22
+    ci_95: [-0.27, -0.17]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Secular disengagement concentrated in high-income countries. Young adults in
+      Nigeria, Kenya, Ethiopia, and Egypt show near-parity with older cohorts.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: frequency_attending_services (F028).
+
+  # --- Gender × religiosity ---
+  - demographic:
+      gender: female
+    variable: religious_practice_frequency
+    r: 0.16
+    ci_95: [0.12, 0.20]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Consistent across virtually all religious traditions and world regions.
+      Gender gap in religiosity is smaller in Muslim-majority countries and
+      larger in Catholic Latin America and Sub-Saharan Africa. Effect is
+      stable across decades of measurement.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: importance_of_religion (F006).
+      Also: Norris, P. & Inglehart, R. (2011). Sacred and Secular (2nd ed.). Cambridge.
+
+  - demographic:
+      gender: female
+    variable: importance_of_religion_in_life
+    r: 0.14
+    ci_95: [0.10, 0.18]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: importance_of_religion (F006).
+
+  # --- Education × religiosity ---
+  - demographic:
+      education: tertiary
+    variable: religious_practice_frequency
+    r: -0.13
+    ci_95: [-0.18, -0.08]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Secularisation-through-education effect is moderate and contested. Effect is
+      significant in Western Europe and Latin America but near zero in Sub-Saharan
+      Africa where education and religiosity coexist at high levels. Highly educated
+      Muslims show negligible effect.
+    source: >
+      Norris, P. & Inglehart, R. (2011). Sacred and Secular: Religion and Politics
+      Worldwide (2nd ed.). Cambridge University Press. Chapter 4.
+
+  # --- Income / development × religiosity ---
+  - demographic:
+      income_quintile: bottom_40
+    variable: importance_of_religion_in_life
+    r: 0.21
+    ci_95: [0.16, 0.26]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Existential security hypothesis (Norris & Inglehart): religion provides
+      coping resources that are more needed when physical and economic security
+      is low. Effect is strongest in low-HDI countries and weakest in
+      Scandinavian high-welfare states.
+    source: >
+      Norris, P. & Inglehart, R. (2011). Sacred and Secular: Religion and Politics
+      Worldwide (2nd ed.). Cambridge University Press.
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7. Variable: F006.
+
+  # --- Residence × religiosity ---
+  - demographic:
+      residence: rural
+    variable: religious_practice_frequency
+    r: 0.13
+    ci_95: [0.08, 0.18]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Rural residents attend religious services more frequently, likely reflecting
+      greater role of religious institutions as community anchors in areas with
+      fewer secular alternatives. Effect is moderate and consistent.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: frequency_attending_services (F028).
+
+  # --- Religiosity → attitudes ---
+  - demographic:
+      religious_practice: devout
+    variable: traditional_gender_role_attitudes
+    r: 0.34
+    ci_95: [0.28, 0.40]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Effect is consistent across Christian, Muslim, and Hindu traditions.
+      Strongest in Sub-Saharan Africa and MENA; weaker in East Asia. The
+      direction does not imply causation — cultural conservatism and religiosity
+      are mutually reinforcing.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: equal_rights_for_women (D059).
+
+  - demographic:
+      religious_practice: devout
+    variable: acceptance_of_homosexuality
+    r: -0.42
+    ci_95: [-0.47, -0.37]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      One of the strongest attitude correlates of religiosity. Effect is consistent
+      globally but varies by tradition: evangelical Protestantism and conservative
+      Islam show the largest gaps; mainline Protestantism and Reform Judaism show
+      near-zero effects.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: justifiability_of_homosexuality (F118).

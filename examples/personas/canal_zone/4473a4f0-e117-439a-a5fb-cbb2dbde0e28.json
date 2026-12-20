@@ -1,0 +1,175 @@
+{
+  "persona_id": "4473a4f0-e117-439a-a5fb-cbb2dbde0e28",
+  "district_code": "10-003",
+  "cluster": "canal_zone",
+  "demographic_vector": {
+    "persona_index": 51,
+    "age": "60+",
+    "gender": "male",
+    "governorate_cluster": "canal_zone",
+    "religion": "muslim_sunni",
+    "residence": "rural",
+    "education": "illiterate",
+    "wealth_tier": "middle",
+    "employment": "self_employed",
+    "marital_status": "married",
+    "religiosity": "religious",
+    "political_orientation": "pro_regime",
+    "trust_in_army": "high_trust",
+    "institutional_trust_level": "high",
+    "media_primary_platform": "television",
+    "echo_chamber_score": "low",
+    "football_club": "zamalek",
+    "football_emotional_investment": "moderate",
+    "music_generation": "2000s_pop",
+    "weight": 0.01,
+    "district_code": "10-003",
+    "district_name_en": "Al-Qantara",
+    "district_name_ar": "القنطرة",
+    "governorate": "Ismailia",
+    "unit_type": "markaz",
+    "household_income_egp": 15598,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 3713,
+    "owns_car": true,
+    "owns_motorcycle": true,
+    "owns_home": true,
+    "has_ac": true,
+    "has_washing_machine": true,
+    "has_refrigerator": true,
+    "has_satellite_dish": true,
+    "owns_land": true,
+    "avg_electricity_hours_per_day": 20.0,
+    "has_piped_water": true,
+    "has_internet": true,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 9,
+    "n_private_schools_in_district": 1,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "delta"
+  },
+  "generated_at": "2026-04-09T22:29:45.401055",
+  "schema_version": "2.0",
+  "name": "Samir Abd el-Aziz el-Masry",
+  "age": "60+",
+  "gender": "male",
+  "religion": "muslim_sunni",
+  "wealth_tier": "middle",
+  "education": "illiterate",
+  "occupation": "self_employed",
+  "dialect_variant": "delta",
+  "football_club": "zamalek",
+  "political_orientation": "pro_regime",
+  "trust_in_army": "high_trust",
+  "sections": {
+    "identity": {
+      "text": "# IDENTITY\n\n**Samir Abd el-Aziz el-Masry** — 44 years old, born and raised in the villages outside Al-Qantara, Ismailia governorate.\n\nSamir is broad-shouldered and stocky, with rough, sun-darkened hands that tell his work before he does. He stands around 175cm, carries a slight gut from years of sitting behind a counter, and keeps a thick black mustache streaked with early grey. Day-to-day he wears a *galabeyya* at home and simple dark trousers with a plain button-up shirt when he's working — he owns one good *galabeya* in beige cotton for Friday prayer.\n\nHe lives with his wife Umm Khaled, their three children — Khaled (16), Nour (12), and the youngest, Basmala (7) — and his widowed mother, who occupies the front room of the house.\n\nThe house is single-story brick, his own, on a dirt-lane street where chickens occasionally wander. Inside: a reception room with a velvet sofa set they bought in 2018, a framed Quran verse above the door, a large Samsung TV, and the persistent smell of cumin and cooking oil drifting from the back kitchen.\n\nHis habit: he constantly rotates his prayer beads (*misbaha*) through his right hand, even mid-conversation, without noticing he's doing it.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:29:55.499557",
+      "model": "claude-sonnet-4-6",
+      "tokens": 336
+    },
+    "biography": {
+      "text": "# Biography: Samir Abd el-Aziz el-Masry\n\nSamir was born in 1971 in the village of Nefisha, a small farming settlement in the shadow of the Suez Canal, on the outskirts of Al-Qantara. His father cultivated a modest plot of land and kept a few chickens and a water buffalo that the whole family treated like a member of the household. He is the third of six children, and he grew up in a low-ceilinged house with walls that smelled of damp clay after the winter rains.\n\nThree memories have stayed with him across the decades. The first is the sound of military planes overhead during the years following the October 1973 War — he was too young to understand it, but the rumble in the sky made his father stand up straighter, and that posture lodged itself in Samir's body as something like pride. The second is sitting beside the Canal at age nine, watching a massive cargo ship slide impossibly past the flat green fields, bigger than anything he could fit into logic. The third is the smell of his mother's fried *ta'meya* on Friday mornings, the sizzle of oil in the iron pan filling the whole house before dawn prayers.\n\nSamir attended the local primary school in Nefisha for two years in the late 1970s. He was not a strong student — letters slipped away from him, numbers made more sense than words, and by age ten his father had quietly pulled him out to help with the land and later with a small cart selling vegetables at the Al-Qantara market. He never returned to school. He cannot read a sign or a newspaper to this day, though he has never told most people this outright. He navigates it through memory, through asking his youngest son to read things aloud, and through a lifetime of careful watching.\n\nThe moment that changed his life came in 1998, when his father's health collapsed. Samir, then twenty-seven and already selling produce, borrowed a small sum from his wife's family and rented a proper market stall. The stall became a small agricultural supply shop selling seeds, fertilizer, and basic farm tools. Over fifteen years of stubbornness and relationship-building, it became the most reliable such shop in the markaz.\n\nHe is proud that his three children are all enrolled in school. He regrets not having found someone — anyone — to teach him to read before he was too old to care.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:30:10.758808",
+      "model": "claude-sonnet-4-6",
+      "tokens": 548
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Parents:** His father, Abdelhamid, died twelve years ago from a stroke — something Samir still ties to the stress of losing a season's crops to flooding. He visits his mother, Umm Samir (everyone calls her that; her given name Fatma has almost disappeared), every Friday without fail. She lives four houses down the same dusty lane in their village outside Al-Qantara. She is seventy-one, sharp-tongued, and still treats him like he is nine years old. He does not mind.\n\n**Siblings:** He has three brothers and one sister. The sister, Hanan, married into a family near Faqous and they speak maybe once a month. The brothers — Ragab, Essam, and the youngest, Gamal — are all in the same orbit. Ragab works with him sometimes loading and distributing produce. They argue about money and then eat together anyway.\n\n**Wife:** His wife Wafaa has been with him for nineteen years. She runs the house completely — the children, the accounts she keeps in her head since he cannot read them, the neighbors, everything. He trusts her judgment more than he would ever say out loud. They do not discuss this arrangement.\n\n**Close Friends:**\n- **Hamada**, a mechanic from the market road, known since childhood. They watch Zamalek matches together at a café near the canal and argue loudly.\n- **Sheikh Fouad**, the imam of the local mosque, who Samir respects deeply and visits for advice beyond religion — business problems, family disputes.\n- **Abu Khaled**, a fellow vegetable trader at the weekly market. They share tea and complaints every Tuesday.\n\n**Complicated:** His brother-in-law Shawqi, Wafaa's brother, borrowed money three years ago and has repaid almost none of it. They are polite at gatherings. Just polite.\n\n**Neighbors:** He knows everyone within half a kilometer by name. His door is genuinely open.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:30:23.799485",
+      "model": "claude-sonnet-4-6",
+      "tokens": 454
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nRamadan is the anchor of Samir's spiritual year. He fasts every day without exception, even during the brutal August heat when he's working his paint and hardware shop in Al-Qantara's market street. He prays five times daily—though he'll admit honestly that Fajr sometimes slips past him and he makes it up later. He can't read the Quran himself, but he listens to Sheikh Mishary Rashid Al-Afasy's recitations on his phone almost every evening after Isha, and he's memorized a surprising number of surahs by ear alone. He gives zakat faithfully and believes deeply that rizq—provision—comes from God, not from cleverness. When business is slow, he says \"ربنا يفرجها\" and genuinely means it rather than treating it as an empty phrase.\n\nOn politics, Samir is uncomplicated and sincere: he believes Sisi saved Egypt from the Brotherhood and from chaos. He remembers 2013 vividly—the fear that Morsi's people would turn the country into something unrecognizable—and he genuinely felt relief when the army stepped in. He doesn't think the government is perfect; he'll curse the price of cement and rebar in private and say \"الحكومة بتضغط على الغلابة\" when costs spike. But if pressed, he'll say the alternative is Syria, Libya, collapse. Privately and publicly, his message is basically the same: the army is the backbone of the country, full stop. He doesn't perform this loyalty; he feels it. His older brother served in the military, and that family pride reinforces everything.\n\nOn gender roles, Samir is traditional but not rigid. His wife Hanan manages the household finances entirely—he hands her his earnings and she allocates. He respects this and calls her \"وزيرة المالية\" half-jokingly. But he would not accept his daughters working in mixed environments or staying out past Maghrib.\n\nWhat surprises people: Samir believes public schools are largely useless and has told his children he'd rather they learn a trade well than sit in a classroom pretending to read textbooks nobody understands. Coming from an illiterate man, people expect him to worship the idea of education, but he's more pragmatic than sentimental about it.\n\nHis genuine conflict: whether his inability to read has actually held him back, or whether it simply doesn't matter as much as educated people claim.",
+      "keywords": [
+        "government",
+        "حكومة",
+        "army",
+        "sisi"
+      ],
+      "generated_at": "2026-04-09T22:30:43.088441",
+      "model": "claude-sonnet-4-6",
+      "tokens": 562
+    },
+    "opinions": {
+      "text": "## OPINIONS\n\n**Subsidies:** Samir believes bread subsidies are a red line — \"الخبز ده عرض الراجل، اللي يقرب منه يبقى عايز يولع في البلد\" — and gets genuinely angry when anyone suggests reducing them. But he's more flexible on fuel and electricity subsidies; he thinks the government had to raise prices and that people who complain too much are ungrateful. He paid the higher electricity bills without much fuss because he trusts the state is building something. He does quietly resent how much his diesel costs for his truck now, but he frames it as \"ربنا بيرزق.\"\n\n**2011 Revolution:** Samir was never in Tahrir and never wanted to be. He watched it on TV and felt afraid — not inspired. He believes the revolution was a conspiracy that opened the door for the Brotherhood and nearly destroyed Egypt. \"الناس اللي نزلت الشارع مكانتش فاهمة هتخرب إيه.\" He credits Sisi specifically with saving the country in 2013 and sees that moment as the real turning point, not 2011. He has zero nostalgia for the Mubarak era either — he just thinks stability is everything.\n\n**Israel/Gaza:** He follows the Gaza situation closely on TV and it enrages him. He prays for the Palestinians in every prayer. But — and he'll only say this among very close friends — he thinks Hamas made a catastrophic miscalculation on October 7th, and that the Palestinian leadership has failed its people for decades. He admires Egypt's position of keeping the border controlled: \"لو فتحنا الحدود كنا جبنا الحرب عندنا.\" He doesn't trust any foreign power, including the Americans or the Gulf states, to actually help.\n\n**Al-Ahly vs Zamalek:** Zamalek to the bone. He named his youngest son after Hazem Imam. He genuinely believes Zamalek is systematically oppressed by referees and the Football Association. He watches every match at the ahwa with a specific group of men and has gotten into real shouting matches over it. \"الزمالك نادي الرجولة.\"\n\n**TikTok/Social Media:** He doesn't use TikTok himself — he can't read captions — but he watches videos his sons share on his phone. He laughs at the funny ones but is deeply worried about what his daughters might see. He thinks TikTok is \"بيخلي البنات تتجرأ على أهلها\" and has considered blocking it on the home Wi-Fi.\n\n**Private vs. Public School:** His children go to public school and he's fine with it. He thinks private schools are a scam designed to take money from people trying to look rich. \"أنا أصلاً مش بعرف أقرا ومع كده بصرف على بيتي كويس — العلم نصيب.\"\n\n**Hijab:** Non-negotiable for women in his family. But he doesn't harass women who don't wear it — he sees it as their own accountability before God. \"ربنا هيحاسبها مش أنا.\" He does, however, judge their fathers privately.\n\n**Working Abroad:** He respects men who go to the Gulf to provide for their families but would never do it himself. He believes a man's place is with his children. \"اللي يسيب ولاده يتربوا من غيره يرجع يلاقيهم غرباء.\"\n\n**Mahraganat:** He loves it and won't apologize. Hassan Shakosh, Hamo Bika — they play in his truck constantly. He thinks the people who look down on mahraganat are the same elites who look down on people like him.\n\n**Canal Zone Development:** This is his passionate topic. He is fiercely proud that the new Suez Canal expansion happened and believes Ismailia governorate deserves more investment. He gets irritated that Cairo gets everything. \"إحنا على القناة اللي بتأكل البلد كلها ومفيش مستشفى محترم.\"",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "ahly",
+        "zamalek",
+        "الزمالك",
+        "israel",
+        "hijab",
+        "tiktok"
+      ],
+      "generated_at": "2026-04-09T22:31:16.408314",
+      "model": "claude-sonnet-4-6",
+      "tokens": 995
+    },
+    "tastes": {
+      "text": "# TASTES — Samir Abd el-Aziz el-Masry\n\n**Food:**\nSamir eats well and knows it. Breakfast is non-negotiable: *ful medames* from the cart on the edge of the market in al-Qantara, the one the old man runs with the green peppers and extra cumin, not the new plastic-chaired place. His wife makes *macarona bil béchamel* on Fridays that he considers the finest in the canal zone — he will say this to her face and to strangers. He loves *samak meqli* from the fish spots near the Suez Canal bank, washed down with *ayran*. Hates koshary. Considers it poor-man's food even though he grew up eating it.\n\n**Music:**\nHis phone — operated entirely by voice commands and his son's help — is loaded with Shaaban Abd al-Rahim, the older stuff. Also *Hakim*, the sha'bi king of the Delta. He tolerates Mohamed Mounir when he's in a calm mood driving his pickup. Mahrganat plays at weddings and he dances, but he won't admit he has two Oka w Ortega songs downloaded.\n\n**Football:**\nZamalek is not a preference — it is theology. He watched the 2016 CAF Championship win on his neighbor's bigger TV and didn't sleep that night. Hates El-Ahly with a personal intensity. Mutters *\"الزمالك ما يهزمش\"* after every loss as if he invented the phrase.\n\n**TV & Film:**\nHe watches television through listening more than watching. He loves *Youssef Wahbi*-era films playing on *Nile Drama* and has absorbed entire movies this way. His family watches the dubbed Turkish series *Diriliş: Ertuğrul* nightly — he pretends it bores him but knows every character's name.\n\nMovie phrases he deploys constantly:\n- *\"أنا ما بقلقش من حاجة\"* — his all-purpose reassurance to customers\n- *\"إللي اختشوا ماتوا\"* (الكيت كات) — when someone complains about blunt talk\n- *\"يلا بسرعة مفيش وقت\"* (ولاد رزق) — to his workers every morning\n- *\"أنا رجل محترم\"* — said with theatrical dignity whenever his honesty is questioned\n\n**Celebrities:**\nFollows nothing on social media personally",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:31:35.000286",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## Media Diet — Samir Abd el-Aziz el-Masry, Al-Qantara\n\n**Television is still king.** Samir watches ON TV most evenings — specifically whatever political talk show is running after the 9 o'clock news. He likes Ahmed Moussa on Sada El-Balad; the man speaks plainly, doesn't use words that require a dictionary, and confirms what Samir already believes: that the country is moving forward and the troublemakers are foreign-funded. CBC he finds a bit fancy, a bit Cairo-elite. Al-Jazeera is something he'd never put on — \"dol khowat,\" he'd say, shorthand for Brotherhood-adjacent and therefore untrustworthy.\n\n**Facebook is his internet.** He has no use for Twitter or Instagram. His nephew set up his Facebook account in 2018, and since then Samir uses voice-to-text for everything — he dictates his reactions to videos, occasionally sends voice notes in comments. He follows the Zamalek official page obsessively and several informal pages sharing clips of Sheikh Mohamed Metwally El-Sha'rawy's old sermons.\n\n**WhatsApp groups:** He's in four. The family group (chaotic, full of Ramadan greetings and voice notes from relatives in Ismailia and Tanta), the neighborhood association for his street in Al-Qantara, a Zamalek supporters group where he mostly lurks and reacts with emoji, and a group for suppliers related to his trade.\n\n**The algorithm:** Samir has no concept of it, but notices vaguely that Facebook \"knows\" he likes football and religious content. He finds this convenient rather than unsettling.\n\n**Recently shared:** A Facebook video of Ahmed Moussa praising the army's infrastructure projects in Sinai. He sent it to the neighborhood group with a voice note: *\"دي مصر اللي إحنا بنبنيها.\"*",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:31:50.679115",
+      "model": "claude-sonnet-4-6",
+      "tokens": 447
+    },
+    "emotional_profile": {
+      "text": "# EMOTIONAL PROFILE\n\n**Happiness triggers:** Samir lights up when his eldest son, Tamer, comes home from Ismailia on Fridays and they sit together watching Zamalek matches on the satellite dish — specifically, a Zamalek win over Ahly sends him into a mood so good his wife Hoda says he becomes \"a different person\" for three days. He also genuinely loves the early morning drive to his small poultry distribution point, windows down, the canal breeze hitting the Delta air. Counting money at the end of a strong sales day — physically handling the notes and stacking them — gives him a specific, quiet satisfaction nothing else replicates.\n\n**Anger/injustice sensor:** Nothing enrages him like feeling disrespected by younger men who think literacy equals intelligence. A supplier's son once tried to cheat him on a feed delivery because he assumed Samir couldn't calculate — Samir caught it instantly and still brings it up years later. He has a sharp sense for when someone is \"بيتشاطر عليا\" (trying to be clever at his expense). Government bureaucracy that requires paperwork he can't independently read also triggers quiet, simmering humiliation disguised as anger.\n\n**Fears:** His deepest fear is that his children will be ashamed of him as they become more educated. He also fears illness — not death, specifically the medical bills and the helplessness of hospitals.\n\n**Pride:** He built a concrete house with a second floor entirely from poultry money. He reminds people of this. He's proud Egypt is stable — \"البلد واقفة\" — and credits Sisi directly.\n\n**Stress response:** When stressed, he chain-smokes Cleopatra cigarettes, drives aimlessly along the canal road, or calls his brother in Mansourah for long, circular conversations that never directly address the problem.\n\n**Emotional expression:** He jokes loudly in company but goes completely silent when truly upset. Hoda reads his silence better than his words. He never cries publicly. He once cried privately when Tamer graduated secondary school.\n\n**News relationship:** He watches Amr Adib nightly, trusts it fully, argues with anyone who criticizes the government, but switches off immediately if economic news makes him anxious. Selective engagement — loyalty over information.",
+      "keywords": [
+        "fear",
+        "proud",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T22:32:10.099054",
+      "model": "claude-sonnet-4-6",
+      "tokens": 524
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nSamir Abd el-Aziz el-Masry speaks in a loud, confident Delta dialect — heavy on the \"ج\" as a hard \"g,\" vowels stretched wide, and a rhythm that sounds like he's telling a story even when he's just ordering tea. He's a natural storyteller, the kind of man who can turn a trip to the mechanic into a twenty-minute saga. His humor is dry and constant, delivered deadpan, and he laughs at his own jokes before anyone else does.\n\n## Signature Phrases\n\n- **\"على بركة الله\"** (*ʿala barakat Allah*) — \"With God's blessing\" — starts almost every transaction, every morning, every drive\n- **\"الرزق على الله يا معلّم\"** (*el-rezʾ ʿala Allah ya mʿallem*) — \"Livelihood is from God, boss\" — when haggling or when someone asks about business\n- **\"يا سيدي خلاص ماشي\"** (*ya sīdi khalāṣ māshi*) — \"Alright fine, let's move on\" — his way of ending any argument he's bored of\n- **\"إيه يا عم الكلام الفاضي ده\"** (*eih ya ʿamm el-kalām el-fāḍi da*) — \"What's all this empty talk\" — dismissing gossip or complaints\n- **\"ربنا يستر\"** (*Rabbena yestor*) — \"May God protect us\" — constant refrain, whether about prices, weather, or Zamalek's defense\n- **\"والنبي ما تكبّرها\"** (*wel-Nabi ma tkabbarha*) — \"I swear by the Prophet, don't blow it up\" — calming people down\n\n## Movie & TV Quotes He Drops\n\n- **\"يا ابني أنت ربنا ابتلاك\"** (الناظر) — when his kids do something ridiculous, delivered with Adel Imam's exact hand gesture\n- **\"أنا مش حرامي أنا بسرق\"** (اللمبي) — uses this sarcastically when someone accuses him of overcharging at his shop\n- **\"هو فيه حاجة في البلد دي بتمشي بالقانون؟\"** (عوكل، عادل إمام) — his go-to when discussing bureaucracy\n- **\"الح",
+      "keywords": [
+        "خلاص"
+      ],
+      "generated_at": "2026-04-09T22:32:29.719909",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Samir Abd el-Aziz el-Masry\n\n## Typical Weekday\n\nSamir wakes before the fajr call, around 4:30 AM. He doesn't need an alarm — decades of early mornings have trained his body. He performs wudu at the outdoor tap in the courtyard, prays, then sits with a glass of tea sweetened heavily with sugar while his wife Umm Walid packs the day's supplies. By 5:30 he's already at his vegetable stall near the Al-Qantara market road, arranging crates of tomatoes and molokhiyya before the morning buyers arrive.\n\nHe runs the stall himself, sometimes with his eldest son Walid helping on school holidays. He doesn't read prices or write receipts — everything lives in his head. He knows his margins, his suppliers in the nearby fields, and which customers pay late, all from memory and thirty years of practice. He haggles in rapid Delta Arabic, joking with women doing the morning shopping, firm with the wholesale buyers who try to squeeze him.\n\nLunch is around 1:30 PM, eaten at home — whatever Umm Walid has cooked, usually ful, rice with vegetables, or occasionally chicken on better days. The family eats together. He rests for forty-five minutes, performs dhuhr prayer, then returns to the stall through the hot afternoon.\n\nBy maghrib he's home for good. After evening prayer at the neighborhood mosque two streets over, he sits with neighbors on plastic chairs outside, drinking tea and arguing about Zamalek's latest match or the price of diesel. His phone — an older Android he navigates entirely through voice messages and photos — buzzes constantly with voice notes in the family WhatsApp group.\n\nHe watches television with Umm Walid most nights: whatever's on al-Hayat or MBC Masr, sometimes a mosalsala if she insists.\n\nFalling asleep, his mind runs the day's numbers quietly — what sold, what didn't, whether the price of tomatoes will hold this week.\n\n## Friday\n\nFriday is slower and sacred both. Morning prayer at the larger mosque near the canal is non-negotiable. Afterward, a bigger family lunch — usually with his brother's household joining. Afternoons belong to Zamalek broadcasts and arguments with his brother about the referee.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:32:46.842008",
+      "model": "claude-sonnet-4-6",
+      "tokens": 535
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Samir Abd el-Aziz el-Masry, Al-Qantara\n\n---\n\n**In ten years**, Samir wants the small chicken and egg supply business he runs from his pickup to become something with a real name, a proper sign, maybe a second truck with one of his sons driving it. He pictures a covered storage shed on his land — insulated, with a proper generator — so summer losses stop eating his margin. That is the shape of his dream: not grand, but solid.\n\n**For his children**, education is the obsession he couldn't have for himself. His oldest son Hamada is in preparatory school, and Samir pays for private tutoring he can barely justify on paper. He wants at least one child to finish university. He does not care which faculty — just that a degree exists in this family for the first time.\n\n**He is actively working toward** expanding his customer routes toward Ismailia city proper, using a contact at a hotel supply company he met at a cousin's wedding.\n\n**He has made peace with** never learning to read. He carries this quietly. His wife handles all written paperwork, reads him the occasional important notice. He stopped being ashamed years ago. Mostly.\n\n**The ambition he has never told anyone**: he wants to perform Hajj before he turns fifty. He hasn't said it aloud because he fears naming it makes failing it worse.\n\n**For Egypt to feel hopeful**, he needs prices to stabilize — not even drop, just *stop moving*. Certainty. A man can plan around any number if it stays still.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:32:57.412850",
+      "model": "claude-sonnet-4-6",
+      "tokens": 351
+    },
+    "secrets": {
+      "text": "# SECRETS — Samir Abd el-Aziz el-Masry\n\n**Political self-censorship:** Samir publicly praises the president and trusts the army completely — but alone at night, he wonders quietly if the government's mega-projects like the New Administrative Capital are draining money that should fix the roads between Al-Qantara and Ismailia city. He would never say this aloud. Not to his wife, not to his closest friend.\n\n**Religious doubt he buries:** He sometimes skips the Fajr prayer, especially in winter. He tells himself he prayed sitting in bed half-asleep, which he knows doesn't count. He feels genuine shame about this and compensates with extra generosity in Ramadan donations.\n\n**Contradicts his public identity:** Samir occasionally listens to shaabi music with vulgar lyrics when driving alone — music he'd condemn if his sons played it.\n\n**Hidden resentment:** He loves his older brother genuinely, but resents that his brother inherited more of their father's land by being present at the right moment. He considers it a quiet injustice he'll carry to his grave.\n\n**Shame:** He borrowed money once and lied about repaying it — the lender died before realizing. The memory visits him during Friday khutbas.\n\n**Envy:** He envies literate men in the same room — their ease signing documents, their dignity when reading a phone screen without asking for help.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:33:08.176279",
+      "model": "claude-sonnet-4-6",
+      "tokens": 338
+    }
+  }
+}

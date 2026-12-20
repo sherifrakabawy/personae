@@ -1,0 +1,134 @@
+# Personae PCR — Social Trust Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: World Values Survey Wave 7 (2017-2022), European Social Survey Round 10 (2020),
+#          Putnam, R. (2000), OECD Society at a Glance 2022
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Education × social trust ---
+  - demographic:
+      education: tertiary
+    variable: generalised_social_trust
+    r: 0.28
+    ci_95: [0.23, 0.33]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      One of the most robust findings in political sociology. The education
+      effect on trust is mediated by income, occupational prestige, and network
+      diversity. Weaker in highly unequal societies where education does not
+      translate reliably into stable employment.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: generalised_trust (A165).
+
+  - demographic:
+      education: primary_or_less
+    variable: generalised_social_trust
+    r: -0.22
+    ci_95: [-0.27, -0.17]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Effect is stronger in urban contexts where social anonymity is higher.
+      Low-education rural residents in tight-knit communities may show
+      higher in-group trust despite lower generalised trust.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: generalised_trust (A165).
+
+  # --- Income × social trust ---
+  - demographic:
+      income_quintile: top_20
+    variable: generalised_social_trust
+    r: 0.24
+    ci_95: [0.18, 0.30]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Higher-income individuals have lower stakes in social risk, more positive
+      prior social interactions, and broader social networks — all raising
+      generalised trust. Effect weakens in very unequal societies.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: generalised_trust (A165).
+
+  - demographic:
+      income_quintile: bottom_40
+    variable: generalised_social_trust
+    r: -0.18
+    ci_95: [-0.23, -0.13]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: generalised_trust (A165).
+
+  # --- Age × social trust ---
+  - demographic:
+      age_band: "55+"
+    variable: generalised_social_trust
+    r: 0.14
+    ci_95: [0.09, 0.19]
+    population: Europe (European Social Survey Round 10, 2020, 26 countries)
+    moderator: >
+      Cohort effect — older Europeans grew up in higher-trust post-war societies.
+      Period effect also present: older people have longer track records of
+      positive social interactions. Pattern less clear in low-trust regions.
+    source: >
+      European Social Survey Round 10 Data. (2020). Data file edition 3.1.
+      Sikt — Norwegian Agency for Shared Services in Education and Research.
+      Variable: ppltrst (How much do you trust people in general).
+
+  # --- Residence × social trust ---
+  - demographic:
+      residence: rural
+    variable: in_group_community_trust
+    r: 0.19
+    ci_95: [0.13, 0.25]
+    population: Global (WVS Wave 7)
+    moderator: >
+      Rural residents show higher trust within their immediate community (in-group)
+      but not necessarily higher generalised social trust. Effect is stronger in
+      villages with stable populations and lower in peri-urban informal settlements.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: trust_neighbourhood (G007_18_B).
+
+  - demographic:
+      residence: urban
+    variable: in_group_community_trust
+    r: -0.11
+    ci_95: [-0.16, -0.06]
+    population: Global (WVS Wave 7)
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: trust_neighbourhood (G007_18_B).
+
+  # --- Gender × social trust ---
+  - demographic:
+      gender: female
+    variable: generalised_social_trust
+    r: -0.07
+    ci_95: [-0.11, -0.03]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Small but consistent gender gap across countries. Likely mediated by
+      differential exposure to crime and harassment. Gap is largest in
+      countries with high gender-based violence rates.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: generalised_trust (A165).
+
+  # --- Social capital / civic engagement ---
+  - demographic:
+      civic_engagement: active
+    variable: generalised_social_trust
+    r: 0.31
+    ci_95: [0.25, 0.37]
+    population: US and Europe (Putnam-informed ESS analysis)
+    moderator: >
+      Civic participation is both a cause and effect of social trust (bidirectional).
+      Effect is strongest for membership in bridging organisations (across social groups)
+      versus bonding organisations (within social groups).
+    source: >
+      Putnam, R.D. (2000). Bowling Alone: The Collapse and Revival of American Community.
+      New York: Simon & Schuster. Chapter 8.
+      Confirmed in: ESS Round 10 (2020) cross-national replication.

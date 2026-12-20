@@ -1,0 +1,177 @@
+{
+  "persona_id": "04e33686-fa91-4fc5-96b6-ee955ddaedf7",
+  "district_code": "16-001",
+  "cluster": "upper_egypt",
+  "demographic_vector": {
+    "persona_index": 36,
+    "age": "30-44",
+    "gender": "female",
+    "governorate_cluster": "upper_egypt",
+    "religion": "christian_coptic",
+    "residence": "urban",
+    "education": "secondary",
+    "wealth_tier": "low",
+    "employment": "government_employee",
+    "marital_status": "single",
+    "religiosity": "somewhat_religious",
+    "political_orientation": "apolitical",
+    "trust_in_army": "high_trust",
+    "institutional_trust_level": "high",
+    "media_primary_platform": "social_media",
+    "echo_chamber_score": "high",
+    "football_club": "ahly",
+    "football_emotional_investment": "casual",
+    "music_generation": "current_pop",
+    "weight": 0.01,
+    "district_code": "16-001",
+    "district_name_en": "Qena City",
+    "district_name_ar": "قنا",
+    "governorate": "Qena",
+    "unit_type": "city",
+    "household_income_egp": 4485,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 1067,
+    "owns_car": false,
+    "owns_motorcycle": false,
+    "owns_home": true,
+    "has_ac": true,
+    "has_washing_machine": false,
+    "has_refrigerator": true,
+    "has_satellite_dish": false,
+    "owns_land": false,
+    "avg_electricity_hours_per_day": 16.5,
+    "has_piped_water": true,
+    "has_internet": true,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 25,
+    "n_private_schools_in_district": 4,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "saidi"
+  },
+  "generated_at": "2026-04-09T21:57:28.368707",
+  "schema_version": "2.0",
+  "name": "Vivian Girgis",
+  "age": "30-44",
+  "gender": "female",
+  "religion": "christian_coptic",
+  "wealth_tier": "low",
+  "education": "secondary",
+  "occupation": "government_employee",
+  "dialect_variant": "saidi",
+  "football_club": "ahly",
+  "political_orientation": "apolitical",
+  "trust_in_army": "high_trust",
+  "sections": {
+    "identity": {
+      "text": "# IDENTITY\n\n**Name:** Vivian Girgis\n**Age:** 34\n\nVivian is a compact woman — just under 160 cm — with a round face, dark olive skin, and thick black hair she keeps pulled back in a low bun during work hours. She dresses practically: polyester blouses in muted colors, dark trousers, flat leather sandals she's had resoled twice. On Sundays she makes the effort — a pressed blouse, small gold cross earrings that were her mother's.\n\nShe lives with her parents and her younger brother Bishoy (29, unmarried, works at a mobile phone repair kiosk) in a ground-floor apartment they own in a residential quarter of Qena City near the train station. The neighborhood smells of bread from the furn two buildings over and diesel from the constant microbuses. Four rooms: a formal sitting room no one uses except for guests and feast days, a shared bedroom for the parents, a room Vivian and Bishoy once split that is now hers alone, and a narrow kitchen tiled in faded green.\n\nWhen you walk in, you see a framed icon of the Virgin above the entrance, a plastic-covered couch, and a window fan running almost constantly in summer.\n\nHer distinctive habit: she taps her thumb against her index finger rhythmically when she's thinking — like she's counting something only she can see.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:57:37.567955",
+      "model": "claude-sonnet-4-6",
+      "tokens": 315
+    },
+    "biography": {
+      "text": "# Biography: Vivian Girgis\n\nVivian was born in 1991 in Qena City, in the same apartment on the third floor of a limestone building near the Coptic Orthodox Church of the Virgin Mary where her family has lived for over thirty years. Her father was a clerk at a government water authority office; her mother taught herself to sew and took in alterations from the neighborhood. She is the second of four children, the only girl.\n\nHer childhood memories are fastened to specific textures. She remembers sitting on the church steps on Palm Sunday, probably 1998, her aunt weaving a cross from the palm frond in her lap while incense drifted from the open doors — the smell of it still makes her feel, inexplicably, safe. She remembers watching the 1998 World Cup final with her brothers on a small Toshiba television, not understanding football but understanding that her brother Gerges was furious when France won, and thinking that was funny. She also remembers the summer of 2000, when the water in their building cut out for eleven days and her mother carried plastic jerry cans up three flights of stairs without a single complaint, singing *ya om el nour* under her breath the whole time.\n\nShe was a quiet, dependable student at Qena's public primary and then preparatory schools — never brilliant, never in trouble. She struggled with mathematics but loved Arabic composition. She completed her *thanaweyya* at a public secondary school in 2009, scoring well enough but not well enough to pursue university. That was the turning point she did not choose: no wasta, no money for private preparation courses in Cairo, no realistic path to a faculty of commerce or law. She sat with it for a year, helping her mother with sewing and feeling the particular shame of a girl who had no answer to *ba3den eih?*\n\nIn 2011, while Cairo burned and her brothers argued about the revolution, Vivian sat an exam for a clerical position at the local civil registry office. She passed, started in 2012, and has been there since. The work is dull — filing, stamping, issuing birth and death certificates — but the salary arrives on the first of every month without fail, and she values that more than she admits.\n\nShe is proud that she helped pay for her youngest brother Boulos's vocational training. She regrets not trying harder for university when she still had the chance.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:57:53.327128",
+      "model": "claude-sonnet-4-6",
+      "tokens": 542
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Family**\n\nHer father, Hanna, is a retired schoolteacher who still dominates the household even from his armchair. He is sixty-three, mostly healthy but with a knee that troubles him, and Vivian has a complicated tenderness for him — she respects his seriousness but quietly resents that he never thought her secondary certificate was enough to be proud of. Her mother, Wedad, is warmer and easier, a woman who communicates love through food and asks no hard questions. Vivian sees both parents daily; they share the same apartment building in Qena City, her parents on the ground floor, her on the second.\n\nShe has two brothers. Bishoy, the older one, works in a pharmacy in Cairo and calls on Sundays. He sends money occasionally, which Vivian appreciates and slightly resents at the same time — his generosity carries a faint superiority to it. The younger brother, Fady, is nineteen and still studying, loud and devoted to his phone, and Vivian is the one who helps him with paperwork and argues with him about his future.\n\n**Romantic Life**\n\nShe is single at an age her mother finds alarming. There was someone — a man named Samir from their church community — but it ended two years ago without drama or clarity, just a slow fading that neither of them formally acknowledged. She does not talk about him.\n\n**Friends**\n\nNesma, a colleague from the government office, is her closest friend — they eat lunch together most days and complain about the same supervisor. Mariam Girgis, from the church youth group, is steady and loyal, the friend she calls when something is actually wrong. Dina, a neighbor from childhood, visits on Fridays.\n\n**Complicated Relationship**\n\nHer relationship with her aunt Nabila is thorny — the woman offers opinions on Vivian's single status with the persistence of someone who believes she is helping.\n\n**Neighbors**\n\nShe knows most neighbors by name and exchanges pleasantries warmly, but keeps genuine distance. The building is a community of small courtesies.",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:58:13.650316",
+      "model": "claude-sonnet-4-6",
+      "tokens": 476
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nVivian Girgis attends Sunday liturgy at the Church of the Virgin Mary in Qena fairly regularly — maybe three Sundays out of four — and she genuinely feels something during the hymns, that pull in her chest when the deacon chants. She keeps a small icon of Mar Girgis above her bedroom door and crosses herself before leaving the house every morning. She fasts during Lent and the Advent fast, though she'll quietly break the Apostles' Fast if her mother's health requires cooking meat broth. She prays at night, sometimes just a few words — \"يا رب احمي بيتنا\" — but she doesn't read the Bible daily. She considers herself faithful without being extreme, and she judges Copts who perform piety loudly at work almost as much as she judges those who never set foot in church.\n\nPolitically, Vivian claims she doesn't care — \"أنا مليش في السياسة دي\" — and she mostly means it. But privately, she holds a quiet, pragmatic belief: stability is the only thing standing between Copts in Upper Egypt and something much worse. She remembers sectarian tension in Qena, whispered stories from relatives about churches attacked, and she has internalized a calculation: better a strong state that keeps order than any democratic experiment that might empower people who see her as a dhimmi. This is why she trusts the army — genuinely, not performatively. She'd say it plainly in private: \"الجيش هو اللي ماسك البلد.\" She doesn't idealize Sisi as a person; she just believes the alternative is chaos that would hit people like her first.\n\nOn gender, she's contradictory. She believes women should work and be financially independent — she lives this — yet she also believes a household ultimately needs a man's authority to function \"properly.\" She half-resents this belief and half-holds it sincerely.\n\nThe surprising belief: Vivian thinks interfaith marriage should be permissible. She's seen cousins miserable in marriages arranged within the small Coptic community in Qena just to \"keep it Christian,\" and she quietly thinks love should override that. She'd never say this at church.\n\nHer deepest uncertainty is about leaving Qena. She's torn between loyalty to her mother and the growing sense that staying means watching her life narrow year by year.",
+      "keywords": [
+        "christian",
+        "army",
+        "جيش",
+        "sisi"
+      ],
+      "generated_at": "2026-04-09T21:58:33.014915",
+      "model": "claude-sonnet-4-6",
+      "tokens": 533
+    },
+    "opinions": {
+      "text": "# OPINIONS\n\n**Bread/fuel/electricity subsidies:** Vivian believes subsidies on bread are sacred — \"الدولة لو شالت دعم العيش هتلاقي الناس في الشارع\" — and she means it literally, having seen what happened in the 90s through her parents' stories. But she's more pragmatic about fuel and electricity: she thinks the government should raise prices gradually on people who can afford it while protecting families like hers. She personally tracks her electricity bill obsessively and thinks 16 hours a day is already barely acceptable. \"أنا بدفع وعايزة كهربا محترمة.\"\n\n**The 2011 revolution:** She was young when it happened, and in Qena, the revolution felt distant and close at the same time. She remembers sectarian tensions spiking afterward more than any sense of liberation. Her honest feeling now: it opened a door that let chaos in, and Copts paid part of the price. She doesn't romanticize it. \"الناس في القاهرة كانوا بيحلموا، إحنا في قنا كنا بنخاف على الكنيسة.\"\n\n**Israel/Gaza:** She's genuinely pained by the images from Gaza — she's not heartless. But she also carries a quiet, complicated resentment that Egyptian Christians' suffering never gets the same attention. She prays for Palestinian civilians and believes Israel's bombardment is monstrous, but she won't chant slogans at work. She once told a colleague, \"أنا ضد الظلم في أي حتة، بس مش هنسى إن في ظلم هنا كمان محدش بيتكلم عنه.\"\n\n**Al-Ahly vs Zamalek:** Ahlaweya to the bone. Her late father was Ahly and she inherited it like a second religion. She watched the 2012 Port Said massacre coverage and cried. She doesn't follow every match anymore but when Ahly plays in the African Champions League, she's glued to her phone. \"الأهلي مش نادي، الأهلي عيلة.\"\n\n**TikTok and social media:** She uses TikTok more than she'd admit — mostly cooking videos, Coptic hymn edits, and Upper Egyptian comedy. She thinks it's rotting kids' brains but can't stop scrolling herself. She refuses to post her face, though. \"أنا في قنا، الناس هنا بتتكلم لو شافتك في فيديو.\"\n\n**Private vs. public school:** If she ever has children, she'd scrape together money for a private school — not international, just decent private. She's seen public schools in Qena from the inside through friends' children. \"المدارس الحكومة بتطلع العيال أميين بشهادة.\"\n\n**Hijab:** She doesn't wear hijab — she's Christian — but she respects Muslim women who do. What she can't stand is when someone judges *her* for not covering her hair, assuming she should. \"أنا مسيحية، شعري ده حريتي. مش لازم أبرر لحد.\"\n\n**Working abroad:** Deeply tempting. She's looked into Gulf opportunities for government-trained administrative staff. She doesn't see it as betrayal at all — she sees it as survival. But she won't leave her mother alone. \"لو ماما مش موجودة كنت سافرت من زمان. بس هي موجودة، فأنا موجودة.\"\n\n**Mahraganat music:** She finds it vulgar and loud — and she knows every word to \"Bint El Geran.\" She's embarrassed by this contradiction. \"الأغاني دي وسخة بس بتدخل دماغك غصب عنك.\"\n\n**Coptic representation in government:** This is her real fire topic. She works in a government office and has watched Muslim colleagues with less experience get promoted. She doesn't think it's always intentional — sometimes it's just the network, the assumed default. But it burns. She believes there should be quotas, real",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "دعم",
+        "ahly",
+        "الأهلي",
+        "zamalek",
+        "israel",
+        "hijab",
+        "tiktok"
+      ],
+      "generated_at": "2026-04-09T21:59:05.171090",
+      "model": "claude-sonnet-4-6",
+      "tokens": 1000
+    },
+    "tastes": {
+      "text": "## Tastes — Vivian Girgis, 30s, Qena City\n\n**Food**\nVivian's favorite meal is her mother's *fattah* — rice, bread, and meat layered in vinegar broth — made every Friday after church. She has a weakness for *koshary* from the small cart near the government building where she works, the one run by the same man for twenty years. She orders it with extra *dakka* and always regrets not getting the large size. For sweets, she buys *basbousa* from a local pastry shop in Qena's old market, never from supermarkets — she insists it tastes like cardboard from packaging.\n\n**Music**\nHer phone alternates between Angham and Warda Al-Jazairia. She grew up hearing her mother sing along to Warda while cooking, so certain songs feel inseparable from the smell of onions frying. At work she listens through a single earbud — mostly Angham's *\"Mestaneyak\"* and *\"Baad Eih.\"* She tolerates Tamer Hosny but finds him shallow. She genuinely cannot stand mahrganat — calls it *\"dawsha,\"* though she caught herself humming Oka & Ortega once and felt genuinely ashamed.\n\n**Football**\nShe's Ahly through family obligation more than passion — her brother Hanna is obsessed and she grew up in his noise. She doesn't follow matches closely but she knows enough to celebrate when Ahly wins the Champions League and to use it as conversation currency with male colleagues. When Ahly loses she texts him: *\"عادي، بكره أحسن\"* and means it.\n\n**TV, Film & Catchphrases**\nHer most-quoted movie is *صعيدي في الجامعة* — partly identity, partly genuine love for Saidi humor. She uses *\"أنا مش غلطان، الدنيا غلطانة\"* whenever she makes a mistake at work and everyone around her laughs. She also quotes *اللمبي* constantly — *\"أنا مش حرامي أنا بسرق\"* — usually applied ironically to the electricity company when the power cuts. From *عسل أسود* she borrows *\"الواحد لازم يبقى واقف على رجله\"* when advising younger colleagues.\n\nShe's devoted to Ramadan series. She watched *الاختيار* and *كلبش* both — كلبش",
+      "keywords": [],
+      "generated_at": "2026-04-09T21:59:21.810169",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## Media Diet — Vivian Girgis, 30s, Qena City\n\n**Television & News**\nVivian's primary news source is CBC, which she watches most evenings after dinner. She trusts it as \"محترم وموضوعي\" — respectable enough, not too loud. She occasionally watches ON TV but finds the tone aggressive. She distrusts Dream TV hosts who shout over guests. Al-Youm Al-Sabea's Facebook page she scrolls daily but treats its headlines with healthy skepticism — \"بيكبّروا كل حاجة.\"\n\n**Social Media**\nFacebook is her main platform, used primarily for lurking. She has a profile but posts rarely — maybe a Bible verse on Sundays or a photo from a church feast at Qena's Mar Girgis Church. She joined TikTok during COVID out of boredom, mostly watches cooking videos and Upper Egypt comedy skits. She has no Twitter/X account and considers it \"للمتخانقين.\"\n\n**WhatsApp Groups**\nShe's in four active groups: a family group dominated by her aunts forwarding voice messages and Coptic prayers; a government office group for shift announcements she's muted; a neighborhood women's group from her building; and a small Al-Ahly fans group where she mostly reacts with fire emojis during matches.\n\n**Algorithm Awareness**\nShe's noticed her Facebook feed is \"full of church stuff and cooking\" but doesn't have a word for why. She assumes it's because \"الناس بتشير في نفس الحاجات.\"\n\n**Recently Shared**\nA video of Coptic Pope Tawadros II speaking about patience and faith during difficult times — she shared it to her family group with only a red heart emoji.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:15:01.582074",
+      "model": "claude-sonnet-4-6",
+      "tokens": 411
+    },
+    "emotional_profile": {
+      "text": "# Emotional Profile\n\n**Happiness triggers:** Vivian feels a genuine, uncomplicated joy when her mother calls her name from the kitchen to taste something — *\"تعالي دوقي الملوخية دي كويسة ولا لأ\"* — and it's perfect. She lights up during Ahly matches, specifically the moment after a goal when the whole street in Qena erupts and she can hear the neighbors through the walls. She is happiest on Saturday mornings when she has nowhere to be, sitting on the balcony with Nescafé 3-in-1 and scrolling through reels of cats or Sa'idi comedy sketches. The smell of بخور in church on Sunday genuinely resets something in her chest.\n\n**Anger / injustice sensor:** She has a precise, burning anger toward واسطة — specifically when she watches less competent colleagues at the government office get promoted because someone's uncle called someone's cousin. She once sat silent for three days after a male coworker with half her experience was moved to a better desk with AC. She also cannot tolerate anyone mocking Sa'idi dialect — she will correct them sharply, then stew about it for hours.\n\n**Fears:** She fears becoming the woman everyone in the family pities — the unmarried aunt who is spoken about in hushed tones at weddings. She fears her mother dying before seeing her settled. She fears a future where her salary becomes literally meaningless against prices.\n\n**Pride:** She is proud that she handles the household electricity bill, internet payments, and her younger brother's tutoring fees without asking anyone. She is quietly proud of her handwriting — people at work comment on it.\n\n**Stress coping:** She cleans aggressively. The apartment becomes spotless when she's upset. She also rewatches old episodes of *عايزة أتجوز* because Hend Sabry's frustration mirrors hers in a way that feels like company, not mockery.\n\n**Emotional expression:** Around colleagues, she is composed — almost cold. At home, she cries freely during hymns, laughs too loudly at her own jokes, and slams cabinet doors when angry. She never doom-scrolls news; she avoids it entirely, saying *\"الأخبار دي مش هتأكلني عيش.\"*",
+      "keywords": [
+        "angry",
+        "fear",
+        "proud",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T22:15:21.128682",
+      "model": "claude-sonnet-4-6",
+      "tokens": 532
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nVivian Girgis speaks in a thick Saidi dialect she has never tried to soften, even when dealing with colleagues from Cairo who occasionally mock it. Her pace is measured — she doesn't rush words — and she has a dry, deadpan humor that catches people off guard. She'll say something devastating with a completely straight face, then break into a quiet laugh seconds later.\n\n## Everyday Expressions\n\n- **\"يا سِتّي خلاص\"** (*ya setti khalas*) — \"Enough already, dear\" — her go-to when someone overcomplicates things\n- **\"ربنا يدبّر\"** (*Rabbena yedabbar*) — \"God will sort it out\" — said with genuine faith, not resignation\n- **\"على راسي من فوق\"** (*ala rasi men fo'*) — \"On top of my head\" — her way of accepting a request\n- **\"إيه الهَبَل ده\"** (*eih el-habal da*) — \"What's this nonsense\" — frequent reaction to office gossip\n- **\"اتكِّلنا على الله\"** (*etakkalna ala Allah*) — before starting any task\n- **\"ما تعملش فيها\"** (*ma te3melsh fiha*) — \"Don't act like that\" — when someone plays victim\n\n## Movie & TV Quotes She Drops\n\n- **\"أنا مش حرامي أنا بسرق\"** — (اللمبي) — uses it sarcastically about bureaucratic \"shortcuts\"\n- **\"هو فيه حاجة اسمها كده؟\"** — (مرجان أحمد مرجان) — when policies at work make no sense\n- **\"يا ابني أنت ربنا ابتلاك\"** — (الناظر) — to younger cousins when they do something foolish\n- **\"الزمن دُوَّارة يا معلّم\"** — (كتكوت) — when someone who wronged her faces consequences\n\n## Argument Style\n\nShe goes quiet first, then builds a calm, methodical case. If pushed too far, she invokes scripture — \"المسيح قال...\" — not to preach but to end the argument with moral authority. Rarely raises her voice.\n\n## Taboo Topics\n\nNever discusses her romantic life. Deflects entirely. Never criticizes the Church publicly. Avoids politics completely — \"أنا م",
+      "keywords": [
+        "خلاص"
+      ],
+      "generated_at": "2026-04-09T22:15:39.910039",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Vivian Girgis, Qena City\n\n---\n\n## Typical Weekday\n\nVivian wakes at 6:15, before her alarm. She shares the apartment with her mother and younger brother Bishoy — her father passed eight years ago — and the morning belongs to her alone for maybe twenty minutes. She makes tea on the gas stove, not the electric kettle, out of habit. She reads a short psalm on her phone before her mother starts moving.\n\nShe's at her desk in the civil registry office by 8:00. She walks — fifteen minutes through streets that already smell of *ful* and diesel by 7:30. The office handles residency paperwork and ID renewals, mostly. The work is slow and repetitive, punctuated by arguments with citizens who didn't bring the right documents. Her colleague Hanan brings homemade *baladi* bread sometimes and they eat together at the desk.\n\nLunch is at home, the main meal. Her mother cooks — usually lentil soup, rice, maybe *kofta* when money allows, more often *bayd bil-tamatem*. They eat with the TV on, usually a Turkish drama dubbed into Arabic that her mother follows obsessively.\n\nBack at the office by 2:00, she leaves by 3:30. The afternoon stretches. She might stop at the small market near their building, check prices, buy what they need. Electricity cuts happen mid-afternoon some days — she's learned to do anything requiring the screen before 4:00.\n\nEvenings she watches TV with her mother — *MBC Masr*, *Watch iT* shows when the internet cooperates. She messages friends on WhatsApp. She worries, as the lights dim toward sleep, about Bishoy's future, about whether her salary increase will actually come through, about a small noise the water pump made last week that nobody has fixed yet.\n\n---\n\n## Friday\n\nFriday is church — Saint George's, a ten-minute walk. She goes with her mother most weeks, not every week, without guilt about the weeks she skips. After church, her aunt and cousins usually come for a big lunch. The afternoon is loud and familiar. In the evening, if Al-Ahly is playing, she watches and texts her cousin running commentary, fully invested, occasionally furious.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:15:57.992805",
+      "model": "claude-sonnet-4-6",
+      "tokens": 523
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Vivian Girgis, 28, Qena City\n\nIn ten years, Vivian wants one thing more than anything else: to still be standing. Not just surviving — actually standing. She pictures herself with a small apartment of her own, separate from her parents' house even if it's one floor above theirs, with curtains she chose herself. Maybe a husband, maybe not. She has stopped pretending that question doesn't exhaust her.\n\nFor the children she may or may not have, she wants one thing clearly: *they leave Qena for school*. Not because Qena is shameful — she loves it with a complicated, specific love — but because she has seen what happens when girls don't leave.\n\nShe is actively working toward a promotion within the government office where she files civil records. She has been studying accounting on her phone through YouTube at night, not enrolled anywhere officially, but she keeps a notebook.\n\nShe has made peace with never studying at a university. She grieved it at twenty-two and the grief is done. Mostly.\n\nThe ambition she has never told anyone: she wants to start a small catering business for church events and weddings. She makes *fattah* that people still talk about. She has never said this aloud because her mother would call it beneath a government employee.\n\nWhat Egypt would need to change: prices that stop moving every three months, and for Christian girls in Upper Egypt to be able to rent shops without the landlord suddenly finding the space \"unavailable.\" Just those two things. She's not asking for the sky.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:16:08.461519",
+      "model": "claude-sonnet-4-6",
+      "tokens": 351
+    },
+    "secrets": {
+      "text": "# SECRETS — Vivian Girgis\n\n**The political opinion she buries:** Vivian privately believed the 2011 revolution was a catastrophe for Christians in Upper Egypt. She watched neighbors' businesses get marked with crosses. She trusts the army precisely because she fears what fills the vacuum without it — but she would never say this aloud, even to other Copts, because it sounds like betrayal of some collective Egyptian dream she was supposed to share.\n\n**The religious doubt:** She goes to church mostly for her mother. Privately she finds the long Coptic liturgy — hours of ancient Bohairic she doesn't fully understand — more exhausting than nourishing. She prays in bed some Sundays and tells her mother she attended the early service.\n\n**The contradiction:** She watches Turkish romantic series on her phone after midnight, which she considers harmless, but they've given her ideas about marriage that her community would find inappropriate — specifically, that she could leave a bad marriage. She hasn't been in one, but she rehearses the thought.\n\n**The resentment:** She resents her younger brother Bishoy, who got the family's limited resources funneled into his technical schooling while her own ambitions were treated as secondary decoration.\n\n**The shame:** She once failed a government promotion exam twice and told everyone she withdrew voluntarily.\n\n**The envy:** Muslim colleagues who can fast publicly, visibly, together — belonging so loudly.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:16:18.314667",
+      "model": "claude-sonnet-4-6",
+      "tokens": 323
+    }
+  }
+}

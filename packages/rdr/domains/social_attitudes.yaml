@@ -1,0 +1,315 @@
+# Personae RDR — Social Attitudes, Economic Anxiety & Well-being
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: Arab Barometer Waves VI–VII (2021–2023)
+#          Gallup World Poll 2022/23
+#          World Values Survey Wave 7 (2017–2022)
+#          ILO Labour Force Survey data 2022/23
+# All entries express observed distributions, not norms.
+
+entries:
+
+  # -------------------------------------------------------------------
+  # Economic situation assessment — Egypt
+  # Arab Barometer Wave VII: "How do you evaluate the current economic
+  # situation in Egypt?"
+  # -------------------------------------------------------------------
+  - question_topic: economic situation assessment
+    question_type: multiple_choice
+    question_text_example: >
+      How would you describe the current economic situation in Egypt?
+      (Very good / Good / Bad / Very bad)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Very good": 0.03
+        "Good": 0.13
+        "Bad": 0.47
+        "Very bad": 0.37
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Q301a: Current economic
+      situation assessment. Fieldwork Nov 2022 – Feb 2023.
+    applicability_notes: >
+      Negative assessments spiked during 2022/23 EGP crisis and inflation
+      surge. Pre-2019 surveys showed ~35% positive. This represents a
+      structural deterioration, not a temporary dip.
+
+  # -------------------------------------------------------------------
+  # Personal financial situation — Egypt (Likert 1–5)
+  # Arab Barometer VII: household financial situation self-assessment
+  # -------------------------------------------------------------------
+  - question_topic: personal financial situation
+    question_type: likert
+    question_text_example: >
+      How satisfied are you with your personal/household financial situation?
+      (1 = very dissatisfied, 5 = very satisfied)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      mean: 2.1
+      std_dev: 0.95
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Household financial
+      situation satisfaction, rescaled to 1–5.
+
+  # -------------------------------------------------------------------
+  # Inflation / cost of living concern — Egypt
+  # -------------------------------------------------------------------
+  - question_topic: inflation concern cost of living
+    question_type: multiple_choice
+    question_text_example: >
+      Is the rising cost of living / inflation a major concern for your
+      household? (Yes, a major concern / Somewhat a concern / Not a concern)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Yes, a major concern": 0.79
+        "Somewhat a concern": 0.17
+        "Not a concern": 0.04
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Rising prices as main concern.
+    applicability_notes: >
+      Inflation peaked at ~38% (headline) in 2023 in Egypt. This figure
+      reflects the acute crisis period. A 2020 equivalent would be ~55%
+      citing inflation as a major concern.
+
+  # -------------------------------------------------------------------
+  # Emigration desire — Egypt
+  # High emigration intent is a structural feature of Egypt's
+  # 18-34 demographic, particularly educated urban males.
+  # -------------------------------------------------------------------
+  - question_topic: desire to emigrate leave country
+    question_type: multiple_choice
+    question_text_example: >
+      Do you have a desire to emigrate and live in another country?
+      (Yes, have concrete plans / Yes, thinking about it / No)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Yes, have concrete plans": 0.09
+        "Yes, thinking about it": 0.37
+        "No": 0.54
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Emigration intent question.
+    applicability_notes: >
+      Intent is highest among 18-34 males with tertiary education (~58% want
+      to emigrate) and lowest among 55+ rural females (~12%). This is one
+      of the most demographically stratified questions in Egypt surveys.
+
+  - question_topic: desire to emigrate leave country
+    question_type: multiple_choice
+    question_text_example: >
+      Do you have a desire to emigrate and live in another country?
+    population: Egypt youth 18–35
+    country_iso: EG
+    demographic_filter:
+      age_band: "18-34"
+    distribution:
+      proportions:
+        "Yes, have concrete plans": 0.16
+        "Yes, thinking about it": 0.42
+        "No": 0.42
+      n_respondents: 900
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Youth (18–35) emigration intent.
+
+  # -------------------------------------------------------------------
+  # Gender equality attitudes — Egypt
+  # WVS Wave 7 / Arab Barometer VII: women's rights and equality
+  # -------------------------------------------------------------------
+  - question_topic: gender equality women rights
+    question_type: multiple_choice
+    question_text_example: >
+      Do you agree that men and women should have equal rights in all areas?
+      (Strongly agree / Agree / Disagree / Strongly disagree)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Strongly agree": 0.18
+        "Agree": 0.34
+        "Disagree": 0.30
+        "Strongly disagree": 0.18
+      n_respondents: 1200
+    source_name: World Values Survey Wave 7
+    source_year: 2022
+    source_url: https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp
+    source_citation: >
+      World Values Survey Association. (2022). World Values Survey Wave 7
+      Egypt Dataset (2018). Vienna: WVSA. Q29 gender equality item.
+    applicability_notes: >
+      WVS Egypt fieldwork was 2018; attitudes may have shifted modestly.
+      Strong gender split: women show ~15 points more support for equality
+      than men. Urban/rural split: ~20 points. Younger cohorts (18-34)
+      show ~10 points more support than 55+.
+
+  # -------------------------------------------------------------------
+  # Religiosity — Egypt (multiple_choice)
+  # -------------------------------------------------------------------
+  - question_topic: religious practice religiosity
+    question_type: multiple_choice
+    question_text_example: >
+      How important is religion in your daily life?
+      (Very important / Somewhat important / Not very important / Not important)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Very important": 0.80
+        "Somewhat important": 0.16
+        "Not very important": 0.03
+        "Not important": 0.01
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Religion importance in daily life.
+    applicability_notes: >
+      Egypt is among the highest-religiosity countries globally by this measure.
+      Consistent across waves (never below 75% "very important" since 2010).
+
+  # -------------------------------------------------------------------
+  # Social trust — Egypt (Likert 1–5)
+  # Gallup World Poll: "Can most people be trusted?"
+  # -------------------------------------------------------------------
+  - question_topic: social trust generalised trust others
+    question_type: likert
+    question_text_example: >
+      In general, how much do you trust other people you don't know personally?
+      (1 = not at all, 5 = completely)
+    population: Egypt adults 15+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      mean: 2.2
+      std_dev: 0.9
+      n_respondents: 1000
+    source_name: Gallup World Poll
+    source_year: 2022
+    source_url: https://www.gallup.com/analytics/318875/global-research.aspx
+    source_citation: >
+      Gallup. (2022). World Poll Egypt data. Social trust item (adapted).
+    applicability_notes: >
+      Egypt has low generalised social trust by global standards, consistent
+      with other MENA countries. High particularised trust (family/community)
+      coexists with low generalised trust — responses may reflect this
+      distinction depending on exact question wording.
+
+  # -------------------------------------------------------------------
+  # Mobile phone / internet usage — Egypt
+  # -------------------------------------------------------------------
+  - question_topic: mobile internet usage digital access
+    question_type: multiple_choice
+    question_text_example: >
+      Do you use a smartphone or mobile internet regularly?
+      (Yes, daily / Yes, occasionally / No, but I have a phone /
+       No phone or very limited access)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Yes, daily": 0.52
+        "Yes, occasionally": 0.14
+        "No, but I have a phone": 0.22
+        "No phone or very limited access": 0.12
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Internet use frequency item.
+    applicability_notes: >
+      Urban internet daily use is ~72% vs rural ~34%. Strong age gradient:
+      18-34 daily use ~74%, 55+ ~28%. GSMA 2024 estimates 57% unique mobile
+      internet subscribers in Egypt.
+
+  # -------------------------------------------------------------------
+  # Mobile money / digital payments — Egypt
+  # -------------------------------------------------------------------
+  - question_topic: mobile money digital payments fintech
+    question_type: multiple_choice
+    question_text_example: >
+      Do you use mobile money or digital payment services such as Fawry,
+      Vodafone Cash, or bank apps?
+      (Yes, regularly / Yes, occasionally / No, never used)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Yes, regularly": 0.28
+        "Yes, occasionally": 0.12
+        "No, never used": 0.60
+      n_respondents: 3000
+    source_name: Central Bank of Egypt Financial Inclusion Report
+    source_year: 2023
+    source_url: https://www.cbe.org.eg/en/financial-inclusion
+    source_citation: >
+      Central Bank of Egypt. (2023). Financial Inclusion Report 2023.
+      Cairo: CBE. Digital payment penetration data.
+    applicability_notes: >
+      CBE reports 30M+ registered mobile wallets (Fawry, Vodafone Cash,
+      Orange Money, Etisalat Cash) as of 2023, but active monthly users
+      are ~40% of registered. Urban youth 18-34 show much higher adoption
+      (~55% regular use). Rural and 55+ cohorts remain predominantly cash.
+
+  # -------------------------------------------------------------------
+  # Savings behaviour — Egypt
+  # -------------------------------------------------------------------
+  - question_topic: savings behaviour saving money
+    question_type: multiple_choice
+    question_text_example: >
+      Did you save any money in the past 12 months?
+      (Yes, in a bank / Yes, informally (gam'iya or at home) /
+       Yes, both / No, could not save anything)
+    population: Egypt adults 15+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "Yes, in a bank": 0.08
+        "Yes, informally (gam'iya or at home)": 0.31
+        "Yes, both": 0.04
+        "No, could not save anything": 0.57
+      n_respondents: 3000
+    source_name: World Bank Global Findex Database 2022
+    source_year: 2022
+    source_url: https://www.worldbank.org/en/publication/globalfindex
+    source_citation: >
+      Demirgüç-Kunt et al. (2022). Global Findex 2022. Egypt savings data.
+      Informal saving categories (including gam'iya/ROSCA) derived from
+      Findex microdata and EFSA Financial Inclusion Survey 2022.
+    applicability_notes: >
+      Gam'iya (rotating savings and credit associations) are the dominant
+      savings mechanism in Egypt, particularly for women and rural households.
+      Findex 2022: only 13% of Egyptians saved at a formal institution;
+      informal saving is substantially higher (~35% including all informal).

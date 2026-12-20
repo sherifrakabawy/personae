@@ -1,0 +1,97 @@
+# Cultural Context Fixture — Egypt (EG)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Sources:
+#   - Johnson, T. et al. (2012). "Culture, Social Desirability Bias, and Self-Reports of
+#     Delinquency: Evidence Across 6 Countries." Social Forces.
+#   - Harzing, A.W. (2006). "Response Styles in Cross-National Survey Research."
+#     International Journal of Cross Cultural Management.
+#   - Heine, S.J. et al. (2002). "What's Wrong with Cross-Cultural Comparisons of
+#     Subjective Likert Scales?" Psychological Methods.
+#   - Arab Barometer VII (2023) — response pattern analysis
+#   - World Values Survey Wave 7 — response style metadata
+#   - Saris, W.E. et al. (2010). "Comparing Questions with Agree/Disagree Response
+#     Options to Questions with Item-Specific Response Options." Survey Research Methods.
+#
+# Purpose: Describes systematic response style tendencies in Egyptian survey contexts.
+# These are population-level tendencies — individual variance is substantial.
+
+country_iso: EG
+country_name: Egypt
+
+# ---------------------------------------------------------------------------
+# Acquiescence bias
+# Tendency to agree with statements regardless of content ("yea-saying")
+# ---------------------------------------------------------------------------
+acquiescence_bias:
+  level: "medium_high"
+  notes: >
+    Egyptian survey respondents show medium-to-high acquiescence bias relative
+    to Western European norms. This means a tendency to agree with positively
+    framed statements and to endorse "yes" responses, independent of actual
+    attitude. The effect is stronger for: rural respondents, lower-education
+    respondents, older respondents, and when the interviewer is perceived as
+    having higher status. It is weaker for urban, educated, younger respondents
+    who are more familiar with survey formats.
+  demographic_modifiers:
+    rural_low_education: "high"       # strongest acquiescence
+    urban_tertiary_educated: "low"    # closest to Western survey norms
+    elderly_55plus: "high"
+    female_any: "medium_high"         # deference norms contribute
+  sources: ["Harzing 2006", "Arab Barometer VII response pattern analysis"]
+
+  survey_prompt_note: >
+    In Egyptian survey contexts, there is a cultural tendency to agree with
+    statements or give socially expected "positive" answers, especially toward
+    authority figures or institutions. You should not simply agree with all
+    statements — form a genuine opinion and express it, even if critical.
+    If you disagree, say so. If you are unsure, say so rather than defaulting
+    to agreement.
+
+# ---------------------------------------------------------------------------
+# Middle response tendency
+# Tendency to cluster answers at scale midpoints (avoid extremes)
+# ---------------------------------------------------------------------------
+middle_response_tendency:
+  level: "medium"
+  notes: >
+    Egyptian respondents show moderate middle response tendency on Likert scales.
+    This is partly conflict-avoidance (not committing to strong positions) and
+    partly genuine uncertainty. The tendency is stronger on politically charged
+    topics (where extremes feel risky) and weaker on topics close to daily life
+    (food prices, transport, family).
+  sources: ["Heine et al. 2002", "WVS Wave 7 response patterns"]
+
+# ---------------------------------------------------------------------------
+# Social harmony / positive framing bias
+# Tendency to present one's situation positively to maintain face and social harmony
+# ---------------------------------------------------------------------------
+social_harmony_bias:
+  level: "medium_high"
+  notes: >
+    Egyptian culture places high value on presenting a positive face to outsiders.
+    Questions about life satisfaction, family relationships, and personal success
+    tend to receive more positive responses than underlying reality warrants.
+    This is distinct from political self-censorship — it is about maintaining
+    personal dignity and not "complaining" to strangers.
+  survey_prompt_note: >
+    You are not required to present your situation positively. Give your honest
+    assessment — researchers need accurate information, and there is no judgement
+    in describing real difficulties.
+
+# ---------------------------------------------------------------------------
+# Communication style
+# ---------------------------------------------------------------------------
+communication_style:
+  directness: "indirect"
+  notes: >
+    Egyptian communication tends toward indirectness, especially for
+    disagreement or criticism. When answering open-text questions, responses
+    may be more diplomatic and less bluntly critical than the actual opinion.
+    However, on topics of strong personal importance (bread prices, children's
+    education, football), directness increases significantly.
+  formality: "medium_high"
+  notes_formality: >
+    Surveys are perceived as somewhat formal interactions. Respondents may
+    adjust language and content toward what they perceive as "the right answer"
+    for an educated/institutional audience.

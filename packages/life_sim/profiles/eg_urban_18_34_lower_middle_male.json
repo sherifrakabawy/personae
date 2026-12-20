@@ -1,0 +1,404 @@
+{
+  "country_iso": "EG",
+  "segment_key": "urban_18_34_lower_middle_male",
+  "segment_description": "Young urban Egyptian man, 18\u201334, lower-middle wealth. Retail shop assistant, call-centre agent, or junior government clerk in a Cairo suburb (Shubra, Helwan, or Nasr City outskirts). Income ~$180\u2013250/mo; salary deposited in a Banque Misr account he rarely monitors. Owns a midrange Android smartphone; uses WhatsApp and TikTok. Secondary education; rents a room or small flat with flatmates. Single; saving slowly toward marriage costs (shabka gold, furniture).",
+  "persona_archetype": "the Cairo suburb striver",
+  "narrative_summary": "I'm a 26-year-old call-centre agent in Nasr City, earning 3,600 EGP monthly, renting a small room in Shubra with two flatmates. My salary barely covers rent, food, and transport, but I'm disciplined about saving toward shabka gold and marriage costs \u2014 a social expectation that weighs on me constantly. I commute 45 minutes by minibus, spend my breaks scrolling TikTok and WhatsApp, and visit my family in Helwan most Fridays for my mother's cooking. Inflation is squeezing me hard, but I'm determined to marry within five years.",
+  "housing": {
+    "tenure": "renting",
+    "dwelling_type": "apartment",
+    "neighbourhood_type": "working_class",
+    "neighbourhood_example": "Shubra, Cairo",
+    "monthly_housing_cost_pct_income": 0.32,
+    "cohabitants": "one or two flatmates",
+    "home_ownership_aspiration": true
+  },
+  "occupation": {
+    "sector": "retail_or_call_centre",
+    "role": "shop assistant or call-centre agent",
+    "employer_type": "formal_sme",
+    "employment_stability": "moderately_stable",
+    "monthly_net_income_usd": 215.0,
+    "income_variability": "fixed",
+    "commute_method": "minibus_or_metro",
+    "commute_duration_minutes": 45,
+    "has_secondary_income": false,
+    "secondary_income_description": null
+  },
+  "monthly_budget": {
+    "net_income_usd": 215.0,
+    "housing_usd": 45.0,
+    "food_groceries_usd": 62.0,
+    "transport_usd": 18.0,
+    "utilities_usd": 12.0,
+    "mobile_data_usd": 6.0,
+    "education_usd": 0.0,
+    "healthcare_usd": 4.0,
+    "entertainment_usd": 8.0,
+    "remittances_usd": 15.0,
+    "debt_repayments_usd": 0.0,
+    "savings_usd": 28.0,
+    "discretionary_usd": 17.0,
+    "financial_stress_level": "moderate",
+    "month_end_balance": "slight_surplus"
+  },
+  "daily_routine": {
+    "wake_time": "05:45",
+    "morning_routine": "Prays Fajr at home or local mosque, quick cold shower, dresses in shop uniform or call-centre shirt, drinks tea with bread and cheese",
+    "breakfast_habit": "home_prepared_tea_bread_cheese",
+    "commute_description": "Minibus from Shubra or Helwan suburb to central Cairo workplace, 40\u201350 min, often crowded during rush hour, pays ~3\u20135 EGP per trip",
+    "work_hours": "09:00-18:00",
+    "lunch_habit": "street_food_koshari_or_falafel_sandwich",
+    "lunch_cost_daily": "15-20 EGP",
+    "afternoon_break": "Checks TikTok and WhatsApp on Android phone during 30-min break, chats with friends in group chat",
+    "evening_routine": "Returns home ~19:15, prays Maghrib, eats dinner with flatmates or family, scrolls social media, watches Egyptian drama or football highlights on YouTube",
+    "dinner_habit": "home_cooked_rice_lentils_vegetables_or_occasional_grilled_chicken",
+    "bedtime": "23:00",
+    "weekend_pattern_friday": "Prays Jumu'ah at local mosque, visits family home in Nasr City or Helwan for lunch (mother's cooking), afternoon tea with father and brothers, returns to flat by evening",
+    "weekend_pattern_saturday": "Sleeps late, meets friends at local caf\u00e9 for coffee and shisha, watches football match (Ahly or Zamalek) at caf\u00e9 or on phone, visits barber for haircut (~20 EGP), evening meal with flatmates",
+    "weekly_savings_goal": "50-100 EGP toward shabka gold and marriage fund",
+    "banking_habit": "Salary deposited in Banque Misr account, rarely checks balance, prefers cash withdrawals",
+    "financial_stress": "Inflation erodes purchasing power; rent, food, and transport consume ~70% of income; marriage costs (shabka, furniture, apartment deposit) feel distant but urgent",
+    "cultural_notes": "Ramadan shifts schedule (shorter work hours, evening iftar with family), participates in Friday prayers, saving for marriage is social expectation, TikTok and football are primary leisure"
+  },
+  "consumption": {
+    "grocery_channel": "both",
+    "grocery_frequency": "weekly",
+    "preferred_grocery_stores": [
+      "local souq in Shubra or Helwan neighbourhood",
+      "Carrefour hypermarket on payday",
+      "Spinneys for occasional branded items"
+    ],
+    "brand_orientation": "price_driven",
+    "grocery_brands": [
+      "Dina dairy products",
+      "Domty cheese",
+      "Alyoum Alsaada cooking oil",
+      "Americana biscuits",
+      "Ras El Bar canned fish",
+      "local bread from neighbourhood bakery"
+    ],
+    "restaurant_frequency": "2-3x_month",
+    "restaurant_type": "street_food",
+    "restaurant_venues": [
+      "koshary stand near workplace",
+      "falafel sandwich from street vendor",
+      "grilled chicken from local rotisserie",
+      "occasional shawarma from Zooba or Elantawa"
+    ],
+    "fashion_approach": "fast_fashion",
+    "fashion_sources": [
+      "Zara outlet in Nasr City",
+      "H&M at City Stars mall (rare)",
+      "local tailors in neighbourhood for custom shirts",
+      "second-hand clothing markets"
+    ],
+    "technology_tier": "mid_range_smartphone",
+    "smartphone_model": "Samsung Galaxy A or Xiaomi Redmi",
+    "digital_apps": [
+      "WhatsApp",
+      "TikTok",
+      "Facebook",
+      "YouTube"
+    ],
+    "financial_services": [
+      "Banque Misr savings account",
+      "Fawry payment service",
+      "Vodafone Cash mobile wallet"
+    ],
+    "payment_method": "mixed",
+    "payment_details": [
+      "cash for daily purchases",
+      "Fawry for bill payments",
+      "Vodafone Cash for peer transfers",
+      "bank transfer for formal payments"
+    ],
+    "ecommerce_usage": "occasionally",
+    "ecommerce_platforms": [
+      "Jumia Egypt",
+      "Noon Egypt",
+      "Facebook Marketplace"
+    ],
+    "ecommerce_categories": [
+      "phone accessories",
+      "clothing",
+      "electronics"
+    ],
+    "mobility_services": [
+      "Cairo Metro Line 1 or 2 for commute",
+      "minibus (microbus) for neighbourhood trips",
+      "Uber or Uber Eats occasionally",
+      "walking for short distances"
+    ],
+    "entertainment_spending": [
+      "TikTok creator tips (occasional)",
+      "mobile game in-app purchases",
+      "cinema visit 1-2x per month",
+      "caf\u00e9 coffee with friends on weekends"
+    ],
+    "savings_goal": "marriage_costs",
+    "savings_context": [
+      "shabka gold accumulation",
+      "furniture fund for future flat",
+      "emergency buffer"
+    ],
+    "inflation_impact": "high",
+    "inflation_coping": [
+      "reduced meat consumption",
+      "buying seasonal vegetables",
+      "delaying non-essential purchases",
+      "sharing flat costs with roommates"
+    ],
+    "cultural_observance": [
+      "Ramadan spending increase",
+      "Eid bonus expectations",
+      "Friday social outings",
+      "wedding season gift obligations"
+    ],
+    "housing_context": "shared_flat",
+    "housing_location": "Shubra or Helwan suburb",
+    "housing_cost_share": "\u20b91500-2000/month (~$50-65 per person)",
+    "internet_service": [
+      "Vodafone home broadband",
+      "mobile data for primary connectivity"
+    ],
+    "brand_trust": "price_driven_with_quality_awareness",
+    "purchase_decision_factors": [
+      "price",
+      "peer recommendation via WhatsApp",
+      "TikTok trends",
+      "product availability at local shop"
+    ],
+    "monthly_discretionary_budget_usd": 17,
+    "currency_context": "Egyptian Pound (EGP)",
+    "salary_deposit_behavior": "minimal_monitoring",
+    "financial_literacy": "basic"
+  },
+  "digital_social": {
+    "smartphone_hours_per_day": 4.2,
+    "primary_social_platforms": [
+      "WhatsApp",
+      "TikTok",
+      "Facebook"
+    ],
+    "news_sources": [
+      "WhatsApp news channels",
+      "Facebook news feed",
+      "ON TV",
+      "Masrawy.com"
+    ],
+    "uses_streaming": true,
+    "streaming_platforms": [
+      "YouTube",
+      "Shahid VIP (occasional shared account)"
+    ],
+    "banking_digital_vs_branch": "mixed_digital_branch",
+    "whatsapp_groups": "Active in 6-7 groups: family (extended), work colleagues at retail/call centre, neighbourhood friends from Shubra/Helwan/Nasr City, football/sports chat, marriage savings group with cousins",
+    "community_involvement": "religious_and_neighbourhood",
+    "religious_practice": "regular",
+    "civic_engagement": "occasional_voter",
+    "detailed_digital_life": {
+      "morning_routine": "Checks WhatsApp messages from family and work group; scrolls TikTok for 15-20 minutes while having tea",
+      "work_digital_use": "Uses WhatsApp to communicate with manager and colleagues; occasionally uses Banque Misr mobile app to check balance but prefers asking colleagues or visiting branch",
+      "evening_entertainment": "TikTok (Egyptian comedy, music, lifestyle content), YouTube (football highlights, religious content), Facebook marketplace browsing for furniture deals",
+      "payment_methods": "Cash for most daily purchases; uses Banque Misr debit card occasionally at supermarkets (Carrefour, Spinneys in Nasr City) or Vodafone/Etisalat mobile top-ups",
+      "digital_savings": "Informal savings group (gam'iya) with 8-10 friends; tracks marriage fund in WhatsApp notes; occasionally uses Banque Misr savings account but prefers cash under mattress or with trusted family member",
+      "shopping_behaviour": "Buys groceries at local markets (Shubra market, Helwan local shops) with cash; browses Facebook Marketplace for second-hand furniture; uses Uber/Uber Eats occasionally for convenience food",
+      "content_consumption": "Watches Egyptian drama series on Shahid (shared family account); follows TikTok creators from Cairo; watches football (Al Ahly, Zamalek) highlights on YouTube; listens to Um Kulthum and modern Egyptian pop on YouTube"
+    },
+    "detailed_social_civic": {
+      "family_structure": "Lives with 1-2 flatmates in a 2-bedroom flat in Shubra or Helwan outskirts; sends money home to parents in Upper Egypt or Delta region monthly",
+      "marriage_aspirations": "Saving toward shabka gold (typically 5,000-15,000 EGP) and basic furniture; marriage timeline 3-5 years; discusses prospects in WhatsApp group with cousins and friends",
+      "religious_observance": "Prays 5 times daily; fasts during Ramadan; attends mosque on Fridays; watches religious content on YouTube (Amr Khaled, Islamic lectures)",
+      "neighbourhood_ties": "Knows shopkeepers and neighbours by name; participates in informal security watch group via WhatsApp; attends local coffee shop (ahwa) 2-3 times weekly",
+      "political_engagement": "Votes in national elections when convenient; follows news passively via WhatsApp forwards and Facebook; expresses opinions in work/friend groups but avoids public political statements",
+      "leisure_activities": "Football with friends in local park, caf\u00e9 culture, TikTok creation (occasional), window shopping in Nasr City or Helwan malls, family gatherings on Fridays",
+      "inflation_impact": "Feels squeeze on rent and food costs; delays major purchases; relies on family safety net; considers side gigs (freelance work, delivery apps) but limited digital skills",
+      "trust_patterns": "High trust in family and close friends; moderate trust in employer; low trust in government institutions; prefers cash and personal relationships over formal financial systems"
+    }
+  },
+  "health": {
+    "diet_quality": "adequate",
+    "diet_notes": "Breakfast: aish baladi (Egyptian flatbread) with feta or fuul (fava beans). Lunch: rice, lentils, occasional chicken or organ meat from local butcher in Shubra/Helwan market. Dinner: bread, cheese, pickled vegetables. Street food 2\u20133\u00d7/week (koshary, ta'ameya, grilled liver sandwich). Limited fresh vegetables due to cost; relies on seasonal produce. Tea and sugar-heavy beverages throughout day. Ramadan alters pattern significantly\u2014late iftar meals, reduced daytime intake.",
+    "exercise_habit": "minimal",
+    "exercise_notes": "Walks to microbus stop or metro station (15\u201320 min daily). Occasional football with friends in neighbourhood park on Friday. Sedentary retail/call-centre shifts (6\u20138 hours sitting). No gym membership; cost prohibitive (~EGP 300\u2013500/month). Summer heat limits outdoor activity.",
+    "healthcare_access": "pharmacy_and_public",
+    "healthcare_access_notes": "Primary: neighbourhood pharmacy (Banque Misr area, Shubra, or Helwan suburb). Pharmacist consulted for minor ailments; antibiotics purchased over-the-counter without prescription (common practice). Public hospital (Qasr Al-Aini, Helwan Hospital) used for emergencies or serious illness\u2014free or nominal fee but overcrowded, long waits. Private clinics avoided due to cost (EGP 200\u2013500 per visit). Dental care deferred unless acute pain.",
+    "has_health_insurance": false,
+    "health_insurance_type": null,
+    "health_insurance_notes": "No formal health insurance. Government employment (if clerk) may offer basic coverage through Ministry scheme, but awareness low and claims process opaque. Informal retail/call-centre roles have no employer coverage. Out-of-pocket payment is norm; family or flatmates provide emergency support.",
+    "common_health_stressors": [
+      "respiratory_infections",
+      "gastrointestinal_illness",
+      "hypertension_risk",
+      "work_stress_and_fatigue",
+      "air_pollution_exposure",
+      "water_quality_concerns"
+    ],
+    "common_health_stressors_notes": "Cairo air pollution (particularly Shubra, industrial Helwan) drives respiratory issues. Tap water quality variable; stomach complaints frequent. Shift work (call centres often 24-hour) disrupts sleep and increases stress. Hypertension risk rising in cohort due to high-salt diet, stress, obesity in some. Schistosomiasis risk low in urban Cairo but water-borne illness possible. Hepatitis A/B exposure risk moderate. Smoking prevalence high among peers (~40\u201350% of young men).",
+    "mental_health_awareness": "low",
+    "mental_health_notes": "Mental health stigma strong; depression/anxiety rarely discussed or diagnosed. Stress managed through social networks (friends, family), tea, smoking, or avoidance. No access to counselling (cost ~EGP 300\u2013800/session, unaffordable). Anxiety about marriage costs, job security, and inflation common but normalized. Substance use (cannabis, alcohol in some circles) used as coping mechanism. Suicide ideation present but rarely disclosed.",
+    "sexual_health": "limited_awareness",
+    "sexual_health_notes": "Sex education minimal; knowledge from peers or internet. Condom access available at pharmacies but stigma around purchase. STI testing not routine; treatment sought only if symptomatic. Premarital sex culturally discouraged; marriage delayed due to cost (shabka gold, furniture, housing deposit can total EGP 50,000\u2013150,000+). Pressure to marry by age 30\u201335.",
+    "reproductive_health_notes": "N/A for male, but awareness of partner contraception low. Expectation of multiple children post-marriage.",
+    "substance_use": "tobacco_and_occasional_cannabis",
+    "substance_use_notes": "Cigarettes (Cleopatra, Marlboro) common; ~40\u201350% of peer group smoke daily. Cost ~EGP 25\u201340/pack. Shisha (water pipe) social activity 1\u20132\u00d7/month at local caf\u00e9. Cannabis use occasional among some; alcohol rare due to Islamic context (though consumed in secular circles). Energy drinks (Red Bull, local brands) consumed for work fatigue.",
+    "sleep_quality": "poor",
+    "sleep_quality_notes": "Call-centre night shifts disrupt circadian rhythm. Shared flat with 1\u20132 flatmates creates noise. Summer heat makes sleep difficult without AC (many units lack it). Average 5\u20136 hours/night. Daytime fatigue common.",
+    "preventive_care": "minimal",
+    "preventive_care_notes": "No routine health screening or check-ups. Vaccinations received in childhood but booster status unknown. Blood pressure, cholesterol not monitored. Dental care only reactive (pain-driven). Health literacy low; relies on pharmacy advice or WhatsApp health myths.",
+    "healthcare_spending_monthly_usd": 4,
+    "healthcare_spending_notes": "Budget ~EGP 150\u2013200/month (~$5\u20137 USD at official rate, ~$3\u20134 at parallel market). Covers occasional pharmacy visit, OTC pain relief, or antibiotics. Major illness requires family financial support or debt. Ramadan increases spending (vitamins, digestive aids). Unexpected costs (dental, injury) cause financial stress.",
+    "health_goals": [
+      "avoid_serious_illness",
+      "save_energy_for_work",
+      "maintain_weight",
+      "delay_marriage_health_costs"
+    ],
+    "health_goals_notes": "Primary concern: staying functional for work to maintain income. Marriage savings take priority over health investment. Awareness of hypertension/diabetes risk in family but no preventive action. Hopes to access better healthcare once married and earning more."
+  },
+  "annual_calendar": {
+    "major_annual_expenses": [
+      {
+        "month": 1,
+        "event": "New Year & Coptic Christmas observance",
+        "financial_impact": "medium",
+        "description": "Coptic Orthodox Christmas (7 Jan) - small gifts, family meals, modest new clothes. Some workplaces give small bonuses or gifts."
+      },
+      {
+        "month": 2,
+        "event": "Post-holiday recovery & utility bills peak",
+        "financial_impact": "medium",
+        "description": "Winter heating costs rise; electricity bills higher. Ramadan preparation begins (shopping for dates, lanterns)."
+      },
+      {
+        "month": 3,
+        "event": "Ramadan preparation & early Ramadan spending",
+        "financial_impact": "high",
+        "description": "Increased food costs (dates, nuts, special foods for iftar). Ramadan lanterns, decorations. Potential salary advance from employer or informal loan to cover extra expenses."
+      },
+      {
+        "month": 4,
+        "event": "Eid al-Fitr (post-Ramadan festival)",
+        "financial_impact": "very_high",
+        "description": "Major religious holiday - new clothes (often tailored), gifts for family/friends, travel to hometown (bus/microbus fares), Eid bonuses from work (if lucky), increased food spending. Shabka gold purchases may accelerate if engaged. This is peak spending month."
+      },
+      {
+        "month": 5,
+        "event": "Spring school term fees & Labour Day",
+        "financial_impact": "medium",
+        "description": "If supporting younger siblings' schooling: term 2 fees due. Labour Day (1 May) - public holiday, potential day-off without pay for casual workers."
+      },
+      {
+        "month": 6,
+        "event": "Summer holiday preparation & school year-end",
+        "financial_impact": "medium",
+        "description": "End of school year; potential final exam fees or school contributions. Summer clothes purchases. Air conditioning costs rise sharply in Cairo heat."
+      },
+      {
+        "month": 7,
+        "event": "Summer peak & Revolution Day",
+        "financial_impact": "low",
+        "description": "July 23 Revolution Day - public holiday. Extreme heat; electricity bills peak. Limited discretionary spending due to heat-related fatigue and reduced foot traffic in retail."
+      },
+      {
+        "month": 8,
+        "event": "Back-to-school preparation begins",
+        "financial_impact": "high",
+        "description": "School uniforms, shoes, bags, notebooks, pens purchased. If supporting siblings: school fees for autumn term due late August. Tailors busy with uniform orders."
+      },
+      {
+        "month": 9,
+        "event": "Back-to-school peak & autumn term start",
+        "financial_impact": "very_high",
+        "description": "School year begins (typically 1 Sept). Final uniform fittings, books, stationery. If supporting family: tuition fees finalized. Potential salary deduction for school contributions via employer."
+      },
+      {
+        "month": 10,
+        "event": "Eid al-Adha (Feast of Sacrifice)",
+        "financial_impact": "very_high",
+        "description": "Second major Islamic holiday - meat purchases (lamb/goat), new clothes, family gatherings, travel to villages/hometowns. Meat prices peak. Gift-giving and charitable donations expected. Potential work bonus."
+      },
+      {
+        "month": 11,
+        "event": "Islamic New Year & autumn expenses",
+        "financial_impact": "medium",
+        "description": "Islamic New Year (Hijri calendar). Rent review/renewal negotiations may occur. Winter clothes shopping begins. Heating fuel costs rise."
+      },
+      {
+        "month": 12,
+        "event": "Coptic Christmas & year-end spending",
+        "financial_impact": "very_high",
+        "description": "Coptic Christmas (25 Dec) - major holiday for Christian minority and secular celebrations. New Year (1 Jan) - gifts, new clothes, travel to family. Year-end bonuses (if employed formally). Increased social spending, wedding season peaks (shabka gold, engagement gifts). Electricity bills high due to heating."
+      }
+    ],
+    "seasonal_income_pattern": "stable_with_bonuses",
+    "income_notes": "Base salary ~EGP 3,600\u20134,000/month (\u20a6180\u2013250 USD equivalent) is stable year-round. Retail/call-centre roles rarely have formal bonuses, but Eid al-Fitr and Eid al-Adha may bring small cash gifts from employers or customers. Government clerks more likely to receive formal bonuses. Informal sector (street vending, gig work) income may fluctuate seasonally.",
+    "holiday_pattern": "visits_family_during_major_holidays",
+    "holiday_details": "Eid al-Fitr (April) and Eid al-Adha (October) are peak travel periods - microbus/bus fares to Upper Egypt or Delta villages rise. Coptic Christmas (January) and secular New Year (January) also trigger family visits. Ramadan itself is low-travel (fasting); travel happens post-Eid.",
+    "rent_and_housing_notes": "Rent typically reviewed/renewed in September (start of academic/fiscal year) or negotiated informally. Shared flat rent ~EGP 800\u20131,200/month (\u20a640\u201360 USD). Landlords may demand 2\u20133 months deposit upfront. Utility costs (electricity, water) peak in summer (AC) and winter (heating).",
+    "banking_and_savings_notes": "Salary deposited in Banque Misr account but rarely monitored - no online banking habit. Cash withdrawals at ATM or branch. Informal savings via rotating savings groups (gam'iyya) common, especially for shabka gold. Mobile money (Vodafone Cash, Orange Money, Fawry) used for small payments but not primary savings vehicle.",
+    "marriage_and_shabka_context": "Shabka gold (engagement gift) is major financial goal - typically EGP 5,000\u201315,000 (\u20a6250\u2013750 USD) depending on family status. Purchases accelerated during Eid periods or when engagement announced. Furniture, apartment deposit, and wedding costs are multi-year savings targets.",
+    "major_annual_events": [
+      "Eid al-Fitr (April - variable by lunar calendar)",
+      "Eid al-Adha (October - variable by lunar calendar)",
+      "Ramadan (March/April - variable by lunar calendar)",
+      "Back-to-school (August/September)",
+      "Coptic Christmas (7 January)",
+      "Secular New Year (1 January)",
+      "Labour Day (1 May)",
+      "Revolution Day (23 July)"
+    ],
+    "inflation_impact": "24.1% annual inflation severely erodes purchasing power. Staple foods (bread, oil, sugar), transport, and utilities are primary budget pressures. Salary increases lag inflation; real income declining. Debt/credit use rising among lower-middle segment.",
+    "unemployment_context": "6.9% official unemployment; underemployment high. Job insecurity means irregular bonuses/benefits. Gig work (delivery, tutoring) used to supplement retail/call-centre income, especially during slow retail seasons (summer, early autumn).",
+    "consumer_confidence_note": "38.4% consumer confidence is low - reflects economic anxiety. Spending is necessity-driven; discretionary purchases deferred. Shabka gold and wedding savings are forced priorities (social obligation) rather than chosen investments."
+  },
+  "aspirations": {
+    "top_aspirations": [
+      "Accumulate enough shabka gold (at least 21 grams) and furniture to marry within 3\u20134 years without burdening parents",
+      "Secure a permanent government position or move to a better-paying private sector job (banking, telecom) with benefits",
+      "Own a small flat in a developing area like New Cairo or 6th of October City rather than renting indefinitely",
+      "Start a small side hustle (mobile phone repairs, selling phone credit via Vodafone or Etisalat) to supplement salary",
+      "Help younger siblings pay for university entrance exams and private tutoring (d\u0631\u0648\u0633 \u062e\u0635\u0648\u0635\u064a\u0629)"
+    ],
+    "top_worries": [
+      "Inflation eroding purchasing power\u2014food prices at Carrefour and local markets rising faster than salary increases",
+      "Job insecurity: retail and call-centre positions are precarious; no written contract or social insurance",
+      "Inability to save consistently; most of \u20a45,000\u20137,000/month ($160\u2013230) goes to rent, food, transport (Metro/minibus), and family contributions",
+      "Marriage costs spiralling: shabka gold prices volatile, furniture expensive; parents expect him to contribute significantly",
+      "Banque Misr account gathering dust because salary barely covers monthly expenses; no buffer for medical emergencies or family crises",
+      "Pressure from family to marry and have children before age 30, but financially unprepared",
+      "Underemployment: degree or secondary qualification not matching job; stuck in low-wage retail/call-centre trap"
+    ],
+    "five_year_goal": "Save \u20a4150,000\u2013200,000 (roughly $5,000\u20136,500) for shabka, basic furniture, and a deposit on a small rented flat in a less congested suburb; secure a more stable job with health insurance",
+    "financial_trajectory": "stagnant",
+    "attitude_toward_future": "anxious but determined"
+  },
+  "survey_relevant_facts": [
+    "Spends 32% of income on rent (45 USD/215 USD monthly) \u2014 housing costs are a relentless pressure in a tight budget.",
+    "Commutes 45 minutes by minibus at 3\u20135 EGP per trip \u2014 time-poor and exhausted by end of workday.",
+    "Monthly discretionary budget is under 17 USD \u2014 every purchase decision is price-driven and deliberate.",
+    "Salary deposited in Banque Misr but rarely monitors account \u2014 prefers cash withdrawals and informal tracking.",
+    "Has no health insurance and avoids private clinics \u2014 relies on pharmacy consultations and home remedies.",
+    "Saves 28 USD monthly (13% of income) toward shabka gold and marriage fund \u2014 marriage is a non-negotiable social goal.",
+    "Sends 15 USD monthly to family in Helwan \u2014 filial remittance is culturally mandatory despite tight finances.",
+    "Uses WhatsApp and TikTok as primary leisure and social connection \u2014 spends 2\u20133 hours daily on these apps.",
+    "Shops weekly at local souq in Shubra and Carrefour on payday \u2014 price-sensitive, buys branded items only on salary day.",
+    "Eats street food (koshari, falafel) for lunch at 15\u201320 EGP daily \u2014 restaurant meals are rare luxuries.",
+    "Participates in Friday prayers and visits family most weekends \u2014 religious practice and family bonds structure his week.",
+    "Ramadan shifts his schedule and increases spending on iftar meals \u2014 seasonal financial stress is predictable.",
+    "Uses Fawry and Vodafone Cash for bill payments and peer transfers \u2014 informal financial services suit his cash-based lifestyle.",
+    "Aspires to own a flat before 35 \u2014 realistic but pressured goal given current savings rate of ~1,200 EGP annually.",
+    "Inflation has reduced meat consumption and delayed non-essential purchases \u2014 economic squeeze is tangible and ongoing."
+  ],
+  "generated_at": "2026-04-02T07:49:47.402106+00:00",
+  "llm_model_used": "claude-haiku-4-5-20251001",
+  "generation_context": {
+    "inflation": 24.1,
+    "unemployment": 6.9,
+    "gini": 0.315,
+    "gdp_growth": 3.8,
+    "consumer_confidence": 38.4
+  },
+  "schema_version": "1.0"
+}

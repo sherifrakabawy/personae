@@ -1,0 +1,1000 @@
+{
+  "_meta": {
+    "description": "Adult (18+) population demographic distributions by country.",
+    "sources": {
+      "age_gender": "UN World Population Prospects 2024, medium variant, 2025 estimates",
+      "residence": "World Bank World Development Indicators 2023",
+      "education": "UNESCO Institute for Statistics / Barro-Lee 2020 / national statistical offices (25+ population, latest ~2021-2023)",
+      "wealth_tier": "World Bank Poverty and Inequality Platform / DHS wealth quintile methodology 2020-2023",
+      "employment_status": "ILO ILOSTAT 2023; formal/informal split from ILO World Employment and Social Outlook 2023",
+      "marital_status": "UN Demographic Yearbook 2022 / DHS Programme country reports",
+      "religion": "Pew Research Center Global Religious Futures 2020 projections",
+      "mobile_access": "GSMA Mobile Economy reports 2024 / ITU ICT Development Index 2023",
+      "region": "National statistical offices; proportions based on latest census/population estimates",
+      "migration_status": "World Bank Migration and Remittances 2023 / UNHCR / IOM",
+      "household_size": "UN Household Size and Composition 2022 / DHS Programme"
+    },
+    "notes": [
+      "Age shares are proportions of the 18+ adult population only.",
+      "Education buckets: primary = completed primary or less (incl. no schooling); secondary = completed secondary but not tertiary; tertiary = any tertiary.",
+      "Wealth tiers: low = bottom ~30% by consumption/asset index; lower_middle = next ~30%; upper_middle = next ~25%; high = top ~15%.",
+      "Employment: formal_employed = wage employment with social protection; informal_employed = wage employment without; self_employed = own-account/family business; unemployed = actively seeking; not_in_labor_force = students, homemakers, retired.",
+      "Mobile access: smartphone = internet-capable device owned or regularly used; basic_phone = voice/SMS only; no_phone = no personal mobile.",
+      "Migration: non_migrant = born/raised in current location; internal_migrant = moved within country; international = born abroad or returned from >1yr abroad.",
+      "Household size labels: 1-2, 3-4, 5-6, 7+.",
+      "All proportions within a dimension sum to 1.0 (±0.01 rounding tolerance).",
+      "schema_version 2.0 — added wealth_tier, employment_status, marital_status, religion, mobile_access, region, migration_status, household_size."
+    ],
+    "schema_version": "2.0",
+    "generated": "2026-04-01"
+  },
+  "countries": {
+    "NG": {
+      "name": "Nigeria",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.52},
+            {"label": "35-54", "weight": 0.33},
+            {"label": "55+",   "weight": 0.15}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.50},
+            {"label": "female", "weight": 0.50}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.54},
+            {"label": "rural", "weight": 0.46}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.44},
+            {"label": "secondary", "weight": 0.43},
+            {"label": "tertiary",  "weight": 0.13}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.40},
+            {"label": "lower_middle", "weight": 0.30},
+            {"label": "upper_middle", "weight": 0.20},
+            {"label": "high",         "weight": 0.10}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.10},
+            {"label": "informal_employed", "weight": 0.55},
+            {"label": "self_employed",     "weight": 0.20},
+            {"label": "unemployed",        "weight": 0.05},
+            {"label": "not_in_labor_force","weight": 0.10}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.62},
+            {"label": "single",   "weight": 0.28},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.03}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Muslim",      "weight": 0.53},
+            {"label": "Christian",   "weight": 0.46},
+            {"label": "traditional", "weight": 0.01}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.45},
+            {"label": "basic_phone", "weight": 0.45},
+            {"label": "no_phone",    "weight": 0.10}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "north_west",   "weight": 0.24},
+            {"label": "south_west",   "weight": 0.25},
+            {"label": "north_east",   "weight": 0.13},
+            {"label": "south_east",   "weight": 0.20},
+            {"label": "north_central","weight": 0.18}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",       "weight": 0.75},
+            {"label": "internal_migrant",  "weight": 0.20},
+            {"label": "international",     "weight": 0.05}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.06},
+            {"label": "3-4", "weight": 0.20},
+            {"label": "5-6", "weight": 0.30},
+            {"label": "7+",  "weight": 0.44}
+          ]
+        }
+      }
+    },
+    "EG": {
+      "name": "Egypt",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.47},
+            {"label": "35-54", "weight": 0.34},
+            {"label": "55+",   "weight": 0.19}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.51},
+            {"label": "female", "weight": 0.49}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.43},
+            {"label": "rural", "weight": 0.57}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.36},
+            {"label": "secondary", "weight": 0.42},
+            {"label": "tertiary",  "weight": 0.22}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.30},
+            {"label": "lower_middle", "weight": 0.35},
+            {"label": "upper_middle", "weight": 0.25},
+            {"label": "high",         "weight": 0.10}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.22},
+            {"label": "informal_employed", "weight": 0.38},
+            {"label": "self_employed",     "weight": 0.15},
+            {"label": "unemployed",        "weight": 0.07},
+            {"label": "not_in_labor_force","weight": 0.18}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.65},
+            {"label": "single",   "weight": 0.26},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.02}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Muslim",    "weight": 0.90},
+            {"label": "Christian", "weight": 0.10}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.60},
+            {"label": "basic_phone", "weight": 0.30},
+            {"label": "no_phone",    "weight": 0.10}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "greater_cairo",      "weight": 0.28},
+            {"label": "lower_egypt_delta",  "weight": 0.38},
+            {"label": "upper_egypt",        "weight": 0.26},
+            {"label": "suez_canal_sinai",   "weight": 0.08}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.76},
+            {"label": "internal_migrant", "weight": 0.19},
+            {"label": "international",    "weight": 0.05}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.08},
+            {"label": "3-4", "weight": 0.30},
+            {"label": "5-6", "weight": 0.35},
+            {"label": "7+",  "weight": 0.27}
+          ]
+        }
+      }
+    },
+    "KE": {
+      "name": "Kenya",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.53},
+            {"label": "35-54", "weight": 0.32},
+            {"label": "55+",   "weight": 0.15}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.50},
+            {"label": "female", "weight": 0.50}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.29},
+            {"label": "rural", "weight": 0.71}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.42},
+            {"label": "secondary", "weight": 0.43},
+            {"label": "tertiary",  "weight": 0.15}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.35},
+            {"label": "lower_middle", "weight": 0.30},
+            {"label": "upper_middle", "weight": 0.25},
+            {"label": "high",         "weight": 0.10}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.18},
+            {"label": "informal_employed", "weight": 0.50},
+            {"label": "self_employed",     "weight": 0.18},
+            {"label": "unemployed",        "weight": 0.05},
+            {"label": "not_in_labor_force","weight": 0.09}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.60},
+            {"label": "single",   "weight": 0.28},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.05}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Christian",   "weight": 0.85},
+            {"label": "Muslim",      "weight": 0.11},
+            {"label": "traditional", "weight": 0.04}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.55},
+            {"label": "basic_phone", "weight": 0.35},
+            {"label": "no_phone",    "weight": 0.10}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "nairobi",     "weight": 0.10},
+            {"label": "central",     "weight": 0.12},
+            {"label": "rift_valley", "weight": 0.26},
+            {"label": "nyanza",      "weight": 0.13},
+            {"label": "western",     "weight": 0.14},
+            {"label": "eastern",     "weight": 0.15},
+            {"label": "coast",       "weight": 0.10}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.70},
+            {"label": "internal_migrant", "weight": 0.25},
+            {"label": "international",    "weight": 0.05}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.08},
+            {"label": "3-4", "weight": 0.25},
+            {"label": "5-6", "weight": 0.35},
+            {"label": "7+",  "weight": 0.32}
+          ]
+        }
+      }
+    },
+    "ZA": {
+      "name": "South Africa",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.46},
+            {"label": "35-54", "weight": 0.35},
+            {"label": "55+",   "weight": 0.19}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.48},
+            {"label": "female", "weight": 0.52}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.68},
+            {"label": "rural", "weight": 0.32}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.24},
+            {"label": "secondary", "weight": 0.58},
+            {"label": "tertiary",  "weight": 0.18}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.30},
+            {"label": "lower_middle", "weight": 0.30},
+            {"label": "upper_middle", "weight": 0.25},
+            {"label": "high",         "weight": 0.15}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.35},
+            {"label": "informal_employed", "weight": 0.20},
+            {"label": "self_employed",     "weight": 0.10},
+            {"label": "unemployed",        "weight": 0.25},
+            {"label": "not_in_labor_force","weight": 0.10}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.35},
+            {"label": "single",   "weight": 0.50},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.08}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Christian",   "weight": 0.86},
+            {"label": "no_religion", "weight": 0.11},
+            {"label": "Muslim",      "weight": 0.02},
+            {"label": "Hindu",       "weight": 0.01}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.75},
+            {"label": "basic_phone", "weight": 0.20},
+            {"label": "no_phone",    "weight": 0.05}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "gauteng",       "weight": 0.26},
+            {"label": "kwazulu_natal", "weight": 0.20},
+            {"label": "western_cape",  "weight": 0.12},
+            {"label": "eastern_cape",  "weight": 0.12},
+            {"label": "limpopo",       "weight": 0.10},
+            {"label": "other",         "weight": 0.20}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.70},
+            {"label": "internal_migrant", "weight": 0.22},
+            {"label": "international",    "weight": 0.08}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.20},
+            {"label": "3-4", "weight": 0.35},
+            {"label": "5-6", "weight": 0.30},
+            {"label": "7+",  "weight": 0.15}
+          ]
+        }
+      }
+    },
+    "US": {
+      "name": "United States",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.30},
+            {"label": "35-54", "weight": 0.33},
+            {"label": "55+",   "weight": 0.37}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.49},
+            {"label": "female", "weight": 0.51}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.83},
+            {"label": "rural", "weight": 0.17}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.10},
+            {"label": "secondary", "weight": 0.53},
+            {"label": "tertiary",  "weight": 0.37}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.20},
+            {"label": "lower_middle", "weight": 0.25},
+            {"label": "upper_middle", "weight": 0.35},
+            {"label": "high",         "weight": 0.20}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.55},
+            {"label": "informal_employed", "weight": 0.05},
+            {"label": "self_employed",     "weight": 0.10},
+            {"label": "unemployed",        "weight": 0.04},
+            {"label": "not_in_labor_force","weight": 0.26}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.48},
+            {"label": "single",   "weight": 0.33},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.12}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Christian",   "weight": 0.63},
+            {"label": "no_religion", "weight": 0.29},
+            {"label": "other",       "weight": 0.08}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.91},
+            {"label": "basic_phone", "weight": 0.05},
+            {"label": "no_phone",    "weight": 0.04}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "south",     "weight": 0.38},
+            {"label": "west",      "weight": 0.24},
+            {"label": "midwest",   "weight": 0.21},
+            {"label": "northeast", "weight": 0.17}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.69},
+            {"label": "internal_migrant", "weight": 0.18},
+            {"label": "international",    "weight": 0.13}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.35},
+            {"label": "3-4", "weight": 0.35},
+            {"label": "5-6", "weight": 0.22},
+            {"label": "7+",  "weight": 0.08}
+          ]
+        }
+      }
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.28},
+            {"label": "35-54", "weight": 0.34},
+            {"label": "55+",   "weight": 0.38}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.49},
+            {"label": "female", "weight": 0.51}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.84},
+            {"label": "rural", "weight": 0.16}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.20},
+            {"label": "secondary", "weight": 0.47},
+            {"label": "tertiary",  "weight": 0.33}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.20},
+            {"label": "lower_middle", "weight": 0.28},
+            {"label": "upper_middle", "weight": 0.32},
+            {"label": "high",         "weight": 0.20}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.60},
+            {"label": "informal_employed", "weight": 0.05},
+            {"label": "self_employed",     "weight": 0.12},
+            {"label": "unemployed",        "weight": 0.04},
+            {"label": "not_in_labor_force","weight": 0.19}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.48},
+            {"label": "single",   "weight": 0.30},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.15}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Christian",   "weight": 0.46},
+            {"label": "no_religion", "weight": 0.37},
+            {"label": "Muslim",      "weight": 0.07},
+            {"label": "Hindu",       "weight": 0.04},
+            {"label": "other",       "weight": 0.06}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.88},
+            {"label": "basic_phone", "weight": 0.07},
+            {"label": "no_phone",    "weight": 0.05}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "london",              "weight": 0.13},
+            {"label": "england_south_east",  "weight": 0.17},
+            {"label": "england_midlands_north","weight": 0.40},
+            {"label": "scotland",            "weight": 0.09},
+            {"label": "wales",               "weight": 0.05},
+            {"label": "northern_ireland",    "weight": 0.03},
+            {"label": "england_other",       "weight": 0.13}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.73},
+            {"label": "internal_migrant", "weight": 0.14},
+            {"label": "international",    "weight": 0.13}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.35},
+            {"label": "3-4", "weight": 0.38},
+            {"label": "5-6", "weight": 0.20},
+            {"label": "7+",  "weight": 0.07}
+          ]
+        }
+      }
+    },
+    "IN": {
+      "name": "India",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.40},
+            {"label": "35-54", "weight": 0.36},
+            {"label": "55+",   "weight": 0.24}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.52},
+            {"label": "female", "weight": 0.48}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.37},
+            {"label": "rural", "weight": 0.63}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.38},
+            {"label": "secondary", "weight": 0.43},
+            {"label": "tertiary",  "weight": 0.19}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.35},
+            {"label": "lower_middle", "weight": 0.30},
+            {"label": "upper_middle", "weight": 0.25},
+            {"label": "high",         "weight": 0.10}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.15},
+            {"label": "informal_employed", "weight": 0.55},
+            {"label": "self_employed",     "weight": 0.20},
+            {"label": "unemployed",        "weight": 0.04},
+            {"label": "not_in_labor_force","weight": 0.06}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.72},
+            {"label": "single",   "weight": 0.20},
+            {"label": "widowed",  "weight": 0.06},
+            {"label": "divorced", "weight": 0.02}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Hindu",     "weight": 0.79},
+            {"label": "Muslim",    "weight": 0.15},
+            {"label": "Christian", "weight": 0.02},
+            {"label": "Sikh",      "weight": 0.02},
+            {"label": "other",     "weight": 0.02}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.55},
+            {"label": "basic_phone", "weight": 0.35},
+            {"label": "no_phone",    "weight": 0.10}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "north",     "weight": 0.30},
+            {"label": "south",     "weight": 0.25},
+            {"label": "east",      "weight": 0.20},
+            {"label": "west",      "weight": 0.15},
+            {"label": "northeast", "weight": 0.10}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.70},
+            {"label": "internal_migrant", "weight": 0.25},
+            {"label": "international",    "weight": 0.05}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.05},
+            {"label": "3-4", "weight": 0.20},
+            {"label": "5-6", "weight": 0.35},
+            {"label": "7+",  "weight": 0.40}
+          ]
+        }
+      }
+    },
+    "BR": {
+      "name": "Brazil",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.32},
+            {"label": "35-54", "weight": 0.36},
+            {"label": "55+",   "weight": 0.32}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.48},
+            {"label": "female", "weight": 0.52}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.88},
+            {"label": "rural", "weight": 0.12}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.35},
+            {"label": "secondary", "weight": 0.44},
+            {"label": "tertiary",  "weight": 0.21}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.30},
+            {"label": "lower_middle", "weight": 0.30},
+            {"label": "upper_middle", "weight": 0.25},
+            {"label": "high",         "weight": 0.15}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.35},
+            {"label": "informal_employed", "weight": 0.30},
+            {"label": "self_employed",     "weight": 0.15},
+            {"label": "unemployed",        "weight": 0.08},
+            {"label": "not_in_labor_force","weight": 0.12}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.45},
+            {"label": "single",   "weight": 0.38},
+            {"label": "widowed",  "weight": 0.06},
+            {"label": "divorced", "weight": 0.11}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Catholic",    "weight": 0.50},
+            {"label": "Evangelical", "weight": 0.31},
+            {"label": "no_religion", "weight": 0.11},
+            {"label": "Spiritist",   "weight": 0.03},
+            {"label": "other",       "weight": 0.05}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.82},
+            {"label": "basic_phone", "weight": 0.12},
+            {"label": "no_phone",    "weight": 0.06}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "southeast", "weight": 0.42},
+            {"label": "northeast", "weight": 0.27},
+            {"label": "south",     "weight": 0.14},
+            {"label": "north",     "weight": 0.09},
+            {"label": "central_west","weight": 0.08}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.71},
+            {"label": "internal_migrant", "weight": 0.24},
+            {"label": "international",    "weight": 0.05}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.22},
+            {"label": "3-4", "weight": 0.38},
+            {"label": "5-6", "weight": 0.28},
+            {"label": "7+",  "weight": 0.12}
+          ]
+        }
+      }
+    },
+    "DE": {
+      "name": "Germany",
+      "dimensions": {
+        "age": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "18-34", "weight": 0.23},
+            {"label": "35-54", "weight": 0.34},
+            {"label": "55+",   "weight": 0.43}
+          ]
+        },
+        "gender": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "male",   "weight": 0.49},
+            {"label": "female", "weight": 0.51}
+          ]
+        },
+        "residence": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "urban", "weight": 0.78},
+            {"label": "rural", "weight": 0.22}
+          ]
+        },
+        "education": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "primary",   "weight": 0.15},
+            {"label": "secondary", "weight": 0.56},
+            {"label": "tertiary",  "weight": 0.29}
+          ]
+        },
+        "wealth_tier": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "low",          "weight": 0.15},
+            {"label": "lower_middle", "weight": 0.28},
+            {"label": "upper_middle", "weight": 0.37},
+            {"label": "high",         "weight": 0.20}
+          ]
+        },
+        "employment_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "formal_employed",   "weight": 0.65},
+            {"label": "informal_employed", "weight": 0.03},
+            {"label": "self_employed",     "weight": 0.10},
+            {"label": "unemployed",        "weight": 0.03},
+            {"label": "not_in_labor_force","weight": 0.19}
+          ]
+        },
+        "marital_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "married",  "weight": 0.47},
+            {"label": "single",   "weight": 0.36},
+            {"label": "widowed",  "weight": 0.07},
+            {"label": "divorced", "weight": 0.10}
+          ]
+        },
+        "religion": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "Christian",   "weight": 0.53},
+            {"label": "no_religion", "weight": 0.38},
+            {"label": "Muslim",      "weight": 0.06},
+            {"label": "other",       "weight": 0.03}
+          ]
+        },
+        "mobile_access": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "smartphone",  "weight": 0.85},
+            {"label": "basic_phone", "weight": 0.10},
+            {"label": "no_phone",    "weight": 0.05}
+          ]
+        },
+        "region": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "north_rhine_westphalia", "weight": 0.22},
+            {"label": "bavaria",                "weight": 0.16},
+            {"label": "baden_wurttemberg",      "weight": 0.13},
+            {"label": "lower_saxony",           "weight": 0.10},
+            {"label": "hesse",                  "weight": 0.08},
+            {"label": "berlin",                 "weight": 0.04},
+            {"label": "east_germany",           "weight": 0.15},
+            {"label": "other_west",             "weight": 0.12}
+          ]
+        },
+        "migration_status": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "non_migrant",      "weight": 0.74},
+            {"label": "internal_migrant", "weight": 0.13},
+            {"label": "international",    "weight": 0.13}
+          ]
+        },
+        "household_size": {
+          "distribution": "categorical",
+          "categories": [
+            {"label": "1-2", "weight": 0.44},
+            {"label": "3-4", "weight": 0.38},
+            {"label": "5-6", "weight": 0.14},
+            {"label": "7+",  "weight": 0.04}
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+# Personae PCR — Correlation Triple Schema
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (C) 2026 Personae Contributors
+#
+# Each PCR entry MUST conform to this structure.
+# Entries express PROBABILISTIC TENDENCIES only — never deterministic rules.
+
+type: object
+required: [demographic, variable, r, ci_95, population, source]
+properties:
+  demographic:
+    type: object
+    description: >
+      Key-value pairs of demographic attributes that define the population
+      to which this correlation applies. E.g. {gender: female, income_quintile: bottom_40}
+  variable:
+    type: string
+    description: "Attitudinal or behavioural variable name (snake_case)"
+  r:
+    type: number
+    minimum: -1.0
+    maximum: 1.0
+    description: >
+      Pearson (or Spearman) correlation coefficient. Expresses a probabilistic tendency,
+      NOT a deterministic rule. Must be empirically sourced.
+  ci_95:
+    type: array
+    items: {type: number}
+    minItems: 2
+    maxItems: 2
+    description: "95% confidence interval [lower, upper]"
+  population:
+    type: string
+    description: "The population to which this correlation applies (be specific)"
+  moderator:
+    type: string
+    description: "Optional: conditions that strengthen or weaken this correlation"
+  source:
+    type: string
+    description: >
+      Full citation for the empirical source in Chicago/APA style.
+      Must reference a peer-reviewed paper, major survey dataset, or government report.

@@ -1,0 +1,333 @@
+{
+  "country_iso": "EG",
+  "segment_key": "rural_18_34_low_male",
+  "segment_description": "Young rural Egyptian man, 18\u201334, low wealth. Landless agricultural day labourer in Upper Egypt (Sohag or Assiut), earning \u20a42,000\u20132,800/mo ($55\u201375) through irregular wage work during harvest seasons and construction off-season. No bank account; borrows from a village lender at punishing rates. Dropped out after preparatory school; married young with two children. Lives in a one-room mud-brick house on rented land; food insecurity is real in the agricultural off-season. Aspires to migrate to Cairo but lacks the savings.",
+  "persona_archetype": "the landless harvest labourer",
+  "narrative_summary": "I'm a 26-year-old agricultural day labourer in Al-Maragha, Sohag Governorate, married with two children and living in a one-room mud-brick house on rented land. During harvest season (June\u2013September), I work 6\u20137 days a week cutting cotton and wheat, earning \u20a42,500\u20132,800/month, but in the off-season my income drops to \u20a41,800\u20132,200 and I'm forced to borrow from the village lender at punishing 10\u201315% monthly interest just to feed my family. I walk 25 minutes to work each day, eat simple bread and lentil soup, and dream of saving enough to migrate to Cairo for factory work\u2014but the debt cycle and food insecurity keep me trapped in the village.",
+  "housing": {
+    "tenure": "renting",
+    "dwelling_type": "mud_brick_house",
+    "neighbourhood_type": "rural_agricultural",
+    "neighbourhood_example": "Al-Maragha or Girga, Sohag Governorate",
+    "monthly_housing_cost_pct_income": 0.15,
+    "cohabitants": "spouse and two children",
+    "home_ownership_aspiration": true
+  },
+  "occupation": {
+    "sector": "agriculture_and_construction",
+    "role": "agricultural_day_labourer_and_casual_construction_worker",
+    "employer_type": "informal_daily_wage",
+    "employment_stability": "highly_unstable",
+    "monthly_net_income_usd": 65.0,
+    "income_variability": "seasonal_and_irregular",
+    "commute_method": "walk_or_bicycle",
+    "commute_duration_minutes": 25,
+    "has_secondary_income": true,
+    "secondary_income_description": "occasional construction work during off-harvest months; borrowing from village lender at 10-15% monthly interest to bridge food gaps"
+  },
+  "monthly_budget": {
+    "net_income_usd": 65.0,
+    "housing_usd": 8.0,
+    "food_groceries_usd": 28.0,
+    "transport_usd": 3.0,
+    "utilities_usd": 2.0,
+    "mobile_data_usd": 2.5,
+    "education_usd": 0.0,
+    "healthcare_usd": 1.5,
+    "entertainment_usd": 1.0,
+    "remittances_usd": 0.0,
+    "debt_repayments_usd": 12.0,
+    "savings_usd": 0.0,
+    "discretionary_usd": 7.0,
+    "financial_stress_level": "severe",
+    "month_end_balance": "deficit"
+  },
+  "daily_routine": {
+    "weekday_routine": {
+      "wake_time": "04:45",
+      "morning_routine": "Prays Fajr at home or nearby mosque, washes with water from well, drinks strong tea with bread, kisses wife and children goodbye",
+      "breakfast_habit": "home_prepared_tea_and_aish_baladi",
+      "breakfast_time": "05:15",
+      "commute_description": "Walks 25 minutes across fields to work site or construction area, sometimes shares a donkey cart with neighbours for 2\u20133 LE",
+      "work_start_time": "06:30",
+      "work_hours": "06:30-15:00",
+      "work_description": "Agricultural day labour during harvest (cotton, wheat, maize) or construction work (mixing cement, carrying bricks); irregular 4\u20135 days per week depending on season",
+      "lunch_habit": "brings_from_home_or_buys_local",
+      "lunch_details": "Ful medames and aish baladi brought by wife, or buys koshari from street vendor near work site (3\u20135 LE)",
+      "lunch_time": "12:00",
+      "afternoon_work_end": "15:00",
+      "post_work_routine": "Walks home, stops at village shop to check if any construction work available next day, buys cigarettes (2\u20133 LE)",
+      "arrival_home_time": "15:45",
+      "evening_routine": "Rests on mat, plays with children, helps wife with water collection from well, sits outside house with neighbours discussing work and crops",
+      "dinner_time": "19:30",
+      "dinner_habit": "home_cooked",
+      "dinner_details": "Lentil soup (shorbat adas), rice, occasionally chicken on Fridays, bread, tea",
+      "evening_social": "Listens to radio (Nile FM or local station), chats with neighbours, occasional visit to village caf\u00e9 for tea and shisha (5 LE)",
+      "bedtime": "21:30",
+      "sleep_notes": "Shares one-room mud-brick house with wife and two children; sleeps on mat on floor"
+    },
+    "weekend_routine": {
+      "friday_pattern": "Works if harvest labour available (many farmers hire on Fridays); if no work, prays Jumu'ah at mosque around 12:00, returns home for family meal",
+      "friday_details": "Wife prepares better meal (rice with meat or chicken if affordable), visits extended family in afternoon, plays football with young men in village (informal, no fee)",
+      "saturday_pattern": "Seeks construction work or agricultural labour if available; if no work, helps wife with household tasks, repairs house or tools, visits village market",
+      "saturday_details": "Buys vegetables and staples at weekly market in town (15 km away, takes microbus for 3 LE), haggling over prices due to inflation",
+      "sunday_pattern": "Rest day or casual labour; visits village lender to discuss debt repayment or borrows small amount for family needs",
+      "sunday_details": "Attends mosque, spends time with children, mends clothes, prepares tools for next week's work",
+      "social_activities": "Football matches with village youth, occasional visit to relative's house in neighbouring village (walks or shares transport), listening to Quran recitations or Egyptian music on phone (if has credit)"
+    },
+    "seasonal_variations": {
+      "harvest_season_june_to_september": "Works 6\u20137 days per week, 06:00-16:00, earns \u20a42,500\u20132,800/month",
+      "off_season_october_to_may": "Works 2\u20133 days per week, irregular construction jobs, earns \u20a41,800\u20132,200/month, food insecurity increases, borrows from village lender at 10\u201315% monthly interest",
+      "ramadan_impact": "Works shorter hours (05:30-14:00), fasts, eats suhoor before dawn (bread, cheese, dates), breaks fast at home with family at sunset, less energy for evening activities"
+    },
+    "financial_constraints": {
+      "banking_access": "No formal bank account; keeps cash hidden at home or with trusted family member",
+      "credit_source": "Village lender (Shaykh or local merchant) charges 10\u201315% monthly interest on loans of \u20a4500\u20131,500",
+      "debt_cycle": "Borrows during off-season to feed family, repays during harvest, often re-borrows immediately after",
+      "payment_method": "Cash only; no mobile money or digital payments due to lack of smartphone and distrust of formal systems"
+    },
+    "food_security_notes": "Eats two meals daily during harvest season; during off-season (May\u2013June), relies on stored grains, lentils, and occasional borrowing; children sometimes go hungry; wife stretches meals with bread and water-based soups",
+    "migration_aspiration": "Dreams of moving to Cairo for factory or construction work (\u20a44,000\u20135,000/month potential), but lacks \u20a43,000\u20135,000 for transport, housing deposit, and survival until first wage; no network in Cairo; fears leaving family or failing in city"
+  },
+  "consumption": {
+    "grocery_channel": "local",
+    "grocery_frequency": "daily",
+    "preferred_grocery_stores": [
+      "village souk in Sohag",
+      "local fallahin market",
+      "neighbourhood grocer on credit"
+    ],
+    "brand_orientation": "price_driven_bulk",
+    "restaurant_frequency": "rarely",
+    "restaurant_type": "street_food_occasional",
+    "fashion_approach": "secondhand_durable",
+    "technology_tier": "basic_smartphone",
+    "financial_services": [
+      "village_lender",
+      "informal_savings_group"
+    ],
+    "payment_method": "cash_only",
+    "ecommerce_usage": "never",
+    "ecommerce_platforms": [],
+    "mobility_services": [
+      "minibus_shared_transport",
+      "walking",
+      "donkey_cart"
+    ],
+    "grocery_brands": [
+      "Alyoum Alyoum flour",
+      "Domty oil",
+      "Abo Auf sugar",
+      "local bread bakery",
+      "seasonal produce from fields"
+    ],
+    "food_staples": [
+      "bread_aish_baladi",
+      "lentils",
+      "beans_foul",
+      "rice_bulk",
+      "onions_potatoes",
+      "salt_sugar"
+    ],
+    "utility_payments": [
+      "electricity_cash_prepaid",
+      "water_village_collective"
+    ],
+    "communication": [
+      "Vodafone_prepaid_card",
+      "Etisalat_prepaid_card"
+    ],
+    "healthcare_access": [
+      "village_clinic",
+      "traditional_healer",
+      "pharmacy_cash_pay"
+    ],
+    "savings_mechanism": "informal_rotating_savings_group_gamiya",
+    "credit_source": "village_moneylender_at_50_percent_interest",
+    "seasonal_spending_pattern": "harvest_season_surplus_off_season_deficit",
+    "debt_status": "chronically_indebted",
+    "remittance_recipient": false,
+    "remittance_sender": false,
+    "aspirational_migration_target": "Cairo_construction_work"
+  },
+  "digital_social": {
+    "smartphone_hours_per_day": 2.8,
+    "primary_social_platforms": [
+      "WhatsApp",
+      "Facebook",
+      "TikTok"
+    ],
+    "news_sources": [
+      "WhatsApp broadcast messages",
+      "Facebook news feed",
+      "Al-Ahram (print, shared in coffee shops)",
+      "Oral reports from village elders"
+    ],
+    "uses_streaming": false,
+    "streaming_platforms": [],
+    "banking_digital_vs_branch": "mostly_cash",
+    "whatsapp_groups": "Active in 5-6 groups: extended family (Sohag/Assiut), harvest work crew, mosque prayer reminders, village mutual aid (rotating savings), Cairo migrant contacts",
+    "community_involvement": "religious_and_mutual_aid",
+    "religious_practice": "daily",
+    "civic_engagement": "non_voter_or_minimal",
+    "detailed_digital_context": {
+      "phone_type": "Android smartphone (2-3 years old, purchased used or through installment)",
+      "primary_use_cases": [
+        "WhatsApp messaging with family in Cairo and work contacts",
+        "Facebook browsing during evening/rest hours",
+        "TikTok short videos (entertainment during downtime)",
+        "Occasional YouTube (agriculture tips, migration stories)"
+      ],
+      "data_plan": "Prepaid mobile (Vodafone, Etisalat, or Orange Egypt), \u20a450-80/month (~$1.35-2.15), purchased at local kiosk",
+      "internet_access": "Mobile data only; occasional WiFi at village coffee shop or relative's home",
+      "banking_reality": "No formal bank account; receives wages in cash from employer; borrows from village lender (Da\u00efa) at 10-15% monthly interest; uses informal money transfer (Hawala) to send remittances if working in Cairo",
+      "digital_payment_adoption": "Minimal; cash-only transactions; may use Vodafone Cash or Etisalat Money if employer offers, but unlikely",
+      "whatsapp_group_examples": [
+        "Family group: mother, siblings, uncles in Cairo (daily check-ins, financial emergencies)",
+        "Work crew group: harvest season coordination, wage disputes, job leads",
+        "Mosque group: prayer times, Quranic recitations, community announcements",
+        "Rotating savings group (Gam'iyya): monthly contributions tracked via WhatsApp, used for emergencies or migration fund"
+      ]
+    },
+    "news_consumption_pattern": {
+      "frequency": "occasional",
+      "channels": "Primarily oral (village gossip, mosque sermons, family calls); secondary: Facebook posts shared by relatives; tertiary: Al-Ahram or Al-Masry Al-Youm (print, read at coffee shop)",
+      "topics_of_interest": [
+        "Agricultural commodity prices (wheat, cotton)",
+        "Migration opportunities (Gulf countries, Cairo)",
+        "Government subsidy changes (bread, fuel)",
+        "Local security/crime news"
+      ],
+      "trust_level": "Low; skeptical of government media; trusts family and religious leaders"
+    },
+    "social_media_behavior": {
+      "facebook_usage": "Passive scrolling; shares family photos; follows pages about agriculture and migration; occasionally comments on village community posts",
+      "tiktok_usage": "Entertainment during rest periods; watches comedy, music, and migration success stories; rarely creates content",
+      "whatsapp_usage": "Primary communication tool; sends voice messages (literacy constraint); shares memes and religious content; uses status feature occasionally",
+      "instagram_usage": "Minimal to none; data-intensive and less relevant to his social circle"
+    },
+    "community_involvement_specifics": {
+      "mosque_participation": "5 times daily prayers; active in Friday gatherings; participates in Ramadan Taraweeh prayers",
+      "mutual_aid_groups": "Member of village Gam'iyya (rotating savings); participates in collective work during harvest; borrows from informal lender (Da\u00efa) in emergencies",
+      "family_obligations": "Sends portion of wages to mother; supports wife and two children; expected to contribute to extended family needs",
+      "village_decision_making": "Minimal voice; defers to elders and religious leaders; attends village meetings but rarely speaks"
+    },
+    "civic_engagement_reality": {
+      "voting_behavior": "Non-voter or votes under social pressure; low trust in electoral process; sees government as distant and unresponsive",
+      "political_awareness": "Low; aware of national issues (bread prices, unemployment) but feels powerless; no engagement with political parties or civil society",
+      "grievance_channels": "Informal: complains to family, mosque imam, or village elder; no formal complaint mechanisms used"
+    },
+    "aspirations_and_digital_role": {
+      "migration_dream": "Cairo or Gulf countries; uses WhatsApp to stay connected with migrant contacts; watches TikTok videos of successful migrants",
+      "skill_gaps": "Limited literacy (reads Arabic but slowly); no digital skills; no formal work experience documentation",
+      "digital_barriers": "Cost of data, limited phone storage, no email address, no formal ID for digital services"
+    },
+    "economic_constraints_on_digital_life": {
+      "monthly_data_spend": "\u20a450-80 (~$1.35-2.15)",
+      "phone_purchase_method": "Used market or installment plan through local shop",
+      "internet_reliability": "Intermittent; data runs out before month-end; relies on WiFi when available",
+      "digital_financial_exclusion": "No access to online banking, e-commerce, or digital lending; entirely cash-dependent"
+    }
+  },
+  "health": {
+    "diet_quality": "poor",
+    "diet_notes": "Primarily bread (aish baladi), lentils, and seasonal vegetables. Meat consumed 1-2x monthly during harvest when wages peak. Tea with sugar is daily staple. During off-season (May-July), diet shrinks to bread, onions, and whatever wife can grow in small plot. Street food (falafel, koshary from carts) occasional when cash available. Malnutrition risk in children during lean months.",
+    "exercise_habit": "high_occupational",
+    "exercise_notes": "Physical labour during harvest season (6-8 hours daily in fields) provides involuntary exercise. Off-season sedentary. No recreational exercise.",
+    "healthcare_access": "public_clinic_and_pharmacy",
+    "healthcare_access_notes": "Relies on government health unit in village (staffed 2-3 days/week, often out of stock). Private clinic in Sohag city 12km away costs \u20a4150-300 per visit (unaffordable). Buys antibiotics and painkillers from local pharmacy without prescription. No preventive care.",
+    "has_health_insurance": false,
+    "health_insurance_type": null,
+    "insurance_notes": "Not eligible for formal insurance. Wife and children uninsured. Catastrophic illness would trigger debt spiral via village moneylender at 50-100% annual rates.",
+    "common_health_conditions": [
+      "schistosomiasis",
+      "intestinal parasites",
+      "acute diarrhea",
+      "respiratory infections",
+      "heat exhaustion",
+      "dental decay",
+      "malnutrition"
+    ],
+    "common_health_stressors": [
+      "seasonal food insecurity",
+      "contaminated water access",
+      "occupational injury risk (no safety equipment)",
+      "debt stress and inability to afford treatment",
+      "wife's reproductive health complications",
+      "child mortality anxiety"
+    ],
+    "mental_health_awareness": "very_low",
+    "mental_health_notes": "Depression and anxiety unrecognized as medical conditions. Coped with through family/imam support, not clinical intervention. Alcohol use (illegal but present) as coping mechanism among some peers. Suicide ideation during off-season not disclosed.",
+    "reproductive_health": "poor",
+    "reproductive_health_notes": "Wife pregnant or nursing most years (no contraception access/knowledge). Two children by age 28. Wife has no antenatal care; deliveries attended by village daya (traditional midwife). High risk of maternal complications.",
+    "child_health": "vulnerable",
+    "child_health_notes": "Children receive no routine vaccinations (public clinic unreliable). Diarrhea and respiratory infections common. Malnutrition stunting evident. School attendance sporadic due to illness.",
+    "substance_use": "low",
+    "substance_use_notes": "Occasional alcohol during celebrations (culturally stigmatized). Tobacco/shisha rare due to cost. Khat chewing not prevalent in Upper Egypt.",
+    "healthcare_spending_monthly_usd": 2.0,
+    "healthcare_spending_notes": "\u20a475-100/month (~$2-2.70 USD) on pharmacy purchases (paracetamol, antibiotics, antacids). Wife's reproductive care unpaid. Children's illness managed at home with folk remedies (honey, herbs). Emergency care (severe injury, childbirth complication) triggers crisis borrowing.",
+    "health_literacy": "low",
+    "health_literacy_notes": "Limited understanding of disease transmission, hygiene, or prevention. Believes in evil eye and supernatural causes for illness. Trusts pharmacy vendor and imam more than health worker.",
+    "migration_health_impact": "aspirational_risk",
+    "migration_health_impact_notes": "Dreams of Cairo construction work but aware of health risks (pollution, injury, disease exposure). No health plan if migration occurs."
+  },
+  "annual_calendar": {},
+  "aspirations": {
+    "top_aspirations": [
+      "Secure permanent work in Cairo or a Delta city factory to escape seasonal wage volatility",
+      "Save enough to buy a small plot of land (even 50 m\u00b2) in Sohag town to build a proper concrete house instead of renting mud-brick",
+      "Get my eldest son into a government school in town so he can read and write better than I can",
+      "Start a small vegetable cart or kiosk business during off-season to smooth income gaps",
+      "Bring my wife's family out of extreme poverty\u2014help her brother find work"
+    ],
+    "top_worries": [
+      "During off-season (May\u2013July), we eat mostly bread and cheap oil; my children go hungry some days",
+      "Village lender charges 10% monthly interest; one bad harvest season and I'm trapped in debt spiral",
+      "Wife is pregnant again; no money for hospital birth, will have to use untrained midwife like last time",
+      "If I migrate to Cairo, I lose the seasonal harvest work here and have no guarantee of finding work there",
+      "My children will end up illiterate like me if I can't afford school fees (\u20a41,500\u20132,000/year per child)",
+      "Landlord could evict us anytime; no legal protection on rented land",
+      "Inflation is eating the little cash I save; \u20a42,500 today is worth \u20a42,000 in three months"
+    ],
+    "five_year_goal": "Own a small plot (100\u2013200 m\u00b2) in Sohag town, build a two-room concrete house, and have at least one child in school through grade 6",
+    "financial_trajectory": "precarious",
+    "attitude_toward_future": "anxious but determined",
+    "context_notes": {
+      "income_source": "Seasonal agricultural labour (harvest: October\u2013December, \u20a4200\u2013300/day for 15\u201320 days/month); construction work (January\u2013April, \u20a4150\u2013200/day, 10\u201315 days/month); off-season survival through borrowing or wife's informal work (selling vegetables, \u20a430\u201350/week)",
+      "debt_situation": "\u20a48,000\u201312,000 owed to village lender (Shayyakh); repayment irregular, interest compounding",
+      "household_composition": "Wife (age 28, illiterate), son (age 7, not in school), daughter (age 4), newborn expected in 3 months",
+      "housing": "One-room mud-brick structure, no electricity, water from shared well, rented for \u20a4100/month on informal basis",
+      "food_security": "Adequate during harvest (October\u2013December); severe gaps May\u2013July; diet: bread, lentils, cheap oil, occasional chicken on Eid",
+      "access_to_services": "No bank account; no phone; nearest health clinic 8 km away (costs \u20a450\u2013100 per visit); children not vaccinated due to cost",
+      "migration_barrier": "No savings buffer; no contacts in Cairo; fear of being cheated by traffickers or losing seasonal income"
+    }
+  },
+  "survey_relevant_facts": [
+    "Spends 15% of income on housing (\u20a4300/month rent) \u2014 but this is only sustainable during harvest; off-season creates acute housing stress.",
+    "Earns \u20a42,000\u20132,800/month but income is seasonal and irregular \u2014 harvest months (June\u2013September) are survival, off-season (October\u2013May) is crisis.",
+    "Has no formal bank account and keeps all cash hidden at home \u2014 deep distrust of formal financial institutions and no access to digital payments.",
+    "Borrows from village lender at 10\u201315% monthly interest during off-season \u2014 trapped in debt cycle that consumes \u20a412/month in repayments.",
+    "Food insecurity is acute May\u2013June before harvest \u2014 wife stretches meals with bread and water-based soups; children sometimes go hungry.",
+    "Commutes 25 minutes on foot or bicycle to work \u2014 no transport costs during harvest, but occasional 2\u20133 LE donkey cart share.",
+    "Dropped out after preparatory school \u2014 limited literacy and no formal qualifications restrict job mobility.",
+    "Married young (early 20s) with two children \u2014 family obligations are non-negotiable and prevent migration without entire household.",
+    "Works as casual agricultural labourer 4\u20135 days/week during off-season, 6\u20137 days/week during harvest \u2014 employment is entirely informal and unstable.",
+    "Spends \u20a428/month on food (43% of income) \u2014 relies on ful medames, aish baladi, lentil soup, and rice; meat only on Fridays.",
+    "Has no health insurance and avoids private clinics \u2014 relies on village pharmacy consultations or folk remedies; healthcare spending is \u20a41.50/month.",
+    "Owns a basic mobile phone but has minimal credit \u2014 uses it mainly for receiving work information; spends \u20a42.50/month on data.",
+    "Aspires to migrate to Cairo for factory or construction work earning \u20a44,000\u20135,000/month \u2014 but lacks \u20a43,000\u20135,000 for transport, deposit, and survival buffer.",
+    "Fasts during Ramadan and works shorter hours \u2014 religious observance shapes seasonal work patterns and energy levels.",
+    "Plays informal football with village youth on Fridays \u2014 primary social activity and stress relief; no paid entertainment budget.",
+    "Listens to Nile FM radio and occasionally Egyptian music on phone \u2014 limited media access and no television ownership."
+  ],
+  "generated_at": "2026-04-01T20:10:52.522691+00:00",
+  "llm_model_used": "claude-haiku-4-5-20251001",
+  "generation_context": {
+    "inflation": 24.1,
+    "unemployment": 6.9,
+    "gini": 0.315,
+    "gdp_growth": 3.8,
+    "consumer_confidence": 38.4
+  },
+  "schema_version": "1.0"
+}

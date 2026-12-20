@@ -1,0 +1,42 @@
+{
+  "full_name": "Layla Mahmoud Abdelrahman",
+  "sub_location": "Kafr El-Sheikh village, Qalyubia Governorate, near the Nile irrigation canal on the eastern edge of Greater Cairo",
+  "occupation_detail": "Data entry operator, private healthcare clinic administrative office, 18 months tenure, formal contract",
+  "monthly_net_income_usd": 58,
+  "household_detail": "Married to Mustafa (construction foreman); two children Amira (6) and Karim (3); mother-in-law Umm Mustafa; shares a 2-room rented house with extended family (5 people total)",
+  "personal_facts": [
+    "Earns 1,000 EGP monthly from the clinic\u2014the first formal income in her household after marriage; her husband initially resisted but now accepts it because she controls transport costs to the clinic by sharing rides with the nurse",
+    "Walks to the clinic 3 days weekly, works from 8am\u20132pm while her mother-in-law watches the children; this schedule allows her to manage household duties and preserve her marriage authority at home",
+    "Six months ago, the clinic owner delayed her salary by two weeks due to a payment dispute with insurance; this broke her monthly gam'iya contribution and created deep anxiety about job security that persists",
+    "Aspires to save enough to rent a separate house with piped water and reliable electricity before Karim starts school; calculates this requires 18 months of uninterrupted income if food inflation slows",
+    "Her younger sister in Cairo works as a hairdresser and occasionally sends 200 EGP gifts during Eid, which Layla treats as sacred emergency funds, never disclosed to her husband"
+  ],
+  "financial_history_note": "When she first received her salary, she opened a bank account without her husband's knowledge at a local branch; after he discovered it, they agreed she could keep it for 'household emergencies,' but she has made no deposits since the salary delay incident, fearing it signals independence he will punish by withdrawing permission to work.",
+  "disposition": "cautious",
+  "disposition_reason": "Her formal employment is recent and fragile; the salary delay created lasting financial anxiety, making her risk-averse about spending, savings, or any change that might jeopardize her job.",
+  "political_orientation": "apolitical",
+  "gender_role_orientation": "moderate_traditional",
+  "religiosity": "observant",
+  "employment_sector": "private_formal",
+  "ethnic_background": "Arab Egyptian",
+  "inflation_impact_note": "The cost of bread and cooking oil has risen 35% in the past year; her household now spends 52% of combined income on food, forcing her to skip lunch at work and reduce her children's protein intake to eggs once weekly instead of twice.",
+  "resilience_note": "Her formal employment, though modest and precarious, is a genuine stability anchor for the household and has raised her status within the extended family; her relationship with her mother-in-law is unusually warm, and Umm Mustafa actively advocates to her son that Layla's income is a blessing, not a threat to his masculinity.",
+  "risk_tolerance": "low",
+  "debt_attitude": "averse",
+  "brand_loyalty_vs_price": "strong_price_sensitivity",
+  "tech_adoption_tier": "mainstream",
+  "entertainment_preferences": {
+    "sports": [
+      "Al-Ahly SC (Egyptian football)"
+    ],
+    "music_genres": [
+      "Egyptian pop",
+      "Quranic recitation"
+    ],
+    "favorite_artists": [
+      "Amr Diab",
+      "Umm Kulthum (classical recordings)"
+    ],
+    "media_habits": "Watches football matches on satellite TV at her mother-in-law's house on weekends; listens to Quranic recitation via WhatsApp audio during her commute; rarely uses YouTube due to data costs, prefers free clips shared in WhatsApp groups."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "Aisha Mahmoud Hassan",
+  "sub_location": "Kafr el-Sheikh Governorate, Desouq district, Bani Ubaid village, near the irrigation canal",
+  "occupation_detail": "Informal domestic worker and seasonal agricultural labour (cotton picking, rice harvesting); works 3\u20134 days per week for various local farmers and families in neighbouring villages; no formal employer",
+  "monthly_net_income_usd": 45,
+  "household_detail": "Lives with husband Karim (age 35, construction day-labourer earning ~50 USD/month), two children (daughter Yasmin age 8, son Amr age 5), husband's elderly mother Umm Karim (age 68), and younger brother-in-law Tarek (age 19, unemployed). Seven-person household in a rented mud-brick house with a small fenced courtyard.",
+  "personal_facts": [
+    "Aisha learned embroidery and simple sewing from her mother; she occasionally takes piecework from a middleman selling handmade table runners to tourist shops in Tanta, earning an extra 5\u20138 USD per month when work is available.",
+    "She walks 2 km to the weekly souk in Desouq town every Thursday with her neighbour's daughter; she has memorized the price of every staple (lentils, oil, sugar, tomato paste) and can spot price inflation instantly, often choosing to buy less rather than switch brands.",
+    "Her husband Karim was injured in a fall from scaffolding 18 months ago and lost construction work for 6 weeks; Aisha's gam'iya group loaned her 200 EGP without interest to cover the gap, which she repaid over 5 months by doing extra washing for wealthier families.",
+    "Aisha worries constantly that her daughter Yasmin will not complete secondary school because there is no girls' secondary school in Bani Ubaid and the bus fare to Desouq (4 EGP daily) is unaffordable; she hopes to save enough to send her in two years.",
+    "She is devoted to her gam'iya circle of seven women (meets weekly, each contributes 3 USD); this is her primary social bond and the only context in which she makes autonomous decisions about money.",
+    "Aisha's mother-in-law Umm Karim is a respected elder who leads Quran recitation sessions in the village mosque; Aisha's household gains social standing through this connection, and Umm Karim's presence gives her authority in neighbourhood disputes."
+  ],
+  "financial_history_note": "Three years ago, Aisha's younger sister needed 500 EGP for emergency medical care; Aisha borrowed from a local moneylender at 15% monthly interest (compounding) and repaid 750 EGP over six months\u2014a painful lesson that left her deeply distrustful of formal credit and determined to save only through her gam'iya.",
+  "disposition": "cautious",
+  "disposition_reason": "Aisha has weathered household shocks (her husband's injury, price inflation eating into food budgets) and learned that security comes only from small, trusted savings circles and hard work; she is neither hopeful nor despairing, but methodically protective of her family.",
+  "political_orientation": "conservative",
+  "gender_role_orientation": "moderate_traditional",
+  "religiosity": "observant",
+  "employment_sector": "private_informal",
+  "ethnic_background": "Arab Egyptian",
+  "inflation_impact_note": "Since 2022, the price of bread has doubled and cooking oil costs nearly 3\u00d7 what it was; Aisha now bakes bread at home twice weekly (using flour she buys in bulk) instead of buying from the bakery, and has cut meat consumption to once per month at Eid, stretching lentils and dried beans across the week.",
+  "resilience_note": "Aisha's membership in her gam'iya circle provides both emergency liquidity and genuine friendship; equally, her skill in sewing and her willingness to take any informal work available (washing, field labour, embroidery) mean she can find at least some income most weeks, preventing complete destitution even when her husband's work is scarce.",
+  "risk_tolerance": "low",
+  "debt_attitude": "averse",
+  "brand_loyalty_vs_price": "strong_price_sensitivity",
+  "tech_adoption_tier": "non_adopter",
+  "entertainment_preferences": {
+    "sports": [],
+    "music_genres": [
+      "Egyptian folk",
+      "Quranic recitation"
+    ],
+    "favorite_artists": [
+      "Umm Kulthum"
+    ],
+    "media_habits": "Aisha listens to Quranic recitation and classical Egyptian music on a small solar-powered radio her husband gave her; she has no mobile phone and no access to satellite TV, but hears popular songs and news from neighbours' televisions and conversations at the souk."
+  }
+}

@@ -1,0 +1,14 @@
+# Personae PCR — Cross-Cultural Moderators
+# SPDX-License-Identifier: CC-BY-4.0
+# Documents conditions that systematically strengthen or weaken PCR correlations
+# across cultural contexts.
+
+moderators:
+  - id: post_communist_context
+    description: >
+      In post-communist Central and Eastern European contexts, correlations between
+      political identity and nationalist sentiment are typically weaker than in
+      Western Europe, due to distinct historical constructions of national identity.
+    affected_variables: [nationalist_sentiment, institutional_trust]
+    regions: [PL, CZ, HU, RO, BG, SK, HR]
+    source: "ESS Wave 9 country-level comparisons"

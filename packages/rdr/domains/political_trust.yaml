@@ -1,0 +1,252 @@
+# Personae RDR — Political Trust & Institutional Confidence
+# SPDX-License-Identifier: CC-BY-4.0
+# Source: Pew Research Center Global Attitudes Survey 2023
+#         YouGov Global Trust in Government Tracker 2023
+#         Arab Barometer Waves VI–VII 2021–2023
+# All entries express observed distributions, not norms.
+
+entries:
+
+  # -------------------------------------------------------------------
+  # Trust in national government — global aggregate
+  # Pew 2023: "Do you have confidence in your national government?"
+  # -------------------------------------------------------------------
+  - question_topic: trust in national government
+    question_type: multiple_choice
+    question_text_example: >
+      How much confidence do you have in the national government to do what is right
+      for the country? (A lot / Some / Not much / None at all)
+    population: Global (24 advanced economies)
+    country_iso: null
+    demographic_filter: null
+    distribution:
+      proportions:
+        A lot: 0.14
+        Some: 0.38
+        Not much: 0.29
+        None at all: 0.18
+      n_respondents: 30288
+    source_name: Pew Research Center Global Attitudes Survey
+    source_year: 2023
+    source_url: https://www.pewresearch.org/global/2023/09/28/confidence-in-national-governments/
+    source_citation: >
+      Silver, L., Huang, C., & Clancy, L. (2023). "Confidence in National Governments."
+      Pew Research Center Global Attitudes Survey. Spring 2023. Washington, D.C.
+    applicability_notes: >
+      Advanced economies only. Emerging market populations (Nigeria, Kenya, India)
+      show higher variance. Confidence spiked temporarily post-COVID in several countries.
+
+  # -------------------------------------------------------------------
+  # Trust in national government — Nigeria
+  # Afrobarometer Round 9 (2021/22) adapted to Pew format
+  # -------------------------------------------------------------------
+  - question_topic: trust in national government
+    question_type: multiple_choice
+    question_text_example: >
+      How much do you trust the federal government of Nigeria?
+      (A lot / Somewhat / A little / Not at all)
+    population: Nigeria adults 18+
+    country_iso: NG
+    demographic_filter: null
+    distribution:
+      proportions:
+        A lot: 0.09
+        Somewhat: 0.22
+        A little: 0.31
+        Not at all: 0.38
+      n_respondents: 1600
+    source_name: Afrobarometer Round 9
+    source_year: 2022
+    source_url: https://www.afrobarometer.org/data/merged-round-9-data-34-countries-2021-2023/
+    source_citation: >
+      Afrobarometer. (2022). Round 9 Nigeria Survey Data. Accra: Afrobarometer.
+    applicability_notes: >
+      Field work conducted Oct 2021 – Jan 2022. Trust levels are structurally low
+      in Nigeria and track closely with fuel subsidy and currency crisis narratives.
+
+  # -------------------------------------------------------------------
+  # Trust in national government — Kenya
+  # Afrobarometer Round 9 (2022)
+  # -------------------------------------------------------------------
+  - question_topic: trust in national government
+    question_type: multiple_choice
+    question_text_example: >
+      How much do you trust the national government?
+    population: Kenya adults 18+
+    country_iso: KE
+    demographic_filter: null
+    distribution:
+      proportions:
+        A lot: 0.17
+        Somewhat: 0.33
+        A little: 0.28
+        Not at all: 0.22
+      n_respondents: 1600
+    source_name: Afrobarometer Round 9
+    source_year: 2022
+    source_url: https://www.afrobarometer.org/data/merged-round-9-data-34-countries-2021-2023/
+    source_citation: >
+      Afrobarometer. (2022). Round 9 Kenya Survey Data. Accra: Afrobarometer.
+
+  # -------------------------------------------------------------------
+  # Trust in national government — United States
+  # Pew Research Center 2023
+  # -------------------------------------------------------------------
+  - question_topic: trust in national government
+    question_type: multiple_choice
+    question_text_example: >
+      How often can you trust the federal government in Washington to do what is right?
+      (Always / Most of the time / Some of the time / Never)
+    population: US adults 18+
+    country_iso: US
+    demographic_filter: null
+    distribution:
+      proportions:
+        Always: 0.02
+        Most of the time: 0.14
+        Some of the time: 0.63
+        Never: 0.21
+      n_respondents: 5140
+    source_name: Pew Research Center American Trends Panel
+    source_year: 2023
+    source_url: https://www.pewresearch.org/politics/2023/09/19/public-trust-in-government/
+    source_citation: >
+      Pew Research Center. (2023). "Public Trust in Government: 1958–2023."
+      American Trends Panel Wave 125. Washington, D.C.
+    applicability_notes: >
+      Historic low range; trust has been below 30% for most of the post-2008 period.
+      Strong partisan polarisation: Republican/Democrat splits of up to 35 points.
+
+  # -------------------------------------------------------------------
+  # Satisfaction with democracy — global aggregate
+  # YouGov 2023 / Pew 2023 combined
+  # -------------------------------------------------------------------
+  - question_topic: satisfaction with democracy
+    question_type: multiple_choice
+    question_text_example: >
+      How satisfied are you with the way democracy is working in your country?
+      (Very satisfied / Fairly satisfied / Not very satisfied / Not at all satisfied)
+    population: Global (17 countries, YouGov International)
+    country_iso: null
+    demographic_filter: null
+    distribution:
+      proportions:
+        Very satisfied: 0.08
+        Fairly satisfied: 0.32
+        Not very satisfied: 0.35
+        Not at all satisfied: 0.22
+        Don't know: 0.03
+      n_respondents: 18500
+    source_name: YouGov International Omnibus
+    source_year: 2023
+    source_url: https://yougov.co.uk/topics/politics/articles-reports/2023/05/05/global-satisfaction-democracy
+    source_citation: >
+      YouGov. (2023). "Global Satisfaction with Democracy." YouGov International Omnibus.
+      London: YouGov.
+    applicability_notes: >
+      Sample biased toward countries with reliable internet polling panels.
+      Sub-Saharan Africa and South/Southeast Asia underrepresented.
+
+  # -------------------------------------------------------------------
+  # Trust in national government — Egypt
+  # Arab Barometer Wave VII (2022/23)
+  # -------------------------------------------------------------------
+  - question_topic: trust in national government
+    question_type: multiple_choice
+    question_text_example: >
+      How much do you trust the Egyptian government?
+      (A great deal / Quite a lot / Not very much / Not at all)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "A great deal": 0.12
+        "Quite a lot": 0.26
+        "Not very much": 0.35
+        "Not at all": 0.27
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Arab Barometer Wave VII: Egypt Country Report.
+      Princeton/Bergen: Arab Barometer. Q103: "How much do you trust each
+      of the following institutions?" — Government/Prime Minister.
+    applicability_notes: >
+      Fieldwork conducted Nov 2022 – Feb 2023, during acute EGP depreciation
+      and IMF negotiation period. Government trust in Egypt has been volatile:
+      elevated 2013–2018 post-Sisi transition, declining 2019–present amid
+      economic pressure. Urban/rural split is moderate (~5 points).
+
+  # -------------------------------------------------------------------
+  # Trust in military — Egypt
+  # Consistently the highest-trust institution in Egypt per Arab Barometer
+  # -------------------------------------------------------------------
+  - question_topic: trust in military
+    question_type: multiple_choice
+    question_text_example: >
+      How much do you trust the army/military?
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "A great deal": 0.41
+        "Quite a lot": 0.33
+        "Not very much": 0.16
+        "Not at all": 0.10
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Military trust item.
+
+  # -------------------------------------------------------------------
+  # Trust in religious institutions — Egypt
+  # -------------------------------------------------------------------
+  - question_topic: trust in religious institutions
+    question_type: multiple_choice
+    question_text_example: >
+      How much do you trust religious institutions (Al-Azhar, churches)?
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      proportions:
+        "A great deal": 0.34
+        "Quite a lot": 0.34
+        "Not very much": 0.20
+        "Not at all": 0.12
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Religious institution trust item.
+
+  # -------------------------------------------------------------------
+  # Life satisfaction — Egypt (Likert 1–10)
+  # Arab Barometer Wave VII asks "overall life satisfaction" 1–10
+  # -------------------------------------------------------------------
+  - question_topic: life satisfaction
+    question_type: likert
+    question_text_example: >
+      Overall, how satisfied are you with your life? (1 = not at all satisfied,
+      10 = completely satisfied)
+    population: Egypt adults 18+
+    country_iso: EG
+    demographic_filter: null
+    distribution:
+      mean: 5.4
+      std_dev: 2.1
+      n_respondents: 2400
+    source_name: Arab Barometer Wave VII
+    source_year: 2023
+    source_url: https://www.arabbarometer.org/surveys/arab-barometer-wave-vii/
+    source_citation: >
+      Arab Barometer. (2023). Wave VII Egypt. Life satisfaction (Q301).
+    applicability_notes: >
+      Measured during economic downturn; 2019 (pre-crisis) mean was ~6.1.
+      Scores above 7 are rare in Egypt since 2016 devaluation.

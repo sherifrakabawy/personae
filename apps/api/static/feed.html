@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personae — Social Feed</title>
+<style>
+  :root {
+    --fb-blue: #1877f2;
+    --fb-bg: #f0f2f5;
+    --fb-card: #ffffff;
+    --fb-border: #dddfe2;
+    --fb-text: #050505;
+    --fb-sub: #65676b;
+    --fb-hover: #f2f2f2;
+    --fb-react-bar: #f7f8fa;
+    --emoji-like: #2078f4;
+    --emoji-love: #f33e58;
+    --emoji-haha: #f7b125;
+    --emoji-wow: #f7b125;
+    --emoji-sad: #f7b125;
+    --emoji-angry: #e9710f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--fb-bg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--fb-text); font-size: 15px; }
+
+  /* ── Layout ── */
+  .layout { display: flex; max-width: 1100px; margin: 0 auto; gap: 16px; padding: 16px; }
+  .sidebar { width: 280px; flex-shrink: 0; position: sticky; top: 16px; height: fit-content; max-height: calc(100vh - 32px); overflow-y: auto; }
+  .meme-thumb { aspect-ratio:1; object-fit:cover; border-radius:4px; width:100%; cursor:pointer; border:2px solid transparent; transition:border-color .15s; }
+  .meme-thumb:hover { border-color: var(--fb-blue); }
+  .meme-lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,.85); z-index:200; align-items:center; justify-content:center; flex-direction:column; gap:12px; }
+  .meme-lightbox.open { display:flex; }
+  .meme-lightbox img { max-width:90vw; max-height:75vh; border-radius:8px; }
+  .meme-lightbox-meta { color:#fff; font-size:14px; text-align:center; max-width:500px; line-height:1.5; }
+  .meme-lightbox-tags { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:6px; }
+  .meme-lightbox-tag { background:#1877f2; color:#fff; border-radius:12px; padding:2px 10px; font-size:12px; }
+  .main { flex: 1; min-width: 0; }
+
+  /* ── Top bar ── */
+  .topbar { background: var(--fb-card); border-bottom: 1px solid var(--fb-border); padding: 0 16px; display: flex; align-items: center; gap: 12px; height: 56px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 4px rgba(0,0,0,.1); }
+  .topbar-logo { font-size: 22px; font-weight: 700; color: var(--fb-blue); letter-spacing: -1px; }
+  .topbar-title { font-size: 15px; color: var(--fb-sub); }
+  .live-dot { width: 8px; height: 8px; background: #31a24c; border-radius: 50%; flex-shrink: 0; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+  .topbar-status { font-size: 13px; color: var(--fb-sub); }
+
+  /* ── Cards ── */
+  .card { background: var(--fb-card); border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,.1); margin-bottom: 12px; overflow: hidden; }
+  .card-title { font-size: 17px; font-weight: 600; padding: 12px 16px 0; }
+
+  /* ── Compose box ── */
+  .compose { padding: 12px 16px; }
+  .compose-row { display: flex; align-items: center; gap: 8px; }
+  .avatar-you { width: 40px; height: 40px; border-radius: 50%; background: var(--fb-blue); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+  .compose-input { flex: 1; background: var(--fb-bg); border: none; border-radius: 20px; padding: 10px 14px; font-size: 15px; cursor: pointer; color: var(--fb-sub); outline: none; font-family: inherit; resize: none; height: 40px; overflow: hidden; transition: height .15s; direction: rtl; }
+  .compose-input:focus { height: 80px; background: #fff; border: 1px solid var(--fb-blue); color: var(--fb-text); }
+  .compose-actions { display: flex; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--fb-border); }
+  .btn { border: none; border-radius: 6px; padding: 7px 16px; font-size: 15px; font-weight: 600; cursor: pointer; transition: background .15s; font-family: inherit; }
+  .btn-primary { background: var(--fb-blue); color: #fff; }
+  .btn-primary:hover { background: #166fe5; }
+  .btn-primary:disabled { background: #bcc0c4; cursor: not-allowed; }
+  .btn-secondary { background: var(--fb-hover); color: var(--fb-text); }
+  .btn-secondary:hover { background: #e4e6e9; }
+  .btn-sm { padding: 5px 12px; font-size: 13px; }
+
+  /* ── Post image ── */
+  .post-image { width: 100%; max-height: 400px; object-fit: cover; display: block; }
+  .post-image-caption { font-size: 12px; color: var(--fb-sub); padding: 4px 16px 2px; font-style: italic; }
+
+  /* ── Posts ── */
+  .post { animation: fadeIn .3s ease; }
+  @keyframes fadeIn { from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:translateY(0)} }
+  .post-header { display: flex; align-items: center; gap: 10px; padding: 12px 16px 0; }
+  .post-avatar { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+  .post-author { font-weight: 600; font-size: 15px; }
+  .post-meta { font-size: 13px; color: var(--fb-sub); }
+  .post-demo { font-size: 12px; color: var(--fb-sub); background: var(--fb-bg); padding: 2px 8px; border-radius: 10px; display: inline-block; margin-top: 2px; }
+  .post-text { padding: 10px 16px 8px; font-size: 15px; line-height: 1.5; white-space: pre-wrap; }
+  .post-topic { display: inline-block; margin: 0 16px 8px; background: #e7f3ff; color: var(--fb-blue); padding: 2px 10px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+
+  /* ── Reaction bar ── */
+  .reaction-bar { padding: 4px 16px; display: flex; align-items: center; justify-content: space-between; color: var(--fb-sub); font-size: 14px; }
+  .reaction-emojis { display: flex; gap: 2px; direction: ltr; }
+  .rxn-bubble { width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; border: 2px solid #fff; margin-inline-start: -4px; }
+  .rxn-bubble:first-child { margin-inline-start: 0; }
+  .rxn-count { margin-inline-start: 6px; }
+  .reaction-status { font-size: 12px; padding: 2px 8px; border-radius: 10px; }
+  .status-pending  { background: #fff3cd; color: #856404; }
+  .status-running  { background: #cff4fc; color: #055160; }
+  .status-complete { background: #d1e7dd; color: #0a3622; }
+
+  .reaction-divider { border: none; border-top: 1px solid var(--fb-border); margin: 0 16px; }
+  .reaction-buttons { display: flex; padding: 4px 8px; }
+  .rxn-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 7px; border-radius: 6px; font-size: 14px; font-weight: 600; color: var(--fb-sub); cursor: pointer; transition: background .1s; }
+  .rxn-btn:hover { background: var(--fb-hover); }
+
+  /* ── Comments ── */
+  .comments { padding: 0 16px 12px; }
+  .comment { display: flex; gap: 8px; margin-bottom: 8px; flex-direction: column; }
+  .comment-row { display: flex; gap: 8px; }
+  .comment-avatar { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+  .comment-bubble { background: var(--fb-bg); border-radius: 18px; padding: 8px 12px; flex: 1; min-width: 0; }
+  .comment-name { font-weight: 600; font-size: 13px; }
+  .comment-text { font-size: 14px; line-height: 1.4; }
+  .comment-demo { font-size: 11px; color: var(--fb-sub); margin-top: 2px; }
+  .comment-replies { margin-top: 6px; padding-right: 40px; display: flex; flex-direction: column; gap: 6px; }
+  .reply { display: flex; gap: 6px; }
+  .reply-avatar { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 10px; font-weight: 700; flex-shrink: 0; }
+  .reply-bubble { background: #fff; border: 1px solid var(--fb-border); border-radius: 14px; padding: 6px 10px; flex: 1; min-width: 0; }
+  .reply-name { font-weight: 600; font-size: 12px; }
+  .reply-text { font-size: 13px; line-height: 1.4; }
+  .show-more { color: var(--fb-blue); font-size: 13px; font-weight: 600; cursor: pointer; padding: 4px 0; display: block; text-align: right; }
+
+  /* ── Sidebar ── */
+  .sidebar-section { padding: 12px 16px; }
+  .sidebar-label { font-size: 17px; font-weight: 600; color: var(--fb-sub); margin-bottom: 8px; }
+  .scheduler-form label { font-size: 13px; color: var(--fb-sub); display: block; margin-bottom: 4px; margin-top: 10px; }
+  .scheduler-form input[type=number], .scheduler-form input[type=text], .scheduler-form select {
+    width: 100%; padding: 7px 10px; border: 1px solid var(--fb-border); border-radius: 6px; font-size: 14px; font-family: inherit; background: #fff; color: var(--fb-text);
+  }
+  .scheduler-form input:focus, .scheduler-form select:focus { outline: none; border-color: var(--fb-blue); }
+  .stats-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--fb-bg); font-size: 14px; }
+  .stats-val { font-weight: 700; color: var(--fb-blue); }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #333; color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; z-index: 999; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  .empty-feed { text-align: center; padding: 48px 16px; color: var(--fb-sub); }
+  .empty-feed h3 { font-size: 20px; margin-bottom: 8px; }
+  #loading { text-align: center; padding: 20px; color: var(--fb-sub); font-size: 14px; }
+
+  /* ── DM drawer ── */
+  .dm-drawer {
+    position: fixed; bottom: 0; right: 24px;
+    width: 328px; background: var(--fb-card);
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 -2px 12px rgba(0,0,0,.18);
+    z-index: 200; display: flex; flex-direction: column;
+    transform: translateY(100%); transition: transform .25s ease;
+  }
+  .dm-drawer.open { transform: translateY(0); }
+  .dm-header {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 12px; border-bottom: 1px solid var(--fb-border);
+    cursor: pointer; user-select: none;
+  }
+  .dm-header-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 700; font-size: 14px; flex-shrink: 0;
+  }
+  .dm-header-name { font-weight: 600; font-size: 15px; flex: 1; }
+  .dm-header-demo { font-size: 12px; color: var(--fb-sub); }
+  .dm-close { font-size: 20px; color: var(--fb-sub); cursor: pointer; padding: 4px; line-height: 1; }
+  .dm-close:hover { color: var(--fb-text); }
+  .dm-messages {
+    flex: 1; overflow-y: auto; padding: 12px;
+    display: flex; flex-direction: column; gap: 8px;
+    max-height: 340px; min-height: 180px;
+  }
+  .dm-msg { display: flex; gap: 8px; align-items: flex-end; }
+  .dm-msg.me { flex-direction: row-reverse; }
+  .dm-bubble {
+    max-width: 220px; padding: 8px 12px; border-radius: 18px;
+    font-size: 14px; line-height: 1.4; word-break: break-word;
+  }
+  .dm-msg.them .dm-bubble { background: var(--fb-bg); border-bottom-left-radius: 4px; }
+  .dm-msg.me   .dm-bubble { background: var(--fb-blue); color: #fff; border-bottom-right-radius: 4px; }
+  .dm-msg-avatar {
+    width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 11px; font-weight: 700; flex-shrink: 0;
+  }
+  .dm-typing { color: var(--fb-sub); font-size: 13px; font-style: italic; padding: 4px 0; }
+  .dm-input-row {
+    display: flex; gap: 8px; align-items: center;
+    padding: 10px 12px; border-top: 1px solid var(--fb-border);
+  }
+  .dm-input {
+    flex: 1; border: none; background: var(--fb-bg); border-radius: 20px;
+    padding: 9px 14px; font-size: 14px; font-family: inherit; outline: none;
+    direction: rtl; resize: none; height: 38px;
+  }
+  .dm-input:focus { background: #e9ebee; }
+  .dm-send {
+    width: 36px; height: 36px; border-radius: 50%; border: none;
+    background: var(--fb-blue); color: #fff; font-size: 16px;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; transition: background .15s;
+  }
+  .dm-send:hover { background: #166fe5; }
+  .dm-send:disabled { background: #bcc0c4; cursor: not-allowed; }
+  .msg-btn {
+    font-size: 12px; padding: 3px 10px; border-radius: 10px;
+    border: 1px solid var(--fb-border); background: #fff;
+    color: var(--fb-blue); cursor: pointer; font-weight: 600;
+    transition: background .1s;
+  }
+  .msg-btn:hover { background: #e7f3ff; }
+
+  /* ── Reaction breakdown panel ── */
+  .breakdown-panel {
+    display: none; border-top: 1px solid var(--fb-border);
+    padding: 14px 16px; background: #fafbfc;
+  }
+  .breakdown-panel.open { display: block; }
+  .breakdown-title { font-weight: 700; font-size: 14px; margin-bottom: 10px; color: var(--fb-text); }
+  .breakdown-section { margin-bottom: 14px; }
+  .breakdown-section-label { font-size: 12px; font-weight: 600; color: var(--fb-sub); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+  .bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; font-size: 13px; }
+  .bar-label { width: 90px; flex-shrink: 0; color: var(--fb-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { flex: 1; height: 8px; background: #e9ebee; border-radius: 4px; overflow: hidden; }
+  .bar-fill  { height: 100%; border-radius: 4px; background: var(--fb-blue); transition: width .3s; }
+  .bar-pct   { width: 38px; text-align: left; color: var(--fb-sub); flex-shrink: 0; }
+  .dim-tabs  { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .dim-tab   { font-size: 12px; padding: 3px 10px; border-radius: 10px; border: 1px solid var(--fb-border); cursor: pointer; background: #fff; color: var(--fb-sub); transition: background .1s; }
+  .dim-tab.active { background: var(--fb-blue); color: #fff; border-color: var(--fb-blue); }
+  .rxn-count-link { cursor: pointer; color: var(--fb-blue); text-decoration: underline dotted; }
+  .rxn-count-link:hover { color: #166fe5; }
+  .sentiment-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sentiment-chip  { font-size: 12px; padding: 2px 10px; border-radius: 10px; border: 1px solid var(--fb-border); }
+  .breakdown-loading { color: var(--fb-sub); font-size: 13px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <span class="topbar-logo">Personae</span>
+  <span class="topbar-title">Synthetic Social Feed</span>
+  <div style="flex:1"></div>
+  <div class="live-dot" id="liveDot" title="SSE connected"></div>
+  <span class="topbar-status" id="liveStatus">Connecting…</span>
+</div>
+
+<div class="layout">
+
+  <!-- Main feed -->
+  <div class="main">
+
+    <!-- Compose -->
+    <div class="card">
+      <div class="compose">
+        <div class="compose-row">
+          <div class="avatar-you">أ</div>
+          <textarea class="compose-input" id="composeText" placeholder="ما الذي يدور في ذهنك؟  /  What's on your mind?"></textarea>
+        </div>
+        <div class="compose-actions" style="flex-wrap:wrap;gap:6px;">
+          <div style="flex:2;min-width:160px;position:relative;display:flex;gap:4px;">
+            <input type="text" id="composeImageUrl" placeholder="🖼 Direct image URL (.jpg / .png) or upload 📁" style="flex:1;padding:7px 10px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="ltr" title="Must be a direct image URL ending in .jpg, .png, .gif etc. — not a webpage link">
+            <label title="Upload image from device" style="cursor:pointer;padding:7px 9px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;background:var(--fb-hover);display:flex;align-items:center;">
+              📁<input type="file" id="composeImageFile" accept="image/*" style="display:none" onchange="handleImageFile(this)">
+            </label>
+          </div>
+          <input type="text" id="composeTag" placeholder="# topic tag" style="flex:1;min-width:100px;padding:7px 10px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="ltr">
+          <button class="btn btn-primary" id="postBtn" onclick="submitPost()">Post</button>
+          <button class="btn" style="background:#e4e6eb;color:var(--fb-text);font-weight:600;" onclick="togglePollForm()">📊 Poll</button>
+        </div>
+        <!-- Poll creation form (hidden by default) -->
+        <div id="pollForm" style="display:none;margin-top:8px;padding:10px;background:var(--fb-bg);border-radius:8px;">
+          <div style="font-weight:600;margin-bottom:6px;">📊 Create a Poll</div>
+          <input type="text" id="pollQuestion" placeholder="سؤال الاستطلاع / Poll question" style="width:100%;padding:8px 10px;border:1px solid var(--fb-border);border-radius:6px;font-size:14px;font-family:inherit;margin-bottom:6px;" dir="rtl">
+          <div id="pollOptionsContainer">
+            <div style="display:flex;gap:4px;margin-bottom:4px;"><span style="width:24px;text-align:center;line-height:32px;font-weight:600;">A</span><input type="text" class="poll-option" placeholder="Option A" style="flex:1;padding:6px 8px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="rtl"></div>
+            <div style="display:flex;gap:4px;margin-bottom:4px;"><span style="width:24px;text-align:center;line-height:32px;font-weight:600;">B</span><input type="text" class="poll-option" placeholder="Option B" style="flex:1;padding:6px 8px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="rtl"></div>
+            <div style="display:flex;gap:4px;margin-bottom:4px;"><span style="width:24px;text-align:center;line-height:32px;font-weight:600;">C</span><input type="text" class="poll-option" placeholder="Option C" style="flex:1;padding:6px 8px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="rtl"></div>
+          </div>
+          <button class="btn" style="font-size:12px;padding:4px 10px;background:#e4e6eb;" onclick="addPollOption()">+ Add option</button>
+          <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+            <label style="font-size:13px;color:var(--fb-sub);">Voters:</label>
+            <input type="number" id="pollVoters" value="20" min="5" max="105" style="width:60px;padding:4px 6px;border:1px solid var(--fb-border);border-radius:4px;font-size:13px;">
+            <input type="text" id="pollTag" placeholder="# topic" style="flex:1;padding:4px 8px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;" dir="ltr">
+            <button class="btn btn-primary" id="pollSubmitBtn" onclick="submitPoll()">Create Poll</button>
+          </div>
+        </div>
+        <div id="imagePreviewWrap" style="display:none;margin-top:8px;">
+          <img id="imagePreview" src="" alt="preview" style="max-width:100%;max-height:200px;border-radius:8px;object-fit:cover;" onerror="document.getElementById('imageAnalysisStatus').textContent='⚠️ Cannot load image preview — URL may be blocked or invalid'; this.style.display='none'">
+          <div id="imageAnalysisStatus" style="font-size:12px;color:var(--fb-sub);margin-top:4px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feed -->
+    <div id="feedContainer">
+      <div id="loading">Loading feed…</div>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <!-- Stats -->
+    <div class="card" id="statsCard">
+      <div class="sidebar-section">
+        <div class="sidebar-label">Feed Stats</div>
+        <div class="stats-row"><span>Total posts</span><span class="stats-val" id="statPosts">—</span></div>
+        <div class="stats-row"><span>Active personas</span><span class="stats-val" id="statPersonas">—</span></div>
+        <div class="stats-row"><span>Total reactions</span><span class="stats-val" id="statReactions">—</span></div>
+      </div>
+    </div>
+
+    <!-- Scheduler -->
+    <div class="card">
+      <div class="sidebar-section">
+        <div class="sidebar-label">Persona Scheduler</div>
+        <p style="font-size:13px;color:var(--fb-sub);margin-bottom:8px;">Have personas autonomously post and react.</p>
+        <div class="scheduler-form">
+          <label>Number of posts</label>
+          <input type="number" id="schedN" value="5" min="1" max="50">
+          <label>Topic hint (optional)</label>
+          <input type="text" id="schedTopic" placeholder="economy, football, family…" dir="ltr">
+          <label>Personas to react</label>
+          <input type="number" id="schedReactN" value="50" min="1" max="200">
+          <div style="margin-top:12px;display:flex;gap:8px;">
+            <button class="btn btn-primary" style="flex:1" onclick="runScheduler()">Run</button>
+            <button class="btn btn-secondary" style="flex:1" onclick="loadFeed()">Refresh</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic Pool -->
+    <div class="card">
+      <div class="sidebar-section">
+        <div class="sidebar-label">Topic Pool</div>
+        <p style="font-size:13px;color:var(--fb-sub);margin-bottom:8px;">Trending topics that feed the scheduler.</p>
+        <div id="topicPoolStats" style="font-size:13px;color:var(--fb-sub);margin-bottom:8px;">—</div>
+        <div class="scheduler-form">
+          <div style="display:flex;gap:6px;margin-bottom:8px;">
+            <button class="btn btn-secondary btn-sm" style="flex:1" onclick="refreshTopics()">🔄 Refresh</button>
+            <button class="btn btn-secondary btn-sm" style="flex:1" onclick="showTopicList()">📋 List</button>
+          </div>
+          <label>Inject topic manually</label>
+          <input type="text" id="injectTopicTitle" placeholder="Topic headline…" dir="rtl">
+          <div style="margin-top:6px;">
+            <button class="btn btn-secondary" style="width:100%" onclick="injectTopic()">Inject</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Setup -->
+    <div class="card">
+      <!-- Meme Library -->
+      <div class="sidebar-section">
+        <div class="sidebar-label">Meme Library 🃏</div>
+        <div style="font-size:13px;color:var(--fb-sub);margin-bottom:8px;">
+          <span id="memeLibCount">—</span> memes · <span id="memeLibTagged">—</span> tagged
+        </div>
+        <div id="memeGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:8px;"></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-secondary" style="font-size:12px;padding:4px 8px" onclick="loadMemeLib()">↺ Refresh</button>
+          <button class="btn btn-secondary" style="font-size:12px;padding:4px 8px" onclick="triggerTagging()">🏷️ Tag all</button>
+        </div>
+        <div id="memeLibStatus" style="font-size:12px;color:var(--fb-sub);margin-top:6px;"></div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Setup</div>
+        <p style="font-size:13px;color:var(--fb-sub);margin-bottom:10px;">No personas yet? Generate them first.</p>
+        <div class="scheduler-form">
+          <label>Number of personas</label>
+          <input type="number" id="setupN" value="50" min="1" max="1000">
+          <label>Seed</label>
+          <input type="number" id="setupSeed" value="42">
+          <div style="margin-top:10px;">
+            <button class="btn btn-secondary" style="width:100%" onclick="generatePersonas()">Generate Personas</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Meme Lightbox -->
+<div class="meme-lightbox" id="memeLightbox" onclick="closeLightbox()">
+  <img id="lightboxImg" src="" alt="meme" onclick="event.stopPropagation()">
+  <div class="meme-lightbox-meta" id="lightboxMeta"></div>
+  <div class="meme-lightbox-tags" id="lightboxTags"></div>
+  <div style="color:#aaa;font-size:12px;margin-top:4px;">Click anywhere to close</div>
+</div>
+
+<!-- DM Drawer -->
+<div class="dm-drawer" id="dmDrawer">
+  <div class="dm-header" onclick="toggleDrawer()">
+    <div class="dm-header-avatar" id="dmAvatar">؟</div>
+    <div style="flex:1;min-width:0">
+      <div class="dm-header-name" id="dmName">—</div>
+      <div class="dm-header-demo" id="dmDemo"></div>
+    </div>
+    <div class="dm-close" onclick="closeDrawer(event)">×</div>
+  </div>
+  <div class="dm-messages" id="dmMessages"></div>
+  <div class="dm-input-row">
+    <textarea class="dm-input" id="dmInput" placeholder="اكتب رسالة…" rows="1"
+      onkeydown="dmKeydown(event)"></textarea>
+    <button class="dm-send" id="dmSend" onclick="sendDM()">➤</button>
+  </div>
+</div>
+
+<script>
+const API = '';   // same origin
+
+// ── Colour palette for avatars ─────────────────────────────────────────────
+const COLOURS = ['#1877f2','#e4405f','#ff7300','#00b894','#6c5ce7','#0984e3','#fd79a8','#00cec9','#d35400','#8e44ad'];
+function colour(str) { let h=0; for(let c of (str||'X')) h=(h*31+c.charCodeAt(0))&0xffff; return COLOURS[h%COLOURS.length]; }
+function initials(name) {
+  if(!name) return '؟';
+  const p = name.trim().split(/\s+/);
+  return p.length>=2 ? p[0][0]+p[1][0] : name.slice(0,2);
+}
+
+// ── Emoji helpers ──────────────────────────────────────────────────────────
+const EMOJI_ICON = {like:'👍',love:'❤️',haha:'😆',wow:'😮',sad:'😢',angry:'😠'};
+const EMOJI_BG   = {like:'#2078f4',love:'#f33e58',haha:'#f7b125',wow:'#f7b125',sad:'#f7b125',angry:'#e9710f'};
+
+function reactionBubbles(rxn) {
+  const order = ['love','like','haha','wow','sad','angry'];
+  return order.filter(k=>rxn[k]>0).slice(0,3).map(k=>
+    `<div class="rxn-bubble" style="background:${EMOJI_BG[k]}">${EMOJI_ICON[k]}</div>`
+  ).join('');
+}
+
+// ── Relative time ──────────────────────────────────────────────────────────
+function timeAgo(iso) {
+  const diff = (Date.now() - new Date(iso)) / 1000;
+  if(diff<60)  return 'just now';
+  if(diff<3600) return Math.floor(diff/60)+'m';
+  if(diff<86400) return Math.floor(diff/3600)+'h';
+  return Math.floor(diff/86400)+'d';
+}
+
+// ── Render a single post ───────────────────────────────────────────────────
+function renderPost(post) {
+  const authorName = post.author_display_name || post.author_label || 'Anonymous';
+  const avatarBg   = colour(authorName);
+  const avatarText = initials(authorName);
+  const bubbles    = reactionBubbles(post.reactions);
+  const total      = post.reactions.total;
+  const statusCls  = `status-${post.reactions_status}`;
+  const statusLbl  = post.reactions_status === 'complete' ? '' :
+                     `<span class="reaction-status ${statusCls}">${post.reactions_status}</span>`;
+
+  const commentsHtml = (post.comments||[]).slice(0,5).map(c=>{
+    const cn = c.display_name || `${c.age} ${c.gender}`;
+    const cb = colour(cn);
+    const ci = initials(cn);
+    const repliesHtml = (c.replies||[]).map(r=>{
+      const rn = r.display_name || `${r.age} ${r.gender}`;
+      const rb = colour(rn);
+      const ri = initials(rn);
+      return `<div class="reply">
+        <div class="reply-avatar" style="background:${rb}">${ri}</div>
+        <div class="reply-bubble">
+          <div class="reply-name">${escHtml(rn)}</div>
+          <div class="reply-text">${escHtml(r.text)}</div>
+        </div>
+      </div>`;
+    }).join('');
+    const memeHtml = c.meme_url
+      ? `<img src="${escHtml(c.meme_url)}" alt="meme" style="max-width:280px;border-radius:8px;margin-top:6px;display:block;" loading="lazy" onerror="this.style.display='none'">`
+      : '';
+    return `<div class="comment">
+      <div class="comment-row">
+        <div class="comment-avatar" style="background:${cb}">${ci}</div>
+        <div class="comment-bubble">
+          <div class="comment-name">${cn}</div>
+          <div class="comment-text">${escHtml(c.text)}</div>
+          ${memeHtml}
+          <div class="comment-demo">${c.age} · ${c.gender} · ${c.residence} · ${c.wealth_tier}</div>
+        </div>
+      </div>
+      ${repliesHtml ? `<div class="comment-replies">${repliesHtml}</div>` : ''}
+    </div>`;
+  }).join('');
+
+  const topicBadge = post.topic_tag
+    ? `<span class="post-topic">#${post.topic_tag}</span>` : '';
+
+  const imageHtml = post.image_url
+    ? `<img class="post-image" src="${escHtml(post.image_url)}" alt="post image" loading="lazy" onerror="this.style.display='none'">
+       ${post.image_description ? `<div class="post-image-caption">${escHtml(post.image_description.replace(/\*\*/g,''))}</div>` : ''}`
+    : '';
+
+  const msgBtn = post.author_persona_id
+    ? `<button class="msg-btn" onclick='openDM(${JSON.stringify({
+        id: post.author_persona_id,
+        name: authorName,
+        age: post.author_age||"", gender: post.author_gender||"",
+        residence: post.author_residence||"", wealth_tier: post.author_wealth_tier||""
+      })})'>💬 Message</button>`
+    : '';
+
+  return `<div class="card post" id="post-${post.id}">
+    <div class="post-header">
+      <div class="post-avatar" style="background:${avatarBg}">${avatarText}</div>
+      <div style="flex:1">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span class="post-author">${escHtml(authorName)}</span>
+          ${msgBtn}
+        </div>
+        <div class="post-meta">${timeAgo(post.created_at)}</div>
+      </div>
+    </div>
+    <div class="post-text">${escHtml(post.text)}</div>
+    ${topicBadge}
+    ${post.poll_options ? renderPollOptions(post) : ''}
+    ${imageHtml}
+    <div class="reaction-bar">
+      <div style="display:flex;align-items:center;direction:ltr">
+        <div class="reaction-emojis">${bubbles}</div>
+        ${total>0?`<span class="rxn-count rxn-count-link" onclick="toggleBreakdown('${post.id}',event)">${total}</span>`:''}
+      </div>
+      ${statusLbl}
+    </div>
+    <hr class="reaction-divider">
+    <div class="reaction-buttons">
+      <div class="rxn-btn">👍 Like</div>
+      <div class="rxn-btn">💬 Comment</div>
+      <div class="rxn-btn">↗️ Share</div>
+    </div>
+    ${commentsHtml ? `<hr class="reaction-divider"><div class="comments">${commentsHtml}</div>` : ''}
+    <div class="breakdown-panel" id="breakdown-${post.id}">
+      <div class="breakdown-loading">Loading breakdown…</div>
+    </div>
+  </div>`;
+}
+
+function escHtml(s) {
+  return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderPollOptions(post) {
+  const opts = post.poll_options || {};
+  const res = post.poll_results || {};
+  const total = res.total_votes || 0;
+  const counts = res.results || {};
+  const pcts = res.results_pct || {};
+  const statusPending = post.reactions_status !== 'complete';
+  const barColors = ['#1877f2','#42b72a','#f7b125','#e9710f','#f33e58','#7b61ff','#00bcd4','#8bc34a'];
+
+  let html = '<div style="padding:8px 16px 12px;">';
+  Object.keys(opts).sort().forEach((key, i) => {
+    const label = opts[key];
+    const n = counts[key] || 0;
+    const pct = pcts[key] || 0;
+    const barColor = barColors[i % barColors.length];
+    html += `<div style="margin-bottom:6px;">
+      <div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:2px;">
+        <span><b>${key}.</b> ${escHtml(label)}</span>
+        <span style="color:var(--fb-sub);font-weight:600;">${total > 0 ? n + ' (' + pct + '%)' : ''}</span>
+      </div>
+      <div style="background:#e4e6eb;border-radius:4px;height:22px;overflow:hidden;">
+        <div style="background:${barColor};height:100%;width:${pct}%;border-radius:4px;transition:width .5s;"></div>
+      </div>
+    </div>`;
+  });
+  if (total > 0) {
+    html += `<div style="font-size:12px;color:var(--fb-sub);margin-top:4px;">${total} votes${statusPending ? ' · voting in progress…' : ''}</div>`;
+  } else if (statusPending) {
+    html += `<div style="font-size:12px;color:var(--fb-sub);margin-top:4px;">⏳ Waiting for votes…</div>`;
+  }
+  html += '</div>';
+  return html;
+}
+
+function togglePollForm() {
+  const form = document.getElementById('pollForm');
+  form.style.display = form.style.display === 'none' ? 'block' : 'none';
+}
+
+function addPollOption() {
+  const container = document.getElementById('pollOptionsContainer');
+  const existing = container.querySelectorAll('.poll-option').length;
+  const letter = String.fromCharCode(65 + existing); // D, E, F...
+  if (existing >= 8) { showToast('Maximum 8 options'); return; }
+  const div = document.createElement('div');
+  div.style.cssText = 'display:flex;gap:4px;margin-bottom:4px;';
+  div.innerHTML = `<span style="width:24px;text-align:center;line-height:32px;font-weight:600;">${letter}</span><input type="text" class="poll-option" placeholder="Option ${letter}" style="flex:1;padding:6px 8px;border:1px solid var(--fb-border);border-radius:6px;font-size:13px;font-family:inherit;" dir="rtl">`;
+  container.appendChild(div);
+}
+
+async function submitPoll() {
+  const question = document.getElementById('pollQuestion').value.trim();
+  if (!question) { showToast('Enter a poll question'); return; }
+  const optInputs = document.querySelectorAll('.poll-option');
+  const options = {};
+  optInputs.forEach((inp, i) => {
+    const val = inp.value.trim();
+    if (val) options[String.fromCharCode(65 + i)] = val;
+  });
+  if (Object.keys(options).length < 2) { showToast('Need at least 2 options'); return; }
+  const nVoters = parseInt(document.getElementById('pollVoters').value) || 20;
+  const tag = document.getElementById('pollTag').value.trim() || null;
+  const btn = document.getElementById('pollSubmitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Creating…';
+  try {
+    const resp = await fetch(`${API}/feed/polls`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question, options, topic_tag: tag, n_voters: nVoters, trigger_voting: true, model: 'claude-sonnet-4-6'}),
+    });
+    if (resp.ok) {
+      document.getElementById('pollQuestion').value = '';
+      optInputs.forEach(inp => inp.value = '');
+      document.getElementById('pollForm').style.display = 'none';
+      showToast('📊 Poll created! Personas are voting…');
+      await loadFeed();
+    } else { showToast('Error creating poll.'); }
+  } catch(e) { showToast('Network error.'); }
+  finally { btn.disabled = false; btn.textContent = 'Create Poll'; }
+}
+
+// ── Load full feed ─────────────────────────────────────────────────────────
+let _knownIds = new Set();
+
+async function loadFeed() {
+  try {
+    const resp = await fetch(`${API}/feed?limit=50`);
+    const data = await resp.json();
+    const container = document.getElementById('feedContainer');
+
+    if(!data.posts || data.posts.length===0) {
+      container.innerHTML = `<div class="empty-feed">
+        <h3>Feed is empty</h3>
+        <p>Generate personas and run the scheduler to see posts.</p>
+      </div>`;
+      document.getElementById('statPosts').textContent = '0';
+      return;
+    }
+
+    container.innerHTML = data.posts.map(renderPost).join('');
+    data.posts.forEach(p => _knownIds.add(p.id));
+    document.getElementById('statPosts').textContent = data.total;
+
+    // Count total reactions
+    const totalRxn = data.posts.reduce((a,p)=>a+p.reactions.total, 0);
+    document.getElementById('statReactions').textContent = totalRxn;
+  } catch(e) {
+    console.error('loadFeed error:', e);
+  }
+}
+
+// ── Fetch persona count ────────────────────────────────────────────────────
+async function loadPersonaCount() {
+  try {
+    const resp = await fetch(`${API}/social-personas?limit=1`);
+    const data = await resp.json();
+    document.getElementById('statPersonas').textContent = data.total;
+  } catch(e) {}
+}
+
+// ── Image URL preview ──────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  const imgInput = document.getElementById('composeImageUrl');
+  if (imgInput) {
+    imgInput.addEventListener('input', () => {
+      const url = imgInput.value.trim();
+      const wrap = document.getElementById('imagePreviewWrap');
+      const img  = document.getElementById('imagePreview');
+      const status = document.getElementById('imageAnalysisStatus');
+      if (url) {
+        img.style.display = '';
+        img.src = url;
+        wrap.style.display = '';
+        status.textContent = '🔍 Image will be auto-analyzed by AI when you post';
+      } else {
+        wrap.style.display = 'none';
+        status.textContent = '';
+      }
+    });
+  }
+});
+
+function handleImageFile(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    const dataUrl = e.target.result;
+    const urlInput = document.getElementById('composeImageUrl');
+    const wrap = document.getElementById('imagePreviewWrap');
+    const img  = document.getElementById('imagePreview');
+    const status = document.getElementById('imageAnalysisStatus');
+    urlInput.value = dataUrl;
+    img.style.display = '';
+    img.src = dataUrl;
+    wrap.style.display = '';
+    status.textContent = '📁 Local image selected — will be embedded in post (no AI analysis for uploaded files)';
+  };
+  reader.readAsDataURL(file);
+}
+
+// ── Submit a post ──────────────────────────────────────────────────────────
+async function submitPost() {
+  const text     = document.getElementById('composeText').value.trim();
+  if(!text) return;
+  const tag      = document.getElementById('composeTag').value.trim() || null;
+  const imageUrl = document.getElementById('composeImageUrl').value.trim() || null;
+  // Warn if URL looks like a webpage rather than a direct image
+  if (imageUrl && !imageUrl.startsWith('data:')) {
+    const ext = imageUrl.split('?')[0].split('.').pop().toLowerCase();
+    if (!['jpg','jpeg','png','gif','webp','avif','bmp'].includes(ext)) {
+      showToast('⚠️ Image URL should be a direct image link (.jpg/.png etc.), not a webpage URL. Use the 📁 button to upload instead.');
+      return;
+    }
+  }
+  const btn      = document.getElementById('postBtn');
+  btn.disabled = true;
+  btn.textContent = imageUrl ? 'Analyzing image…' : 'Posting…';
+  try {
+    const resp = await fetch(`${API}/feed/posts`, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({text, topic_tag:tag, image_url:imageUrl, author_label:'You', trigger_reactions:true}),
+    });
+    if(resp.ok) {
+      document.getElementById('composeText').value    = '';
+      document.getElementById('composeTag').value     = '';
+      document.getElementById('composeImageUrl').value = '';
+      document.getElementById('imagePreviewWrap').style.display = 'none';
+      showToast(imageUrl ? 'Post shared! (image analyzed ✓)' : 'Post shared!');
+      await loadFeed();
+    } else {
+      showToast('Error posting. Check console.');
+    }
+  } catch(e) { showToast('Network error.'); }
+  finally { btn.disabled=false; btn.textContent='Post'; }
+}
+
+// ── Run scheduler ──────────────────────────────────────────────────────────
+async function runScheduler() {
+  const n      = parseInt(document.getElementById('schedN').value)||5;
+  const topic  = document.getElementById('schedTopic').value.trim()||null;
+  const reactN = parseInt(document.getElementById('schedReactN').value)||50;
+  showToast('Scheduler started…');
+  try {
+    const resp = await fetch(`${API}/feed/scheduler/run`, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({n_posts:n, topic_hint:topic, reaction_n_personas:reactN, trigger_reactions:true}),
+    });
+    if(resp.ok) {
+      const d = await resp.json();
+      showToast(`Scheduler accepted — ${d.n_personas_selected} personas posting…`);
+      setTimeout(loadFeed, 3000);
+    } else {
+      const err = await resp.json();
+      showToast(err.detail || 'Scheduler error.');
+    }
+  } catch(e) { showToast('Network error.'); }
+}
+
+// ── Generate personas ──────────────────────────────────────────────────────
+async function generatePersonas() {
+  const n    = parseInt(document.getElementById('setupN').value)||50;
+  const seed = parseInt(document.getElementById('setupSeed').value)||42;
+  showToast('Generating personas…');
+  try {
+    const resp = await fetch(`${API}/social-personas/generate`, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({n, seed, generate_profiles:false}),
+    });
+    if(resp.ok) {
+      const d = await resp.json();
+      showToast(`Created ${d.created} personas (${d.skipped} skipped)`);
+      loadPersonaCount();
+    } else {
+      showToast('Error generating personas.');
+    }
+  } catch(e) { showToast('Network error.'); }
+}
+
+// ── SSE ────────────────────────────────────────────────────────────────────
+function connectSSE() {
+  const es = new EventSource(`${API}/feed/stream`);
+  const dot    = document.getElementById('liveDot');
+  const status = document.getElementById('liveStatus');
+
+  es.onopen = () => {
+    dot.style.background = '#31a24c';
+    status.textContent = 'Live';
+  };
+
+  es.addEventListener('new_post', e => {
+    const post = JSON.parse(e.data);
+    if(_knownIds.has(post.id)) return;
+    _knownIds.add(post.id);
+
+    const container = document.getElementById('feedContainer');
+    // Remove empty state if present
+    const empty = container.querySelector('.empty-feed');
+    if(empty) container.innerHTML = '';
+
+    const tmp = document.createElement('div');
+    tmp.innerHTML = renderPost(post);
+    container.insertBefore(tmp.firstChild, container.firstChild);
+
+    // Update stats
+    const cur = parseInt(document.getElementById('statPosts').textContent)||0;
+    document.getElementById('statPosts').textContent = cur+1;
+  });
+
+  es.onerror = () => {
+    dot.style.background = '#fa383e';
+    status.textContent = 'Reconnecting…';
+    setTimeout(connectSSE, 5000);
+    es.close();
+  };
+}
+
+// ── Toast ──────────────────────────────────────────────────────────────────
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 3000);
+}
+
+// ── DM drawer ─────────────────────────────────────────────────────────────
+let _dmPersona   = null;   // {id, name, age, gender, residence, wealth_tier}
+let _dmHistory   = [];     // [{role, content}]
+let _dmMinimised = false;
+
+function openDM(persona) {
+  // If opening a different persona, reset history
+  if (!_dmPersona || _dmPersona.id !== persona.id) {
+    _dmPersona  = persona;
+    _dmHistory  = [];
+    _renderDMHeader();
+    document.getElementById('dmMessages').innerHTML = '';
+  }
+  _dmMinimised = false;
+  document.getElementById('dmDrawer').classList.add('open');
+  document.getElementById('dmInput').focus();
+}
+
+function closeDrawer(e) {
+  e && e.stopPropagation();
+  document.getElementById('dmDrawer').classList.remove('open');
+}
+
+function toggleDrawer() {
+  _dmMinimised = !_dmMinimised;
+  const msgs = document.getElementById('dmMessages');
+  const inp  = document.getElementById('dmInput').parentElement;
+  msgs.style.display = _dmMinimised ? 'none' : '';
+  inp.style.display  = _dmMinimised ? 'none' : '';
+}
+
+function _renderDMHeader() {
+  if (!_dmPersona) return;
+  const bg = colour(_dmPersona.name);
+  const av = initials(_dmPersona.name);
+  document.getElementById('dmAvatar').style.background = bg;
+  document.getElementById('dmAvatar').textContent = av;
+  document.getElementById('dmName').textContent = _dmPersona.name || '—';
+  const demo = [_dmPersona.age, _dmPersona.gender, _dmPersona.residence, _dmPersona.wealth_tier]
+    .filter(Boolean).join(' · ');
+  document.getElementById('dmDemo').textContent = demo;
+}
+
+function _appendDMBubble(role, text) {
+  const msgs   = document.getElementById('dmMessages');
+  const isMe   = role === 'user';
+  const bg     = isMe ? '#1877f2' : colour(_dmPersona?.name || 'X');
+  const av     = isMe ? 'أ' : initials(_dmPersona?.name || '؟');
+  const div    = document.createElement('div');
+  div.className = `dm-msg ${isMe ? 'me' : 'them'}`;
+  div.innerHTML = `
+    <div class="dm-msg-avatar" style="background:${bg}">${av}</div>
+    <div class="dm-bubble">${escHtml(text)}</div>`;
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function _showTyping(show) {
+  const msgs = document.getElementById('dmMessages');
+  let el = document.getElementById('dmTyping');
+  if (show) {
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'dmTyping';
+      el.className = 'dm-typing';
+      el.textContent = '…يكتب';
+      msgs.appendChild(el);
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+  } else {
+    if (el) el.remove();
+  }
+}
+
+async function sendDM() {
+  if (!_dmPersona) return;
+  const input = document.getElementById('dmInput');
+  const text  = input.value.trim();
+  if (!text) return;
+
+  input.value = '';
+  const btn = document.getElementById('dmSend');
+  btn.disabled = true;
+
+  _appendDMBubble('user', text);
+  _showTyping(true);
+
+  try {
+    const resp = await fetch(`${API}/chat/persona/${_dmPersona.id}/message`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({message: text, history: _dmHistory}),
+    });
+    if (!resp.ok) {
+      const err = await resp.json().catch(()=>({}));
+      _showTyping(false);
+      _appendDMBubble('assistant', `[Error: ${err.detail || resp.status}]`);
+      return;
+    }
+    const data = await resp.json();
+    _showTyping(false);
+    _appendDMBubble('assistant', data.reply);
+    _dmHistory = data.updated_history;
+  } catch(e) {
+    _showTyping(false);
+    _appendDMBubble('assistant', '[Network error]');
+  } finally {
+    btn.disabled = false;
+    input.focus();
+  }
+}
+
+function dmKeydown(e) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendDM();
+  }
+}
+
+// ── Reaction breakdown ─────────────────────────────────────────────────────
+const _breakdownCache = {};   // postId → breakdown data
+
+async function toggleBreakdown(postId, e) {
+  e && e.stopPropagation();
+  const panel = document.getElementById(`breakdown-${postId}`);
+  if (!panel) return;
+
+  const isOpen = panel.classList.contains('open');
+  if (isOpen) { panel.classList.remove('open'); return; }
+
+  panel.classList.add('open');
+
+  if (_breakdownCache[postId]) {
+    _renderBreakdown(postId, _breakdownCache[postId]);
+    return;
+  }
+
+  panel.innerHTML = '<div class="breakdown-loading">Loading…</div>';
+  try {
+    const resp = await fetch(`${API}/feed/posts/${postId}/reactions/breakdown`);
+    if (!resp.ok) { panel.innerHTML = '<div class="breakdown-loading">Could not load breakdown.</div>'; return; }
+    const data = await resp.json();
+    _breakdownCache[postId] = data;
+    _renderBreakdown(postId, data);
+  } catch(e) {
+    panel.innerHTML = '<div class="breakdown-loading">Network error.</div>';
+  }
+}
+
+function _renderBreakdown(postId, d) {
+  const panel = document.getElementById(`breakdown-${postId}`);
+  if (!panel) return;
+
+  if (d.total_reactions === 0) {
+    panel.innerHTML = '<div class="breakdown-loading">No reactions yet.</div>';
+    return;
+  }
+
+  // Emoji distribution bars
+  const emojiBars = d.by_emoji.map(e => `
+    <div class="bar-row">
+      <div class="bar-label">${EMOJI_ICON[e.emoji]||e.emoji} ${e.emoji}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${e.pct}%"></div></div>
+      <div class="bar-pct">${e.pct}%</div>
+    </div>`).join('');
+
+  // Sentiment chips
+  const sent = d.private_sentiment || {};
+  const sentHtml = Object.entries(sent).filter(([,v])=>v>0).map(([k,v])=>
+    `<span class="sentiment-chip">${k}: ${v}</span>`
+  ).join('');
+
+  // Demographic tabs + content (active dim tracked per-post)
+  const dims = ['by_age','by_gender','by_residence','by_wealth_tier'];
+  const dimLabels = {by_age:'Age', by_gender:'Gender', by_residence:'Residence', by_wealth_tier:'Wealth'};
+  const activeDim = _breakdownActiveDim[postId] || 'by_age';
+
+  const tabs = dims.map(dim =>
+    `<div class="dim-tab${dim===activeDim?' active':''}" onclick="_setDim('${postId}','${dim}')">${dimLabels[dim]}</div>`
+  ).join('');
+
+  // For active dim: aggregate counts per label across all emojis
+  const dimData = d[activeDim] || {};
+  const labelCounts = {};
+  for (const [, slices] of Object.entries(dimData)) {
+    for (const s of slices) {
+      labelCounts[s.label] = (labelCounts[s.label]||0) + s.count;
+    }
+  }
+  const dimTotal = Object.values(labelCounts).reduce((a,b)=>a+b,0);
+  const dimBars = Object.entries(labelCounts).sort((a,b)=>b[1]-a[1]).map(([lbl, cnt]) => {
+    const pct = dimTotal ? Math.round(100*cnt/dimTotal) : 0;
+    return `<div class="bar-row">
+      <div class="bar-label">${escHtml(lbl)}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+      <div class="bar-pct">${pct}%</div>
+    </div>`;
+  }).join('');
+
+  panel.innerHTML = `
+    <div class="breakdown-title">Reaction Breakdown · ${d.total_reactions} reactions · ${d.total_comments} comments</div>
+    <div class="breakdown-section">
+      <div class="breakdown-section-label">By Emoji</div>
+      ${emojiBars}
+    </div>
+    ${sentHtml ? `<div class="breakdown-section">
+      <div class="breakdown-section-label">Private Sentiment</div>
+      <div class="sentiment-chips">${sentHtml}</div>
+    </div>` : ''}
+    <div class="breakdown-section" id="dim-section-${postId}">
+      <div class="breakdown-section-label">Demographics</div>
+      <div class="dim-tabs">${tabs}</div>
+      <div id="dim-bars-${postId}">${dimBars}</div>
+    </div>`;
+}
+
+const _breakdownActiveDim = {};
+
+function _setDim(postId, dim) {
+  _breakdownActiveDim[postId] = dim;
+  if (_breakdownCache[postId]) _renderBreakdown(postId, _breakdownCache[postId]);
+}
+
+// ── Topic pool ─────────────────────────────────────────────────────────────
+async function loadTopicPoolStats() {
+  try {
+    const resp = await fetch(`${API}/feed/topics?country=eg&limit=5`);
+    if (!resp.ok) return;
+    const data = await resp.json();
+    const el = document.getElementById('topicPoolStats');
+    if (el) el.textContent = `${data.total} topics in pool`;
+  } catch(e) {}
+}
+
+async function refreshTopics() {
+  showToast('Refreshing topic pool…');
+  try {
+    const resp = await fetch(`${API}/feed/topics/refresh?country=eg&force=true`, {method:'POST'});
+    if (resp.ok) {
+      showToast('Topic pool refresh started');
+      setTimeout(loadTopicPoolStats, 3000);
+    }
+  } catch(e) { showToast('Network error.'); }
+}
+
+async function injectTopic() {
+  const title = document.getElementById('injectTopicTitle').value.trim();
+  if (!title) return;
+  try {
+    const resp = await fetch(`${API}/feed/topics/inject`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({title, country: 'eg'}),
+    });
+    if (resp.ok) {
+      document.getElementById('injectTopicTitle').value = '';
+      showToast('Topic injected ✓');
+      loadTopicPoolStats();
+    }
+  } catch(e) { showToast('Network error.'); }
+}
+
+async function showTopicList() {
+  try {
+    const resp = await fetch(`${API}/feed/topics?country=eg&limit=20`);
+    const data = await resp.json();
+    if (!data.topics.length) { showToast('Topic pool is empty'); return; }
+    const titles = data.topics.slice(0,10).map(t=>`• ${t.title}`).join('\n');
+    alert(`Topic Pool (${data.total} total):\n\n${titles}`);
+  } catch(e) { showToast('Network error.'); }
+}
+
+// ── Meme Library ───────────────────────────────────────────────────────────
+let _memeLibData = [];
+
+async function loadMemeLib() {
+  try {
+    const resp = await fetch(`${API}/memes?country=eg&limit=200`);
+    if (!resp.ok) return;
+    const memes = await resp.json();
+    _memeLibData = memes;
+
+    const total = memes.length;
+    const tagged = memes.filter(m => m.tagging_status === 'complete').length;
+    document.getElementById('memeLibCount').textContent = total;
+    document.getElementById('memeLibTagged').textContent = tagged;
+
+    // Show a random sample of 12 tagged memes with images
+    const withImg = memes.filter(m => m.image_url && m.tagging_status === 'complete');
+    // Shuffle and take 12
+    const sample = withImg.sort(() => Math.random() - 0.5).slice(0, 12);
+
+    const grid = document.getElementById('memeGrid');
+    grid.innerHTML = sample.map(m => `
+      <img class="meme-thumb" src="${escHtml(m.image_url)}" alt="${escHtml(m.title||'')}"
+           loading="lazy" onerror="this.parentNode.removeChild(this)"
+           onclick="openMeme(${JSON.stringify(JSON.stringify(m)).slice(1,-1)})">`
+    ).join('');
+  } catch(e) {
+    console.error('loadMemeLib error:', e);
+  }
+}
+
+function openMeme(memeJson) {
+  const m = JSON.parse(memeJson);
+  document.getElementById('lightboxImg').src = m.image_url || '';
+  document.getElementById('lightboxMeta').textContent =
+    (m.description || m.title || '') +
+    (m.cultural_context ? '\n\n' + m.cultural_context : '');
+  const tagsEl = document.getElementById('lightboxTags');
+  tagsEl.innerHTML = (m.tags || []).map(t =>
+    `<span class="meme-lightbox-tag">${escHtml(t)}</span>`
+  ).join('');
+  document.getElementById('memeLightbox').classList.add('open');
+}
+
+function closeLightbox() {
+  document.getElementById('memeLightbox').classList.remove('open');
+}
+
+async function triggerTagging() {
+  const el = document.getElementById('memeLibStatus');
+  el.textContent = 'Tagging queued…';
+  try {
+    const resp = await fetch(`${API}/memes/tag-pending?country=eg`, {method:'POST'});
+    if (resp.ok) {
+      el.textContent = 'LLM tagging running in background ✓';
+      setTimeout(() => { loadMemeLib(); el.textContent = ''; }, 15000);
+    }
+  } catch(e) { el.textContent = 'Error triggering tagging.'; }
+}
+
+// ── Init ───────────────────────────────────────────────────────────────────
+loadFeed();
+loadPersonaCount();
+loadMemeLib();
+connectSSE();
+
+// Refresh feed every 30s as fallback
+setInterval(loadFeed, 30000);
+// Refresh meme lib every 2 min while tagging runs
+setInterval(loadMemeLib, 120000);
+// Close lightbox on Escape
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeLightbox(); });
+</script>
+</body>
+</html>

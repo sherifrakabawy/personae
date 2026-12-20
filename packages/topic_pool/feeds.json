@@ -1,0 +1,51 @@
+{
+  "_comment": "Default RSS feeds per country. Add more feeds by adding entries here.",
+
+  "eg": [
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=65", "name": "youm7_latest",    "language": "ar", "tags": ["general", "news"]},
+    {"url": "https://www.masrawy.com/rss/rss.aspx",              "name": "masrawy",         "language": "ar", "tags": ["general"]},
+    {"url": "https://www.almasryalyoum.com/rss/rssfeeds.aspx",   "name": "almasry",         "language": "ar", "tags": ["general", "politics"]},
+    {"url": "https://akhbarelyom.com/rss",                       "name": "akhbarelyom",     "language": "ar", "tags": ["general"]},
+    {"url": "https://gate.ahram.org.eg/rss.aspx",                "name": "ahram",           "language": "ar", "tags": ["general", "politics"]},
+    {"url": "https://www.elbalad.news/rss",                      "name": "sada_elbalad",    "language": "ar", "tags": ["general", "news"]},
+    {"url": "https://www.dostor.org/rss",                        "name": "dostor",          "language": "ar", "tags": ["politics", "opinion"]},
+    {"url": "https://www.shoroukNews.com/rss/rssfeeds.aspx",     "name": "shorouk",         "language": "ar", "tags": ["general", "politics"]},
+    {"url": "https://www.egyptindependent.com/feed/",            "name": "egypt_independent","language": "en", "tags": ["general", "politics"]},
+    {"url": "https://www.skynewsarabia.com/rss",                 "name": "sky_arabic",      "language": "ar", "tags": ["general", "world"]},
+    {"url": "https://arabic.rt.com/rss/",                        "name": "rt_arabic",       "language": "ar", "tags": ["general", "world"]},
+    {"url": "https://arabic.cnn.com/api/v1/rss/rss.xml",         "name": "cnn_arabic",      "language": "ar", "tags": ["general", "world"]},
+
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=97", "name": "youm7_sports",    "language": "ar", "tags": ["sports"]},
+    {"url": "https://www.filgoal.com/rss/",                      "name": "filgoal",         "language": "ar", "tags": ["sports", "football"]},
+
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=296","name": "youm7_economy",   "language": "ar", "tags": ["economic"]},
+
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=48", "name": "youm7_arts",      "language": "ar", "tags": ["entertainment", "celebrity"]},
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=60", "name": "youm7_tv",        "language": "ar", "tags": ["entertainment", "tv"]},
+    {"url": "https://www.masrawy.com/arts/rss/rss.aspx",         "name": "masrawy_arts",    "language": "ar", "tags": ["entertainment", "celebrity"]},
+    {"url": "https://www.elcinema.com/rss/",                      "name": "elcinema",        "language": "ar", "tags": ["entertainment", "movies"]},
+
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=88", "name": "youm7_upper_egypt","language": "ar", "tags": ["regional", "upper_egypt"]},
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=324","name": "youm7_alex",      "language": "ar", "tags": ["regional", "alex"]},
+    {"url": "https://www.youm7.com/rss/SectionRss?SectionID=297","name": "youm7_delta",     "language": "ar", "tags": ["regional", "delta"]}
+  ],
+
+  "sa": [
+    {"url": "https://www.sabq.org/rss",        "name": "sabq",    "language": "ar", "tags": ["general"]},
+    {"url": "https://www.aawsat.com/rss.xml",  "name": "aawsat",  "language": "ar", "tags": ["general", "politics"]}
+  ],
+
+  "ma": [
+    {"url": "https://www.hespress.com/feed",   "name": "hespress","language": "ar", "tags": ["general"]},
+    {"url": "https://www.le360.ma/rss.xml",    "name": "le360",   "language": "fr", "tags": ["general"]}
+  ],
+
+  "ae": [
+    {"url": "https://www.albayan.ae/rss",      "name": "albayan", "language": "ar", "tags": ["general"]},
+    {"url": "https://www.alkhaleej.ae/rss",    "name": "alkhaleej","language": "ar","tags": ["general"]}
+  ],
+
+  "default": [
+    {"url": "https://feeds.bbcarabic.com/bbcarabic/world/rss.xml", "name": "bbc_arabic", "language": "ar", "tags": ["general", "world"]}
+  ]
+}

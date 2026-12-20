@@ -1,0 +1,145 @@
+# Personae PCR — Consumer Behaviour Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: Euromonitor International, McKinsey Global Institute, Kantar BrandZ,
+#          Nielsen Global Consumer Confidence Survey, WVS Wave 7.
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Age × technology adoption ---
+  - demographic:
+      age_band: "18-34"
+    variable: technology_early_adoption
+    r: 0.42
+    ci_95: [0.36, 0.48]
+    population: Global (pooled, Nielsen 2023, 64 markets)
+    moderator: >
+      One of the most robust age effects in consumer behaviour. Strongest in
+      mobile-first emerging markets (Indonesia, Egypt, Nigeria) where youth
+      adoption leapfrogs desktop. Weakens slightly in high-income markets where
+      older cohorts have higher technology competence.
+    source: >
+      Nielsen. (2023). Global Consumer Confidence Survey Q3 2023.
+      Also: Euromonitor International (2023). Digital Consumer Trends.
+
+  - demographic:
+      age_band: "55+"
+    variable: technology_early_adoption
+    r: -0.38
+    ci_95: [-0.44, -0.32]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Late adoption is not uniform — older adults who are educated and urban
+      show much smaller gaps. The largest gaps are rural + low-education + 55+
+      combinations in emerging markets.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: internet_use (E-003).
+
+  # --- Education × brand awareness and aspiration ---
+  - demographic:
+      education: tertiary
+    variable: brand_name_importance_in_purchase
+    r: 0.22
+    ci_95: [0.16, 0.28]
+    population: Global middle-income countries (Kantar BrandZ 2023)
+    moderator: >
+      Tertiary-educated consumers place greater weight on brand reputation,
+      particularly for durables and financial products. Effect reverses for
+      food and FMCG where price dominates across education levels.
+    source: >
+      Kantar. (2023). BrandZ Global Report 2023. London: Kantar Group.
+
+  - demographic:
+      education: primary
+    variable: reliance_on_word_of_mouth_over_advertising
+    r: 0.41
+    ci_95: [0.34, 0.48]
+    population: Low-education adults, emerging markets (pooled)
+    moderator: >
+      Social proof from trusted community members (neighbours, family, local
+      merchants) is the dominant information channel for low-education consumers
+      in emerging markets. Advertising reach is secondary. Applies strongly to
+      financial products, consumer durables, and healthcare.
+    source: >
+      Prahalad, C.K. (2004). The Fortune at the Bottom of the Pyramid.
+      Wharton School Publishing. Also: Euromonitor (2022), Informal
+      information networks in emerging market consumer decision-making.
+
+  # --- Residence × consumption patterns ---
+  - demographic:
+      residence: rural
+    variable: preference_for_cash_over_credit
+    r: 0.35
+    ci_95: [0.28, 0.42]
+    population: Rural adults, developing economies (Findex 2022)
+    moderator: >
+      Rural consumers exhibit stronger preference for cash transactions, partly
+      from distrust of formal financial institutions and partly from limited
+      access infrastructure. Effect weakens where mobile money penetration
+      is high (Kenya, Ghana). Holds strongly in MENA and South Asia.
+    source: >
+      Demirgüç-Kunt, A., Klapper, L., Singer, D., & Ansar, S. (2022).
+      The Global Findex Database 2022. World Bank. Rural-urban disaggregation,
+      Table 2.4.
+
+  - demographic:
+      residence: urban
+    variable: e_commerce_adoption
+    r: 0.44
+    ci_95: [0.37, 0.51]
+    population: Global urban adults (Euromonitor 2023)
+    moderator: >
+      Urban-rural gap in e-commerce is driven by infrastructure (delivery networks,
+      internet access) as much as preference. Closes rapidly in markets with strong
+      mobile commerce ecosystems (Indonesia, India).
+    source: >
+      Euromonitor International. (2023). E-Commerce: Digital Consumer and Retail
+      Landscape. Annual report.
+
+  # --- Gender × consumer decision-making ---
+  - demographic:
+      gender: female
+    variable: household_purchase_decision_authority
+    r: 0.28
+    ci_95: [0.21, 0.35]
+    population: Global (WVS Wave 7, married/partnered respondents, 57 countries)
+    moderator: >
+      Women are primary decision-makers for food, household items, and children's
+      products. Effect weakens for large durables (cars, property) in contexts with
+      strong patriarchal norms (MENA, South Asia) where male authority dominates.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Also: UN Women (2022). Gender and Economic
+      Decision-Making Report.
+
+  # --- Wealth × debt attitude ---
+  - demographic:
+      wealth_tier: low
+    variable: debt_aversion
+    r: 0.46
+    ci_95: [0.38, 0.54]
+    population: Low-income adults, global emerging markets (Findex 2022)
+    moderator: >
+      Low-income individuals show strong debt aversion driven by experience with
+      informal lenders and fear of inability to repay. This is distinct from
+      religious avoidance — it is primarily economic risk perception. Effect is
+      reinforced when the respondent knows someone who experienced debt distress.
+    source: >
+      Collins, D., Morduch, J., Rutherford, S., & Ruthven, O. (2009). Portfolios
+      of the Poor: How the World's Poor Live on $2 a Day. Princeton University Press.
+      Also: Findex 2022, reason codes for non-borrowing.
+
+  - demographic:
+      wealth_tier: high
+    variable: comfort_with_leverage_and_credit
+    r: 0.37
+    ci_95: [0.28, 0.46]
+    population: High-income adults, emerging markets (Euromonitor 2022)
+    moderator: >
+      Higher-wealth individuals are more comfortable using credit instrumentally —
+      they view debt as a tool rather than a risk. This is associated with financial
+      literacy, stable income, and experience with formal credit products.
+    source: >
+      Lusardi, A. & Mitchell, O.S. (2014). The Economic Importance of Financial
+      Literacy: Theory and Evidence. Journal of Economic Literature, 52(1), 5-44.

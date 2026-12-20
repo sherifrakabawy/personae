@@ -1,0 +1,163 @@
+# CMC Fixture — Egypt (EG)
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: AMEC/AMIC sales data 2024, CBE financial inclusion 2024,
+#          ResearchAndMarkets BNPL 2024, Arab Barometer VII, Spotify Charts EG 2024,
+#          CAPMAS media consumption survey 2023, Forbes Middle East.
+# All figures are approximate and should be treated as directional context.
+
+country_iso: EG
+country_name: Egypt
+year: 2025
+
+categories:
+
+  automobiles:
+    label: "Automobiles & Transport"
+    top_brands_by_sales:
+      - "Nissan"
+      - "Chery"
+      - "Hyundai"
+      - "Chevrolet"
+      - "MG"
+      - "Toyota"
+      - "Kia"
+    market_shares:
+      - {brand: "Nissan", share_pct: 15.9}
+      - {brand: "Chery", share_pct: 13.4}
+      - {brand: "Hyundai", share_pct: 10.2}
+      - {brand: "Chevrolet", share_pct: 9.8}
+      - {brand: "MG", share_pct: 8.1}
+    penetration_pct: 0.14      # % of adults who bought a new car in 2024
+    total_new_sales_2024: 96673
+    median_new_car_price_egp: 480000
+    median_monthly_income_usd: 280
+    months_income_to_buy: 26   # strong affordability pressure signal
+    notes: >
+      Egypt's new car market contracted sharply in 2022-2023 due to currency
+      devaluation and import restrictions, then partially recovered in 2024.
+      The majority of the population relies on used cars, microbuses (microbus),
+      or ride-hailing (Uber, InDrive, Careem). Lada has limited presence despite
+      local assembly ambitions. Chinese brands (Chery, MG, BAIC) are gaining share
+      rapidly due to competitive pricing. Key purchase considerations vary by segment:
+      fuel efficiency is the top concern for urban commuters; spare parts availability
+      and mechanic familiarity dominate for rural buyers and those outside Cairo.
+
+  consumer_finance:
+    label: "Consumer Finance & BNPL"
+    top_providers:
+      - "Valu (EFG)"
+      - "Contact Finance"
+      - "Sympl"
+      - "Souhoola"
+      - "Aman"
+      - "Tasaheel"
+      - "Bedaya Mortgage Finance"
+    penetration_pct: 3.9       # % of adult population using BNPL/consumer finance in 2024
+    total_users_millions: 3.76
+    avg_interest_rate_pct: 35  # effective annual rate for consumer finance
+    market_growth_cagr_pct: 53 # 2021-2024
+    notes: >
+      Consumer finance penetration grew from 0.3% (2020) to 3.9% (2024), concentrated
+      in urban areas and among smartphone users. Awareness is high; actual usage remains
+      low because most Egyptians perceive interest rates as prohibitive. Islamic finance
+      concerns (riba) are secondary to cost and debt-fear as barriers, particularly for
+      lower-income segments. The products are most used for electronics, appliances,
+      and furniture — rarely for food or daily expenses.
+
+  mobile_tech:
+    label: "Mobile & Technology"
+    top_brands:
+      - "Samsung"
+      - "Xiaomi"
+      - "Huawei"
+      - "OPPO"
+      - "Realme"
+      - "iPhone (Apple)"
+    smartphone_penetration_pct: 62
+    internet_penetration_pct: 72
+    top_platforms:
+      - "Facebook (dominant, ~50M users)"
+      - "YouTube"
+      - "TikTok"
+      - "WhatsApp"
+      - "Instagram"
+    popular_platforms:
+      - "Facebook"
+      - "YouTube"
+      - "TikTok"
+      - "WhatsApp"
+    notes: >
+      Egypt is one of the largest Facebook markets globally. TikTok adoption is
+      fastest among youth 18-24. Rural penetration of smartphones is ~45%, with
+      feature phones still significant. Mobile data costs are high relative to income.
+
+  entertainment:
+    label: "Entertainment & Culture"
+    popular_sports:
+      - "Football (soccer) — by far the dominant sport"
+      - "Squash"
+      - "Handball"
+      - "Basketball"
+    followed_leagues:
+      - "Egyptian Premier League"
+      - "UEFA Champions League"
+      - "English Premier League"
+      - "Al Ahly SC (most supported club in Africa)"
+      - "Zamalek SC"
+    national_team_sentiment: >
+      The Egyptian national football team and its players (especially Mohamed Salah)
+      are central to national identity and pride. Match days significantly affect
+      consumer behaviour and public mood.
+    popular_artists:
+      - "Amr Diab (icon, multi-generational)"
+      - "Mohamed Salah (football, national hero)"
+      - "Tamer Hosny"
+      - "Nancy Ajram (Lebanese, widely popular in Egypt)"
+      - "Cairokee (indie/rock, youth audience)"
+      - "Marwan Pablo (trap/rap, Gen Z)"
+      - "Wegz (mahraganat-influenced, viral youth)"
+      - "Hassan Shakoush (sha3bi/mahraganat)"
+    popular_music_genres:
+      - "Sha3bi / Mahraganat (most popular by volume, working class)"
+      - "Arabic pop (Amr Diab era, broad appeal)"
+      - "Trap / rap (youth urban)"
+      - "Classical tarab (Umm Kulthum, older generations)"
+      - "Religious nasheed (widespread across demographics)"
+    popular_platforms:
+      - "YouTube (primary music/video platform)"
+      - "Anghami (music streaming)"
+      - "Spotify (urban youth)"
+      - "OSN / Shahid (TV/film streaming)"
+      - "Netflix (upper-middle and above)"
+    popular_tv_shows_genres:
+      - "Ramadan drama series (peak viewing season)"
+      - "Egyptian comedy films"
+      - "Turkish series (dubbed, very popular with women)"
+      - "Religious programming during Ramadan"
+    notes: >
+      Football is religion in Egypt. Conversations about Al Ahly vs Zamalek (the
+      'Derby') are ubiquitous across all classes. Sha3bi and mahraganat music
+      is most popular by volume but carries class stigma among educated urban segments.
+      Umm Kulthum remains a cross-generational icon. Mohamed Salah transcends sport —
+      his success is a source of national pride even among non-football fans.
+
+  retail_fmcg:
+    label: "Retail & Daily Spending"
+    top_supermarkets:
+      - "Carrefour"
+      - "Spinneys"
+      - "Seoudi Market"
+      - "El Gezira Market"
+      - "Metro Markets"
+    popular_food_brands:
+      - "Juhayna (dairy)"
+      - "Edita (snacks)"
+      - "Americana (processed food)"
+      - "Domty (cheese)"
+    inflation_impact_notes: >
+      Egypt's inflation peaked at 38% in 2023 before declining to ~24% in 2025.
+      Food and transport are the highest-stress budget categories for low and
+      lower-middle income segments. Many households have reduced meat consumption,
+      switched to cheaper cooking oil brands, and cut discretionary spending.
+      Bulk buying and informal credit (from family/neighbourhood shops) are common
+      coping strategies.

@@ -1,0 +1,6 @@
+{
+  "_comment": "Morocco — social graph parameters. Other fields inherit from default until hand-crafted.",
+  "avg_following": 310,
+  "follow_homophily": 0.62,
+  "schema_version": "1.0"
+}

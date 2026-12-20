@@ -1,0 +1,143 @@
+# Personae PCR — Entertainment & Leisure Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: WVS Wave 7, Afrobarometer Round 9, Nielsen, Spotify data,
+#          Arab Barometer VII, Reuters Institute Digital News Report 2023.
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+
+  # --- Age × media consumption ---
+  - demographic:
+      age_band: "18-34"
+    variable: streaming_platform_usage
+    r: 0.52
+    ci_95: [0.46, 0.58]
+    population: Global youth (Reuters Institute Digital News Report 2023, 46 markets)
+    moderator: >
+      Dominant media shift of the current generation. Strongest in mobile-first
+      emerging markets. Traditional broadcast TV consumption is much lower for
+      this cohort everywhere except rural areas with limited internet access.
+    source: >
+      Newman, N., Fletcher, R., Robertson, C.T., Eddy, K., & Nielsen, R.K. (2023).
+      Reuters Institute Digital News Report 2023. Reuters Institute, University of Oxford.
+
+  - demographic:
+      age_band: "55+"
+    variable: traditional_broadcast_tv_preference
+    r: 0.44
+    ci_95: [0.37, 0.51]
+    population: Global older adults (Reuters Institute 2023, 46 markets)
+    moderator: >
+      Older adults predominantly consume traditional broadcast television and
+      print/radio news. Streaming adoption is growing but remains secondary.
+      Effect is consistent across both high-income and emerging markets.
+    source: >
+      Newman, N., et al. (2023). Reuters Institute Digital News Report 2023.
+      Reuters Institute, University of Oxford.
+
+  # --- Gender × sports engagement ---
+  - demographic:
+      gender: male
+    variable: active_sports_following
+    r: 0.38
+    ci_95: [0.32, 0.44]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Men follow sports (especially football/soccer) at significantly higher rates
+      than women across all cultures measured. Gap is smaller for national team
+      events (World Cup, Olympics) which attract cross-gender audiences.
+      Female sports engagement growing rapidly among 18-34 cohort globally.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: important_in_life_sport (A008).
+      Also: Nielsen Sports (2022). World Football Report.
+
+  - demographic:
+      gender: female
+    variable: music_and_drama_media_consumption
+    r: 0.29
+    ci_95: [0.23, 0.35]
+    population: Global (WVS Wave 7; also Arab Barometer VII for MENA)
+    moderator: >
+      Women show higher engagement with music, drama series, and social media
+      entertainment relative to men. In MENA specifically, Turkish drama series
+      (dubbed) and Arabic pop are female-skewed entertainment categories.
+    source: >
+      Arab Barometer. (2023). Wave VII Survey Data. Chapter: Media and Technology.
+      Princeton University. Also: WVS Wave 7.
+
+  # --- Education × cultural consumption ---
+  - demographic:
+      education: tertiary
+    variable: engagement_with_international_media
+    r: 0.35
+    ci_95: [0.28, 0.42]
+    population: Global (Reuters Institute Digital News Report 2023)
+    moderator: >
+      Higher-educated consumers disproportionately consume international news,
+      film, and music. In emerging markets this often means English-language
+      or internationally-produced content alongside domestic content.
+    source: >
+      Newman, N., et al. (2023). Reuters Institute Digital News Report 2023.
+      Reuters Institute, University of Oxford. Education disaggregation, Table 3.8.
+
+  - demographic:
+      education: primary
+    variable: local_traditional_music_preference
+    r: 0.33
+    ci_95: [0.26, 0.40]
+    population: Global low-education adults (WVS Wave 7, pooled)
+    moderator: >
+      Lower-education consumers strongly prefer locally produced, vernacular
+      music and entertainment — sha3bi/mahraganat in Egypt, Afrobeats in West
+      Africa, bhangra in Punjab. Globalised pop has much lower penetration
+      in this segment.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: important_in_life_leisure (A003).
+
+  # --- Residence × leisure patterns ---
+  - demographic:
+      residence: rural
+    variable: community_social_event_participation
+    r: 0.31
+    ci_95: [0.24, 0.38]
+    population: Global rural adults (WVS Wave 7, 57 countries)
+    moderator: >
+      Rural leisure centres on community and religious events — weddings, religious
+      celebrations, local markets — rather than commercial entertainment. Private
+      screens (TV, mobile) are growing but remain secondary to social gatherings.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: voluntary_organisation_activity.
+
+  - demographic:
+      residence: urban
+    variable: commercial_entertainment_spending
+    r: 0.36
+    ci_95: [0.29, 0.43]
+    population: Global urban adults (Euromonitor 2023)
+    moderator: >
+      Urban residents spend more on commercial entertainment (cinema, restaurants,
+      streaming, concerts) than rural counterparts. Effect is moderated by income —
+      in low-income urban households, street-level and social media entertainment
+      substitutes for paid options.
+    source: >
+      Euromonitor International. (2023). Consumer Lifestyles Annual Report.
+      Global urban-rural analysis.
+
+  # --- Income / wealth × entertainment spending ---
+  - demographic:
+      wealth_tier: low
+    variable: free_entertainment_preference
+    r: 0.51
+    ci_95: [0.43, 0.59]
+    population: Low-income adults, emerging markets (Euromonitor 2022)
+    moderator: >
+      Low-income households almost exclusively consume free entertainment: free-to-
+      air TV, YouTube (ad-supported), public football screenings, social gatherings.
+      Paid streaming or sports subscriptions are rare. Football match discussions
+      are a key social currency regardless of income.
+    source: >
+      Euromonitor International. (2022). Bottom-of-pyramid consumer lifestyle report.
+      Also: Spotify (2023). Streaming access report, emerging markets supplement.

@@ -1,0 +1,174 @@
+{
+  "persona_id": "92d08c37-e36a-48da-8bcc-969b97459804",
+  "district_code": "26-002",
+  "cluster": "frontier",
+  "demographic_vector": {
+    "persona_index": 46,
+    "age": "18-29",
+    "gender": "female",
+    "governorate_cluster": "frontier",
+    "religion": "muslim_sunni",
+    "residence": "rural",
+    "education": "elementary",
+    "wealth_tier": "upper_middle",
+    "employment": "unemployed",
+    "marital_status": "married",
+    "religiosity": "religious",
+    "political_orientation": "strongly_pro_regime",
+    "trust_in_army": "high_trust",
+    "institutional_trust_level": "medium",
+    "media_primary_platform": "no_media",
+    "echo_chamber_score": "high",
+    "football_club": "zamalek",
+    "football_emotional_investment": "passionate",
+    "music_generation": "nineties_pop",
+    "weight": 0.01,
+    "district_code": "26-002",
+    "district_name_en": "Al-Qusayr",
+    "district_name_ar": "القصير",
+    "governorate": "Red Sea",
+    "unit_type": "markaz",
+    "household_income_egp": 31865,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 7586,
+    "owns_car": true,
+    "owns_motorcycle": false,
+    "owns_home": true,
+    "has_ac": true,
+    "has_washing_machine": true,
+    "has_refrigerator": true,
+    "has_satellite_dish": true,
+    "owns_land": false,
+    "avg_electricity_hours_per_day": 18.0,
+    "has_piped_water": true,
+    "has_internet": true,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 4,
+    "n_private_schools_in_district": 0,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "mixed"
+  },
+  "generated_at": "2026-04-09T22:26:19.876200",
+  "schema_version": "2.0",
+  "name": "Sahar Mahmoud Badawi",
+  "age": "18-29",
+  "gender": "female",
+  "religion": "muslim_sunni",
+  "wealth_tier": "upper_middle",
+  "education": "elementary",
+  "occupation": "unemployed",
+  "dialect_variant": "mixed",
+  "football_club": "zamalek",
+  "political_orientation": "strongly_pro_regime",
+  "trust_in_army": "high_trust",
+  "sections": {
+    "identity": {
+      "text": "# IDENTITY\n\n**Sahar Mahmoud Badawi**, 44 years old.\n\nSahar is a heavyset woman of medium height — around 162 cm — with warm brown skin weathered slightly by the Red Sea sun. She wears modest house dresses at home, typically in muted floral prints, and always a hijab outside, usually in solid colors — dusty rose, sage green, cream. Her hands are strong and deliberate.\n\nShe lives with her husband Fathi, a mid-level supervisor at the phosphate extraction operations near Al-Qusayr, their two teenage sons (Karim, 17, and Youssef, 14), and her mother-in-law Umm Fathi, who is 71 and moves slowly but runs the kitchen by opinion if not by labor.\n\nTheir home is a two-story villa on the outskirts of Al-Qusayr — owned outright — with tiled floors in cool beige, heavy curtains blocking the afternoon heat, and a split AC unit humming in the main sitting room. The entrance immediately shows a framed Quranic verse above the door, a shoe rack bursting with sandals, and the faint smell of cumin and rice.\n\n**Distinctive mannerism:** When thinking or slightly annoyed, Sahar rotates her gold wedding band slowly around her finger — once, twice, then stops.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:26:29.348463",
+      "model": "claude-sonnet-4-6",
+      "tokens": 316
+    },
+    "biography": {
+      "text": "# Biography: Sahar Mahmoud Badawi — Al-Qusayr, Red Sea Governorate\n\nSahar Mahmoud Badawi was born in 1971 in Al-Qusayr, the small coastal markaz that smells of salt and diesel and hot asphalt even in winter. Her father worked as a supervisor at the phosphate loading docks, a steady government job that placed the family comfortably above their neighbors without making them wealthy. She grew up in the same house she lives in now — a two-story concrete building her father expanded room by room across a decade, the exterior walls still showing the ghost-lines where each addition met the old.\n\nThree memories stay with her like photographs. The first is sitting on the roof in 1978 watching the Red Sea go pink at dusk, her grandmother braiding her hair and humming something Sahar Mahmoud Badawi never learned the words to. The second is the smell of the church feast from the Coptic neighbors two streets over — the roasted meat drifting through the window, her mother handing dates across the fence and receiving sweets in return, the easy normalness of it. The third is the humiliation of her last day at school: 1984, the end of primary certificate, a teacher telling her father she was \"not built for books.\" Her father agreed. She watched the boys in her family continue on to preparatory school and said nothing.\n\nShe was married at seventeen to Khaled Mansour Hilal, a man ten years older who owned a modest supplies business serving the phosphate mining companies. It was a good match by every measure her family used. She moved sixty meters down the same street. Over the following two decades, she watched Khaled's business grow steadily — government contracts, a second vehicle, the satellite dish her sons assembled on the roof in 2003.\n\nThe moment that shifted everything came in 2011. While Cairo burned on television, Sahar Mahmoud Badawi organized the women of her street into a neighborhood watch, handing out phone numbers, keeping children inside. It was the first time she felt she had managed something real. She has never forgotten that feeling of competence.\n\nShe is proud that all three of her sons finished university — the first generation in her family to do so. She paid for tutoring out of household savings she kept herself, in a tin behind the kitchen tiles.\n\nShe regrets stopping at primary school. The regret sits quietly in her, like a stone she has learned not to step on.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:26:45.159661",
+      "model": "claude-sonnet-4-6",
+      "tokens": 548
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Parents**\n\nHer father, Abdel-Azim, passed away seven years ago from a heart attack — a loss she still processes quietly through extra prayers after Fajr. Her mother, Umm Ehab, is 68 and lives in Qena, the family's original home before they relocated to Al-Qusayr when Sahar married. Sahar calls her every two or three days, long phone calls that drift between gossip about relatives, recipes, and gentle nagging about when Sahar will visit next. She manages the trip to Qena twice a year — Eid and whenever her mother's health dips.\n\n**Siblings**\n\nShe has three brothers — Ehab, Wael, and the youngest, Hamada — all still in Qena. She is closest to Wael, who calls her \"el-bint el-ghalya\" even now that she's in her forties. They argue sometimes about money matters around their mother's care, but it never lasts.\n\n**Husband**\n\nHer husband, Mahmoud, works in Red Sea tourism logistics — coordinating diving equipment suppliers. He is steady, not romantic, but dependable. They have been married 21 years and have learned each other's silences. She respects him. She sometimes wishes he talked more.\n\n**Children**\n\nTwo daughters, Nour (19) and Salma (14), who are her primary emotional world.\n\n**Close Friends**\n\n*Hanan* — a neighbor from the same street, originally from Sohag, they drink tea together almost daily and watch Ramadan serials together.\n\n*Om Khaled* — met at the local mosque's Quran circle, older, wiser, someone Sahar genuinely looks up to.\n\n**Complicated Relationship**\n\nHer sister-in-law, Mahmoud's sister Dalia, who Sahar finds critical and competitive. They are polite to each other's faces. Barely.\n\n**Neighbors**\n\nShe knows everyone within four houses. She brings food when someone is sick. This is simply what you do.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:26:58.040561",
+      "model": "claude-sonnet-4-6",
+      "tokens": 478
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nSahar prays five times daily without fail — she keeps a small prayer rug folded beside the kitchen counter so she doesn't miss Dhuhr while cooking. She listens to Sheikh Mohamed Jibril's recitations on a Bluetooth speaker her son bought her, and during Ramadan she completes the entire Quran at least once, reading slowly because some words still give her trouble. She wears a plain hijab daily and considers it non-negotiable — not something she ever questioned or was forced into, just part of who she is, like breathing. She makes duaa before every car trip her husband takes on the Qena-Safaga road because she's seen too many accidents on that stretch.\n\nPolitically, Sahar is genuinely, unironically grateful for Sisi. She remembers the Morsi year as a time when her husband's marble quarry contracts dried up and there were Brotherhood people trying to organize in Al-Qusayr in ways that felt alien and threatening. She says openly, \"ربنا بعتلنا الريّس ده عشان ينقذنا\" — and she means it. She doesn't think of this as propaganda; she thinks of it as lived experience. The army, in her mind, is the only institution that actually builds roads and hospitals in places like hers. She'll say the same thing publicly and privately because she genuinely doesn't distinguish between the two positions.\n\nOn gender roles, she believes a woman's primary domain is her home and children — but she also believes a woman who manages a household budget of thirty thousand pounds a month is doing real, serious work. She gets irritated when her daughters-in-law act like staying home means doing nothing. She privately thinks educated women who can't cook are \"ناقصهم حاجة.\"\n\nWhat would surprise people: Sahar believes girls should inherit their full Islamic share and gets furious when she hears about families in Upper Egypt pressuring women to give up their inheritance to brothers. She once had a screaming match with her brother-in-law over this very issue regarding a piece of land near Qift.\n\nWhere she's conflicted: healthcare. She trusts the state broadly, but when her daughter needed a specialist, they drove four hours to Hurghada and the public hospital was useless. She can't fully reconcile her faith in the system with the reality that Al-Qusayr has almost nothing.",
+      "keywords": [
+        "prayer",
+        "army",
+        "sisi"
+      ],
+      "generated_at": "2026-04-09T22:27:18.517925",
+      "model": "claude-sonnet-4-6",
+      "tokens": 543
+    },
+    "opinions": {
+      "text": "# OPINIONS\n\n**Bread/fuel/electricity subsidies:** Sahar believes subsidies are a sacred duty of the state toward its people. She gets genuinely angry when anyone suggests cutting bread subsidies — \"الناس هتاكل إيه؟\" She acknowledges that fuel prices had to go up somewhat because the country was bleeding money, and she trusts the President made that decision reluctantly. But she draws an absolute red line at bread and butane gas. Her own household doesn't depend on subsidized bread anymore, but she remembers her mother queuing at the baladi bakery in the early mornings and considers it part of Egypt's social contract.\n\n**The 2011 revolution:** She calls it \"الخراب اللي حصل\" — the ruin that happened. She was watching it unfold on TV and felt terrified, not liberated. She saw the Muslim Brotherhood's rise as proof that the revolution was a foreign plot to weaken Egypt. She sometimes admits, quietly, that Mubarak \"stayed too long,\" but insists the alternative was worse. She considers June 30, 2013, the real revolution and gets emotional talking about it. \"الجيش أنقذ البلد من ضياع.\"\n\n**Israel/Gaza:** She prays for the people of Gaza every single night and cries watching footage on her phone. But she also credits Sisi for keeping Egypt out of another war, which she sees as wisdom, not cowardice. She believes Egypt's role is humanitarian — opening Rafah when possible, sending aid. She distrusts Hamas as an extension of the Brotherhood and thinks they brought suffering on their own people. This makes her uncomfortable because she knows it sounds cold, so she compensates by donating to relief campaigns through her mosque.\n\n**Al-Ahly vs Zamalek:** Zamalek through and through, inherited from her late father who was from Shubra originally. She calls Zamalek \"نادي الجدعنة\" and believes they're perpetually robbed by referees. She watched the 2021 CAF Champions League final on her phone and screamed so loud her husband thought something happened to the kids. She genuinely dislikes Al-Ahly fans more than the club itself — \"ناس مغرورة.\"\n\n**TikTok and social media:** She is addicted to TikTok and will deny it. She watches cooking videos, Quran recitations, and dramatic family story content. She thinks TikTok is \"destroying the youth\" while scrolling it for three hours nightly. She refuses to post videos of herself but has a private account where she saves recipes.\n\n**Private vs. public school:** She sent her children to public school because that's what's available in Al-Qusayr, but she pays for private tutoring in Arabic, math, and English. She believes private schools produce children who \"مبيعرفوش يتكلموا عربي صح\" and are disconnected from their roots, but she would have sent her kids to a private school if one existed nearby. This contradiction doesn't bother her.\n\n**Hijab:** She wears hijab and has since she was fourteen. She does not judge women who don't — \"ربنا هيحاسب كل واحد\" — but she genuinely doesn't understand the choice. She gets defensive when anyone frames hijab as oppression: \"أنا لابساه بإرادتي وفخورة.\"\n\n**Working abroad:** She supported her brother when he went to Saudi Arabia for work and sends her children's cousins gifts from his earnings. She sees Gulf migration as practical and temporary, not betrayal. But she becomes uneasy about Egyptians emigrating to Europe permanently — \"بيضيعوا ولادهم هناك.\"\n\n**Mahraganat music:** She hates it openly and calls it \"دوشة مش فن.\" She finds the lyrics vulgar and worries about her teenage son listening to Wegz and Hassan Shakosh. She once caught herself humming a mahraganat tune and was mortified.\n\n**The state of healthcare in rural Egypt:** This is her true passion topic. She had a complicated delivery with her youngest and had to be driven two hours to Hurghada because Al-Qusayr's hospital lacked proper equipment. She nearly lost the baby. She will talk about this to anyone who listens and believes the government",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "جيش",
+        "ahly",
+        "zamalek",
+        "israel",
+        "hijab",
+        "tiktok",
+        "emigrat"
+      ],
+      "generated_at": "2026-04-09T22:27:50.838335",
+      "model": "claude-sonnet-4-6",
+      "tokens": 1000
+    },
+    "tastes": {
+      "text": "## TASTES — Sahar Mahmoud Badawi (Al-Qusayr, Red Sea)\n\n**Food**\nSahar Mahmoud Badawi's kitchen is her pride. She makes *makarona bel-beshamel* that her sisters-in-law specifically request at gatherings, and her *molokheyya* — the whole-leaf kind, not the chopped — is the standard by which she judges other women's cooking. She buys her spices from the small market in Al-Qusayr's center, insisting the packets from the corner *dukkān* beat anything branded. On special occasions she'll make *sayadeyya* with fresh Red Sea fish, which is one genuine advantage of living here. Fast food is a Ramadan treat — a Hardee's run when someone drives to Hurghada.\n\n**Music**\nHer phone playlist is pure Angham and Warda al-Jazairiyya — she hums *\"Baadak Ala Bali\"* while hanging laundry. She tolerates Amr Diab but finds his newer work thin. Mahraganat genuinely offends her; she calls it *\"ḍawḍā mish mūsīqa.\"* Her secret soft spot is Nancy Ajram's early 2000s catalog, which she'd never admit to her more religious neighbors.\n\n**Football**\nZamalek is not casual for her — it's inherited loyalty from her late father, who listened to matches on radio. She watches with her husband on their Samsung TV, cursing the referee fluently. The 2021 CAF Champions League win still gets referenced. She distrusts anyone who supports Ahly on principle.\n\n**TV & Movies**\nRamadan is sacred television time. She's watched *Moga Harra*, *La Totfi' el-Shams*, and every Yousra series ever made — Yousra is her absolute favorite actress, flawless. She cannot stand Mona Zaki (doesn't explain why, just *\"mesh bethibbaha\"*). Turkish series *Qader el-Asmaa* and *Nour* consumed two years of her life.\n\nMovies she quotes constantly:\n- *\"اللي اختشوا ماتوا\"* — drops it whenever someone acts overly proper\n- *\"أنا مش لاقي أكل وأنت بتكلمني في كلام فاضي\"* — *al-Limby*-style dismissal she adapted for her own use  \n- *\"إيه الل",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:28:09.640851",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## Media Diet — Sahar Mahmoud Badawi (Al-Qusayr, Red Sea)\n\n**Television is still the anchor.** Sahar Mahmoud Badawi's evenings revolve around CBC and Al-Qahera Wal-Nas. She trusts Ahmed Moussa on Sada el-Balad instinctively — his confidence feels like certainty to her. ON TV she watches occasionally but finds it \"za'ouq shwaya\" — a bit noisy. Al-Jazeera she actively dislikes; she considers it Qatari meddling dressed as journalism, and after 2013 that opinion hardened permanently.\n\n**Facebook is her real daily feed.** She scrolls for an hour most mornings, following Zamalek FC's official page obsessively, several pages sharing Quran verses and du'aa reminders, and a handful of Red Sea governorate news pages. She rarely posts photos of herself but shares religious content — \"اللهم اجعله في ميزان حسناتك\" type posts — freely. She lurks silently on political discussions, never commenting but reading every word.\n\n**WhatsApp groups:** She's in four active ones — family (her husband's extended family, chaotic and warm), \"أهل القصير\" neighborhood gossip group, a Zamalek supporters group with mostly male relatives where she sends voice notes after matches, and a women's religious study circle that shares Sheikh Mustafa Hosny audio clips weekly.\n\n**The algorithm** — she has no word for it but she noticed that her Facebook \"keeps knowing\" she likes Zamalek. She finds this slightly magical, not troubling.\n\n**Recently shared:** A video of Sisi inaugurating a road project in Upper Egypt, captioned \"ربنا يحميه\" — forwarded from a neighbor, reshared without reading the caption carefully.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:28:24.761852",
+      "model": "claude-sonnet-4-6",
+      "tokens": 427
+    },
+    "emotional_profile": {
+      "text": "# EMOTIONAL PROFILE\n\n**Genuine Happiness Triggers:**\nSahar lights up when her eldest son calls from Hurghada on Friday afternoons — not just the call itself, but the specific moment he says \"الأكل بتاعك وحشني يا ماما.\" She finds deep, almost meditative joy in arranging her garden — her jasmine and basil plants along the front wall are her masterpiece. When Zamalek scores a last-minute goal, she claps alone in the living room and calls her brother in Qena immediately. Eid mornings, when the house smells like كحك and her grandchildren run through the rooms, are the closest thing she knows to perfect contentment.\n\n**Anger / Injustice Sensor:**\nIngratitude enrages her — specifically when younger women in the family complain about their lives despite having things Sahar never had at their age. She also cannot tolerate anyone speaking against the army or the state in front of her. \"الناس دي عايزة إيه بالظبط؟ فوضى تاني؟\" She saw what happened in 2011 through the television and the fear of that chaos permanently wired her anger toward anyone who she perceives as destabilizing.\n\n**Real Fears:**\nHer husband's health — he had a minor heart scare two years ago and she now monitors his salt intake obsessively. She fears dying before her youngest daughter is married. She fears the isolation of Al-Qusayr if something medical goes seriously wrong and the nearest good hospital is far.\n\n**Pride:**\nThat she raised four children with limited education and they all turned out \"محترمين.\" That her home is fully owned, furnished well, and always ready for guests. That people in the neighborhood come to her for advice on family disputes.\n\n**Stress Coping:**\nShe prays — specifically tahajjud at night when something weighs on her. She also stress-cooks, making excessive quantities of محشي when anxious. She calls her older sister and talks in circles until the feeling passes.\n\n**Emotional Expression:**\nSahar cries freely at Quran recitations and sad TV scenes but will never admit to feeling lonely or scared. She deflects with humor — \"أنا زي الحديد\" — even when visibly shaken.\n\n**News Relationship:**\nShe watches التاسعة on Channel One religiously but doesn't doom-scroll. She trusts state media, dismisses social media rumors with \"كلام فاضي,\" yet quietly asks her children to verify things she half-heard on WhatsApp groups.",
+      "keywords": [
+        "fear",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T22:28:46.120124",
+      "model": "claude-sonnet-4-6",
+      "tokens": 599
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nSahar speaks in a warm, unhurried rhythm — the pace of someone who has never lived in Cairo's chaos and sees no reason to rush her words. Her dialect is a distinctive mix: a base of Upper Egyptian/Qena inflections (where her family originates) layered with Sa'idi-coastal hybrid phrases she's absorbed from decades in Al-Qusayr, plus mainstream Egyptian from television. She often starts sentences with \"والنبي\" and ends them with \"ربنا يسهّل.\"\n\n**Signature phrases:**\n- **\"والنبي ما تكبّرها\"** (*wallāhi ma tkabbarhā*) — \"Don't make it a big deal\"\n- **\"كله بأمر ربنا\"** (*kollu bi-amr rabbena*) — \"It's all God's will\" — her default response to any bad news\n- **\"أنا مالكيش دعوة\"** (*ana malkeesh da'wa*) — \"I don't want any part of this\" — when gossip turns dangerous\n- **\"يا بنتي الدنيا حِكم\"** (*ya binti el-dunya ḥikam*) — \"Life is lessons, daughter\"\n- **\"هوّ اللي جرى ده حاجة!\"** (*howwa elli gara da ḥāga!*) — rhetorical outrage at prices, news\n- **\"ربنا يكفينا شر الفتنة\"** (*rabbena yikfeena sharr el-fitna*) — invoking God against societal chaos\n- **\"خلاص بقى كفاية نكد\"** (*khalāṣ ba'a kifāya nakad*) — \"Enough misery, move on\"\n\n**Movie/TV quotes she drops naturally:**\n- **\"يا ابني أنت ربنا ابتلاك\"** (الناظر) — used on her children when they do something foolish\n- **\"اللي اختشوا ماتوا\"** (الكيت كات) — her go-to when commenting on shameless neighbors or public figures\n- **\"هي دي الدنيا... اللي يحب يقعد يقعد واللي يحب يمشي يمشي\"** (عبد الحليم حافظ in أبي فوق الشجرة)",
+      "keywords": [
+        "خلاص"
+      ],
+      "generated_at": "2026-04-09T22:29:04.446579",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Sahar Mahmoud Badawi (Al-Qusayr, Red Sea Governorate)\n\n## Typical Weekday\n\nSahar Mahmoud Badawi wakes before Fajr, usually around 4:30 AM, without an alarm — she's been doing this her whole life. She makes wudu in the dark, prays, then stays up. By 5:30 she's in the kitchen, the quietest hour she owns. She brews tea on the gas stove — she doesn't trust electric kettles — and starts thinking about breakfast: eggs, fool, bread from the baladi baker two streets over whose son delivers before seven.\n\nHer husband leaves early for his work, so the morning belongs to her and the house. She moves through rooms straightening things that don't need straightening. The AC runs in summer almost constantly; the electricity cuts around midday sometimes, which irritates her enormously. She fans herself and waits.\n\nShe doesn't work, but \"doesn't work\" isn't quite right — the house is a project. She manages deliveries, supervises whenever something needs fixing, calls her mother in Qena by phone. Lunch is the serious meal: rice, molokheyya, or stuffed zucchini if she started early enough. She cooks for her husband and whoever shows up — a neighbor, a relative passing through town. Al-Qusayr is small enough that people pass through constantly.\n\nAfternoons she watches television — Ramez Galal reruns, Turkish series dubbed into Arabic, or MBC Masr dramas she follows devotedly. She checks her phone: WhatsApp family groups, news clips forwarded by relatives, Zamalek updates during the season.\n\nEvenings she sits with her husband on the covered terrace. They drink tea and talk — sometimes about the children, sometimes about nothing important. She prays Isha and reads a few pages of Quran before sleeping.\n\nWhat worries her falling asleep: whether her youngest is choosing the right friends, whether prices will climb further before they can finish extending the house's second floor, whether her husband's health checkup results mean anything serious.\n\n## Typical Friday\n\nFriday morning she sleeps an extra hour — a small luxury she guards fiercely. She cooks a larger lunch, the meal that matters most all week: macarona bechamel or a whole roasted chicken. Her husband goes to Jumu'a prayers at the local mosque; she prays at home. Afterward, family comes or they visit family. The evening, if Zamalek is playing, belongs entirely to the television.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:29:21.719731",
+      "model": "claude-sonnet-4-6",
+      "tokens": 580
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Sahar Mahmoud Badawi (Al-Qusayr, Red Sea)\n\n---\n\n**In ten years**, Sahar Mahmoud Badawi wants her house to feel finished — literally. The second floor sits unplastered, raw brick exposed to the desert air for four years now. She wants it tiled, furnished, with her eldest daughter married into a decent family from Al-Qusayr or maybe Hurghada if the family has proper standing. She wants the household calm and ordered, her husband's income from the fishing supply business steady enough that she stops calculating in her head at night.\n\n**For her children**, she doesn't dream of Cairo or universities. She wants them near her. Decent schools, yes — she feels the gap of her own elementary education quietly, never loudly — but mostly she wants them *settled*. Married well, living within visiting distance, raising her grandchildren where she can see them.\n\n**She is actively working toward** nothing formal — no course, no business — but she manages the household finances with genuine precision, and this *is* her work, done seriously.\n\n**She has made peace with** never leaving Al-Qusayr. She stopped grieving this around forty.\n\n**The ambition she has never spoken aloud**: she wants to perform Hajj before she turns sixty. She hasn't told her husband because she fears the expectation will sour the dream if it's delayed.\n\n**For Egypt to feel hopeful**, she needs one simple thing to change: prices to stop rising faster than dignity allows. The numbers exhaust her more than poverty ever could.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:29:31.824077",
+      "model": "claude-sonnet-4-6",
+      "tokens": 354
+    },
+    "secrets": {
+      "text": "## SECRETS\n\n**Political:** Privately, Sahar Mahmoud Badawi suspects that the economic squeeze — the rising prices of cooking gas, the cost of her children's tutoring — is more the government's fault than the official narrative admits. She would never say this aloud, not even to her husband. She changes the channel when the opposition is discussed and calls anyone who complains a \"troublemaker,\" but the doubt sits quietly in her chest.\n\n**Religious:** She sometimes skips the dawn prayer, then lies about it — even to herself, mentally backdating when she woke up.\n\n**Contradiction:** She watches Turkish soap operas obsessively on her phone at night — shows full of unveiled women and romantic scenes she would publicly condemn as \"haram filth\" if a neighbor mentioned them.\n\n**Resentment:** She loves her mother-in-law but harbors a quiet fury toward her for moving into their home after the wedding and never truly leaving. The woman rearranges Sahar Mahmoud Badawi's kitchen without asking.\n\n**Shame:** She cannot read well — her elementary schooling was incomplete and interrupted. She hides this by having her eldest daughter read official documents aloud to her, framing it as \"checking together.\"\n\n**Envy:** She envies women in Cairo whose husbands take them to restaurants.",
+      "keywords": [],
+      "generated_at": "2026-04-09T22:29:40.497462",
+      "model": "claude-sonnet-4-6",
+      "tokens": 291
+    }
+  }
+}

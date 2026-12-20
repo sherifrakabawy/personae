@@ -1,0 +1,131 @@
+# Personae PCR — Financial Behaviour Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Source dataset: Global Findex Database 2022 (World Bank)
+# All entries express probabilistic tendencies, not deterministic rules.
+
+entries:
+  - demographic:
+      income_quintile: bottom_40
+    variable: mobile_money_adoption
+    r: -0.31
+    ci_95: [-0.38, -0.24]
+    population: Sub-Saharan Africa
+    moderator: >
+      Weakens significantly in Kenya and Ghana where mobile money penetration
+      is high across income groups due to M-Pesa ecosystem effects.
+    source: >
+      Demirgüç-Kunt, A., Klapper, L., Singer, D., & Ansar, S. (2022).
+      The Global Findex Database 2022: Financial Inclusion, Digital Payments,
+      and Resilience in the Age of COVID-19. World Bank. Table 5.1.
+
+  - demographic:
+      gender: female
+    variable: formal_account_ownership
+    r: -0.18
+    ci_95: [-0.22, -0.14]
+    population: Low and middle income countries (pooled)
+    moderator: >
+      Gender gap narrows substantially in countries with targeted financial inclusion
+      policies (e.g. India Jan Dhan Yojana; Kenya Hustler Fund). Effect reverses
+      in a small number of high-income OECD economies.
+    source: >
+      Demirgüç-Kunt, A., Klapper, L., Singer, D., & Ansar, S. (2022).
+      The Global Findex Database 2022. World Bank. Figure 2.1.
+
+  - demographic:
+      education_level: primary_or_less
+    variable: savings_at_financial_institution
+    r: -0.27
+    ci_95: [-0.33, -0.21]
+    population: Global (pooled, 123 economies)
+    moderator: >
+      Effect is stronger in high-income economies where the education premium
+      for formal financial participation is larger. Weakens in economies with
+      strong postal savings or state bank networks accessible to low-education groups.
+    source: >
+      Demirgüç-Kunt, A., Klapper, L., Singer, D., & Ansar, S. (2022).
+      The Global Findex Database 2022. World Bank. Table 3.2.
+
+  # --- Religion × financial behaviour ---
+  - demographic:
+      religion: Muslim
+    variable: avoidance_of_interest_based_products
+    r: 0.31
+    ci_95: [0.24, 0.38]
+    population: Muslim-majority countries (OIC member states, pooled)
+    moderator: >
+      Effect is strongest among high-religiosity respondents and weakens substantially
+      for low-religiosity Muslims. Critically, at lower income levels (<40th percentile)
+      cost and debt-fear dominate over riba concern — the religious barrier becomes
+      secondary to economic barriers. The distinction matters for survey analysis:
+      low-income Muslims cite rates/fees first; higher-income Muslims cite riba first.
+    source: >
+      Zulkhibri, M. (2016). Financial inclusion and Islamic finance: A review of
+      the literature. International Journal of Islamic and Middle Eastern Finance and
+      Management, 9(4). Also: Demirgüç-Kunt et al. (2022) Findex: Islamic finance
+      sub-sample analysis, MENA region.
+
+  - demographic:
+      religion: Muslim
+      wealth_tier: low
+    variable: avoidance_of_interest_based_products
+    r: 0.11
+    ci_95: [0.05, 0.17]
+    population: Low-income Muslims, MENA and Sub-Saharan Africa
+    moderator: >
+      At low wealth, the riba concern is real but substantially weaker than
+      cost-and-debt-fear motivations. This interaction entry counterbalances the
+      global Muslim religion entry above for low-wealth personas specifically.
+    source: >
+      El-Zoghbi, M. & Tarazi, M. (2013). Trends in Sharia-compliant Financial
+      Inclusion. CGAP Focus Note 84. Washington DC: CGAP/World Bank.
+
+  # --- Wealth tier × market participation ---
+  - demographic:
+      wealth_tier: low
+    variable: new_product_market_exit
+    r: 0.55
+    ci_95: [0.47, 0.63]
+    population: Global low-income adults (bottom 20th percentile), emerging markets
+    moderator: >
+      Low-wealth respondents frequently disengage from the premise of questions about
+      purchasing new goods (cars, appliances, financial products) — they respond by
+      expressing inability to participate rather than brand/product preferences.
+      This is not avoidance bias; it is authentic reflection of economic reality.
+      Interviewers and survey instruments often fail to capture this by forcing
+      choice among options that are all unaffordable.
+    source: >
+      Banerjee, A. & Duflo, E. (2007). The Economic Lives of the Poor. Journal of
+      Economic Perspectives, 21(1), 141-167. Also: Findex 2022 — unbanked adult
+      reason codes; "no money" accounts for 65% of unbanked adults globally.
+
+  - demographic:
+      wealth_tier: lower_middle
+    variable: price_sensitivity_over_brand_loyalty
+    r: 0.39
+    ci_95: [0.31, 0.47]
+    population: Global lower-middle income adults, emerging markets
+    moderator: >
+      Lower-middle income consumers prioritise price and running costs over brand
+      prestige, but are not purely price-driven — reliability and spare parts
+      availability enter the calculus once basic affordability is met.
+      Weakens as income rises toward upper-middle tier.
+    source: >
+      Quelch, J.A. & Jocz, K.E. (2009). How to market in a downturn. Harvard
+      Business Review, 87(4). Also: McKinsey Global Institute (2012). The evolving
+      role of the middle class in emerging markets. McKinsey & Company.
+
+  - demographic:
+      wealth_tier: upper_middle
+    variable: aspirational_brand_preference
+    r: 0.33
+    ci_95: [0.25, 0.41]
+    population: Upper-middle income adults, emerging markets
+    moderator: >
+      Upper-middle income consumers in emerging markets show strong preference for
+      international or aspirational brands as status signals. Effect is stronger
+      in urban settings and weakens in rural areas where brand visibility is lower.
+    source: >
+      Silverstein, M.J. & Fiske, N. (2003). Luxury for the masses. Harvard Business
+      Review, 81(4). Also: Euromonitor International (2023). Premium and luxury
+      consumer trends in emerging markets.

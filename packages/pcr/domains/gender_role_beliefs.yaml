@@ -1,0 +1,202 @@
+# PCR Domain: Gender Role Beliefs
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Sources:
+#   - World Values Survey Wave 7 (2017-2022) — gender equality attitudes
+#   - Arab Barometer IV-VII (2013-2023) — MENA-specific gender norms
+#   - Pew Research Center: "The Global Divide on Homosexuality" (2013, 2020)
+#   - OECD Social Institutions and Gender Index (SIGI) 2023
+#   - Inglehart-Welzel Cultural Map (2023 update)
+#
+# Variables:
+#   traditional_gender_role_beliefs   — higher = more traditional (women's role in home, male authority)
+#   support_for_womens_employment     — higher = more supportive of women working outside home
+#   gender_egalitarian_attitudes      — higher = more equal treatment of men/women in public/civic life
+#
+# Note: these are *statistical tendencies* for demographic groups — individual variation is substantial.
+# Within any demographic cell, ~30-40% will hold views opposite to the modal direction.
+
+entries:
+
+  # --- Age effects (cross-cultural, robust) ---
+  - demographic: {age: "55+"}
+    variable: traditional_gender_role_beliefs
+    r: 0.28
+    ci_95: [0.22, 0.34]
+    population: Global (WVS Wave 7, Arab Barometer VII)
+    source: >
+      WVS Wave 7; Arab Barometer VII.
+      Older cohorts consistently hold more traditional gender role beliefs across cultures.
+      Effect size moderate — stronger in MENA, weaker in Western Europe.
+
+  - demographic: {age: "18-34"}
+    variable: gender_egalitarian_attitudes
+    r: 0.26
+    ci_95: [0.20, 0.32]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      WVS Wave 7.
+      Younger adults more likely to endorse gender equality in civic and professional spheres.
+
+  - demographic: {age: "18-34"}
+    variable: support_for_womens_employment
+    r: 0.22
+    ci_95: [0.16, 0.28]
+    population: Global (WVS Wave 7, Arab Barometer VII)
+    source: WVS Wave 7; Arab Barometer VII.
+
+  # --- Education effects (strong, cross-cultural) ---
+  - demographic: {education: tertiary}
+    variable: gender_egalitarian_attitudes
+    r: 0.35
+    ci_95: [0.29, 0.41]
+    population: Global (WVS Wave 7, OECD SIGI 2023)
+    source: >
+      WVS Wave 7; OECD SIGI 2023.
+      Tertiary education is the single strongest predictor of egalitarian gender attitudes
+      within countries. Effect holds in MENA but is smaller there than in Western contexts.
+
+  - demographic: {education: tertiary}
+    variable: support_for_womens_employment
+    r: 0.31
+    ci_95: [0.25, 0.37]
+    population: Global (WVS Wave 7, 57 countries)
+    source: WVS Wave 7.
+
+  - demographic: {education: none}
+    variable: traditional_gender_role_beliefs
+    r: 0.29
+    ci_95: [0.22, 0.36]
+    population: Global (WVS Wave 7, Arab Barometer VII)
+    source: WVS Wave 7; Arab Barometer VII.
+
+  - demographic: {education: primary}
+    variable: traditional_gender_role_beliefs
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    source: WVS Wave 7.
+
+  # --- Residence effects ---
+  - demographic: {residence: rural}
+    variable: traditional_gender_role_beliefs
+    r: 0.24
+    ci_95: [0.18, 0.30]
+    population: Global (WVS Wave 7, Arab Barometer VII)
+    source: >
+      WVS Wave 7; Arab Barometer VII.
+      Rural populations hold more traditional gender role beliefs cross-culturally,
+      though the gap is narrowing with mobile internet penetration.
+
+  - demographic: {residence: rural}
+    variable: support_for_womens_employment
+    r: -0.19
+    ci_95: [-0.25, -0.13]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      WVS Wave 7.
+      Rural residents less supportive of women's employment outside the home,
+      partly due to structural barriers (transport, childcare) as well as attitude.
+
+  - demographic: {residence: urban}
+    variable: gender_egalitarian_attitudes
+    r: 0.17
+    ci_95: [0.11, 0.23]
+    population: Global (WVS Wave 7, 57 countries)
+    source: WVS Wave 7.
+
+  # --- Gender effects ---
+  - demographic: {gender: female}
+    variable: support_for_womens_employment
+    r: 0.21
+    ci_95: [0.15, 0.27]
+    population: Global (WVS Wave 7, Arab Barometer VII)
+    source: >
+      WVS Wave 7; Arab Barometer VII.
+      Women more supportive of women's employment, though the gap is smaller in MENA
+      than in Western contexts — many women have internalised traditional norms.
+
+  - demographic: {gender: female}
+    variable: gender_egalitarian_attitudes
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    source: WVS Wave 7.
+
+  - demographic: {gender: male}
+    variable: traditional_gender_role_beliefs
+    r: 0.13
+    ci_95: [0.08, 0.18]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      WVS Wave 7.
+      Small male-direction effect on traditional beliefs — the gender gap in gender
+      attitudes is narrower than commonly assumed.
+
+  # --- Religion effects (MENA-weighted) ---
+  - demographic: {religion: Muslim}
+    variable: traditional_gender_role_beliefs
+    r: 0.22
+    ci_95: [0.16, 0.28]
+    population: Global (Pew 2020, Arab Barometer VII, WVS Wave 7)
+    source: >
+      Pew Research 2020; Arab Barometer VII; WVS Wave 7.
+      Muslim identification correlates with more traditional gender role beliefs globally,
+      but within-Islam variance is large — practice level and country context matter more
+      than nominal affiliation.
+
+  - demographic: {religion: Muslim, religiosity: devout}
+    variable: traditional_gender_role_beliefs
+    r: 0.38
+    ci_95: [0.30, 0.46]
+    population: MENA (Arab Barometer VII, WVS Wave 7)
+    source: >
+      Arab Barometer VII; WVS Wave 7.
+      Devout Muslims show substantially stronger traditional gender role beliefs.
+      This is the primary driver of the overall Muslim×gender correlation.
+
+  - demographic: {religion: Muslim, religiosity: nominal}
+    variable: traditional_gender_role_beliefs
+    r: 0.08
+    ci_95: [0.02, 0.14]
+    population: MENA (Arab Barometer VII)
+    source: >
+      Arab Barometer VII.
+      Nominal Muslim identification alone has weak association with gender attitudes —
+      most of the Muslim×gender effect is mediated through practice level.
+
+  # --- Wealth effects ---
+  - demographic: {wealth_tier: high}
+    variable: gender_egalitarian_attitudes
+    r: 0.20
+    ci_95: [0.14, 0.26]
+    population: Global (WVS Wave 7, OECD SIGI 2023)
+    source: >
+      WVS Wave 7; OECD SIGI 2023.
+      Higher-wealth individuals more likely to hold egalitarian gender attitudes,
+      partly via education pathway and partly direct (exposure, travel, media).
+
+  - demographic: {wealth_tier: low}
+    variable: traditional_gender_role_beliefs
+    r: 0.16
+    ci_95: [0.10, 0.22]
+    population: Global (WVS Wave 7, 57 countries)
+    source: WVS Wave 7.
+
+  # --- Employment sector effects ---
+  - demographic: {employment_sector: public}
+    variable: support_for_womens_employment
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    source: >
+      WVS Wave 7.
+      Public sector workers more likely to support women's employment,
+      partly because public sector more actively employs women in MENA.
+
+  - demographic: {employment_sector: private_informal}
+    variable: traditional_gender_role_beliefs
+    r: 0.14
+    ci_95: [0.07, 0.21]
+    population: MENA (Arab Barometer VII)
+    source: Arab Barometer VII.

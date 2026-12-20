@@ -1,0 +1,997 @@
+{
+  "id": "fixture-2026-04",
+  "created_at": "2026-04-01T00:00:00Z",
+  "country_data": {
+    "NG": {
+      "inflation": 31.7,
+      "unemployment": 33.3,
+      "gini": 0.43,
+      "gdp_growth": 3.2,
+      "consumer_confidence": 74.1,
+      "news_sentiment": -0.29,
+      "topic_salience": {
+        "inflation": 0.91,
+        "fuel_prices": 0.88,
+        "security": 0.7
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.78,
+            "anxiety": 0.71,
+            "hope": 0.38,
+            "resignation": 0.22,
+            "trust_in_institutions": 0.11,
+            "community_solidarity": 0.55,
+            "economic_optimism": 0.29,
+            "political_engagement": 0.65
+          },
+          "charged_topics": {
+            "fuel_prices": {
+              "sentiment": -0.87,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "unemployment": {
+              "sentiment": -0.81,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "cost_of_living": {
+              "sentiment": -0.85,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "tech_startups": {
+              "sentiment": 0.58,
+              "intensity": "medium",
+              "trend": "stable"
+            },
+            "government_accountability": {
+              "sentiment": -0.72,
+              "intensity": "high",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "activist",
+          "narrative": "Young urban Nigerians are experiencing acute economic anger following sustained fuel subsidy removal and naira devaluation, though a tech-optimist minority remains engaged with startup culture.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.62,
+          "freshness_hours": 12
+        },
+        "urban_35_54": {
+          "segment_key": "urban_35_54",
+          "segment_description": "urban residents, ages 35–54",
+          "emotions": {
+            "anger": 0.65,
+            "anxiety": 0.74,
+            "hope": 0.24,
+            "resignation": 0.48,
+            "trust_in_institutions": 0.14,
+            "community_solidarity": 0.52,
+            "economic_optimism": 0.18,
+            "political_engagement": 0.44
+          },
+          "charged_topics": {
+            "cost_of_living": {
+              "sentiment": -0.88,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "business_environment": {
+              "sentiment": -0.62,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "security": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "withdrawn",
+          "narrative": "Middle-aged urban Nigerians are increasingly resigned to economic hardship, with household budget pressures dominating daily concerns and eroding institutional trust.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.55,
+          "freshness_hours": 12
+        },
+        "rural_18_34": {
+          "segment_key": "rural_18_34",
+          "segment_description": "rural residents, ages 18–34",
+          "emotions": {
+            "anger": 0.58,
+            "anxiety": 0.66,
+            "hope": 0.31,
+            "resignation": 0.55,
+            "trust_in_institutions": 0.18,
+            "community_solidarity": 0.67,
+            "economic_optimism": 0.21,
+            "political_engagement": 0.28
+          },
+          "charged_topics": {
+            "food_prices": {
+              "sentiment": -0.82,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "rural_migration": {
+              "sentiment": -0.45,
+              "intensity": "medium",
+              "trend": "rising"
+            },
+            "farmer_herder_conflict": {
+              "sentiment": -0.75,
+              "intensity": "high",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Rural young Nigerians face compounding pressures of food insecurity and security concerns; many are considering urban migration but community ties remain strong.",
+          "sources": [
+            "llm_synthesis"
+          ],
+          "confidence": 0.31,
+          "freshness_hours": 24
+        },
+        "rural_55plus": {
+          "segment_key": "rural_55plus",
+          "segment_description": "rural residents, ages 55+",
+          "emotions": {
+            "anger": 0.38,
+            "anxiety": 0.61,
+            "hope": 0.22,
+            "resignation": 0.72,
+            "trust_in_institutions": 0.21,
+            "community_solidarity": 0.69,
+            "economic_optimism": 0.14,
+            "political_engagement": 0.18
+          },
+          "charged_topics": {
+            "food_prices": {
+              "sentiment": -0.79,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "healthcare_access": {
+              "sentiment": -0.71,
+              "intensity": "high",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "resigned",
+          "narrative": "Older rural Nigerians have largely resigned to cycles of hardship; community and religious solidarity are primary coping mechanisms in the absence of state support.",
+          "sources": [
+            "llm_synthesis"
+          ],
+          "confidence": 0.24,
+          "freshness_hours": 24
+        }
+      }
+    },
+    "KE": {
+      "inflation": 7.1,
+      "unemployment": 12.3,
+      "gini": 0.408,
+      "gdp_growth": 5.1,
+      "consumer_confidence": 89.4,
+      "news_sentiment": -0.14,
+      "topic_salience": {
+        "cost_of_living": 0.85,
+        "mobile_money": 0.6,
+        "elections": 0.42
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.52,
+            "anxiety": 0.58,
+            "hope": 0.55,
+            "resignation": 0.28,
+            "trust_in_institutions": 0.24,
+            "community_solidarity": 0.61,
+            "economic_optimism": 0.48,
+            "political_engagement": 0.59
+          },
+          "charged_topics": {
+            "cost_of_living": {
+              "sentiment": -0.74,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "mobile_money_fintech": {
+              "sentiment": 0.65,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "youth_unemployment": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "government_debt": {
+              "sentiment": -0.61,
+              "intensity": "medium",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "engaged",
+          "narrative": "Young urban Kenyans hold a dual consciousness — frustrated by cost of living and debt but genuinely optimistic about fintech and tech sector opportunities.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.65,
+          "freshness_hours": 12
+        },
+        "rural_18_34": {
+          "segment_key": "rural_18_34",
+          "segment_description": "rural residents, ages 18–34",
+          "emotions": {
+            "anger": 0.38,
+            "anxiety": 0.52,
+            "hope": 0.48,
+            "resignation": 0.35,
+            "trust_in_institutions": 0.31,
+            "community_solidarity": 0.72,
+            "economic_optimism": 0.41,
+            "political_engagement": 0.32
+          },
+          "charged_topics": {
+            "agricultural_input_costs": {
+              "sentiment": -0.65,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "mobile_money": {
+              "sentiment": 0.71,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "land_rights": {
+              "sentiment": -0.48,
+              "intensity": "medium",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Rural young Kenyans are cautiously optimistic, with M-Pesa deeply embedded in daily financial life, but rising input costs are squeezing smallholder farmers.",
+          "sources": [
+            "llm_synthesis"
+          ],
+          "confidence": 0.38,
+          "freshness_hours": 24
+        }
+      }
+    },
+    "US": {
+      "inflation": 2.9,
+      "unemployment": 4.1,
+      "gini": 0.395,
+      "gdp_growth": 2.1,
+      "consumer_confidence": 98.3,
+      "news_sentiment": -0.12,
+      "topic_salience": {
+        "economy": 0.72,
+        "immigration": 0.65,
+        "healthcare": 0.58
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.48,
+            "anxiety": 0.55,
+            "hope": 0.44,
+            "resignation": 0.31,
+            "trust_in_institutions": 0.28,
+            "community_solidarity": 0.52,
+            "economic_optimism": 0.42,
+            "political_engagement": 0.61
+          },
+          "charged_topics": {
+            "housing_affordability": {
+              "sentiment": -0.77,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "student_debt": {
+              "sentiment": -0.65,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "climate_change": {
+              "sentiment": -0.58,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "AI_employment": {
+              "sentiment": -0.42,
+              "intensity": "medium",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "engaged",
+          "narrative": "Young urban Americans are anxious about housing costs and institutional trust deficits, but remain politically engaged and hold moderate optimism about personal economic prospects.",
+          "sources": [
+            "llm_synthesis",
+            "reddit",
+            "gdelt"
+          ],
+          "confidence": 0.78,
+          "freshness_hours": 6
+        },
+        "suburban_35_54": {
+          "segment_key": "suburban_35_54",
+          "segment_description": "suburban residents, ages 35–54",
+          "emotions": {
+            "anger": 0.44,
+            "anxiety": 0.49,
+            "hope": 0.38,
+            "resignation": 0.35,
+            "trust_in_institutions": 0.33,
+            "community_solidarity": 0.45,
+            "economic_optimism": 0.39,
+            "political_engagement": 0.48
+          },
+          "charged_topics": {
+            "inflation": {
+              "sentiment": -0.58,
+              "intensity": "high",
+              "trend": "falling"
+            },
+            "immigration": {
+              "sentiment": -0.51,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "healthcare_costs": {
+              "sentiment": -0.62,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "education": {
+              "sentiment": -0.38,
+              "intensity": "medium",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Suburban mid-career Americans are cautiously watching inflation ease while remaining concerned about healthcare costs and cultural change; political polarisation is high.",
+          "sources": [
+            "llm_synthesis",
+            "reddit",
+            "gdelt"
+          ],
+          "confidence": 0.75,
+          "freshness_hours": 6
+        }
+      }
+    },
+    "GB": {
+      "inflation": 3.1,
+      "unemployment": 4.4,
+      "gini": 0.356,
+      "gdp_growth": 1.2,
+      "consumer_confidence": 88.1,
+      "news_sentiment": -0.18,
+      "topic_salience": {
+        "NHS": 0.78,
+        "cost_of_living": 0.81,
+        "immigration": 0.55
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.52,
+            "anxiety": 0.61,
+            "hope": 0.38,
+            "resignation": 0.42,
+            "trust_in_institutions": 0.22,
+            "community_solidarity": 0.49,
+            "economic_optimism": 0.31,
+            "political_engagement": 0.55
+          },
+          "charged_topics": {
+            "housing_costs": {
+              "sentiment": -0.82,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "NHS_waiting_times": {
+              "sentiment": -0.74,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "cost_of_living": {
+              "sentiment": -0.76,
+              "intensity": "very_high",
+              "trend": "falling"
+            }
+          },
+          "behavioural_posture": "engaged",
+          "narrative": "Young urban Britons are increasingly pessimistic about owning property or accessing NHS care in reasonable timeframes, driving a broader sense of generational unfairness.",
+          "sources": [
+            "llm_synthesis",
+            "reddit",
+            "gdelt"
+          ],
+          "confidence": 0.74,
+          "freshness_hours": 6
+        }
+      }
+    },
+    "ZA": {
+      "inflation": 5.5,
+      "unemployment": 32.9,
+      "gini": 0.63,
+      "gdp_growth": 1.4,
+      "consumer_confidence": 72.3,
+      "news_sentiment": -0.22,
+      "topic_salience": {
+        "load_shedding": 0.82,
+        "unemployment": 0.88,
+        "crime": 0.75
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.68,
+            "anxiety": 0.72,
+            "hope": 0.31,
+            "resignation": 0.45,
+            "trust_in_institutions": 0.15,
+            "community_solidarity": 0.55,
+            "economic_optimism": 0.24,
+            "political_engagement": 0.52
+          },
+          "charged_topics": {
+            "unemployment": {
+              "sentiment": -0.85,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "load_shedding": {
+              "sentiment": -0.79,
+              "intensity": "very_high",
+              "trend": "falling"
+            },
+            "crime_safety": {
+              "sentiment": -0.74,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "emigration": {
+              "sentiment": -0.38,
+              "intensity": "medium",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "withdrawn",
+          "narrative": "Young urban South Africans are deeply frustrated by unemployment and the legacy of load shedding, with a growing cohort actively considering emigration.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.58,
+          "freshness_hours": 12
+        }
+      }
+    },
+    "IN": {
+      "inflation": 4.8,
+      "unemployment": 7.8,
+      "gini": 0.351,
+      "gdp_growth": 6.8,
+      "consumer_confidence": 112.4,
+      "news_sentiment": 0.15,
+      "topic_salience": {
+        "economy": 0.75,
+        "elections": 0.45,
+        "infrastructure": 0.6
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.31,
+            "anxiety": 0.45,
+            "hope": 0.65,
+            "resignation": 0.21,
+            "trust_in_institutions": 0.44,
+            "community_solidarity": 0.58,
+            "economic_optimism": 0.62,
+            "political_engagement": 0.55
+          },
+          "charged_topics": {
+            "economic_growth": {
+              "sentiment": 0.68,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "youth_employment": {
+              "sentiment": -0.42,
+              "intensity": "medium",
+              "trend": "stable"
+            },
+            "digital_infrastructure": {
+              "sentiment": 0.71,
+              "intensity": "high",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "engaged",
+          "narrative": "Young urban Indians are broadly optimistic about India's economic trajectory and digital growth story, though graduate unemployment remains an undercurrent of anxiety.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.61,
+          "freshness_hours": 12
+        }
+      }
+    },
+    "BR": {
+      "inflation": 5.2,
+      "unemployment": 6.9,
+      "gini": 0.49,
+      "gdp_growth": 2.9,
+      "consumer_confidence": 91.7,
+      "news_sentiment": -0.05,
+      "topic_salience": {
+        "economy": 0.68,
+        "crime": 0.72,
+        "environment": 0.5
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.44,
+            "anxiety": 0.51,
+            "hope": 0.49,
+            "resignation": 0.32,
+            "trust_in_institutions": 0.31,
+            "community_solidarity": 0.58,
+            "economic_optimism": 0.44,
+            "political_engagement": 0.52
+          },
+          "charged_topics": {
+            "public_safety": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "income_inequality": {
+              "sentiment": -0.62,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "amazon_deforestation": {
+              "sentiment": -0.55,
+              "intensity": "medium",
+              "trend": "falling"
+            }
+          },
+          "behavioural_posture": "engaged",
+          "narrative": "Young urban Brazilians are cautiously hopeful under the current government but deeply concerned about urban violence and persistent inequality.",
+          "sources": [
+            "llm_synthesis",
+            "gdelt"
+          ],
+          "confidence": 0.59,
+          "freshness_hours": 12
+        }
+      }
+    },
+    "DE": {
+      "inflation": 2.4,
+      "unemployment": 3.4,
+      "gini": 0.317,
+      "gdp_growth": 0.4,
+      "consumer_confidence": 85.2,
+      "news_sentiment": -0.09,
+      "topic_salience": {
+        "energy_prices": 0.62,
+        "migration": 0.59,
+        "economy": 0.7
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.38,
+            "anxiety": 0.52,
+            "hope": 0.41,
+            "resignation": 0.38,
+            "trust_in_institutions": 0.41,
+            "community_solidarity": 0.44,
+            "economic_optimism": 0.35,
+            "political_engagement": 0.49
+          },
+          "charged_topics": {
+            "economic_stagnation": {
+              "sentiment": -0.58,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "migration_policy": {
+              "sentiment": -0.44,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "housing_costs": {
+              "sentiment": -0.65,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "climate_policy": {
+              "sentiment": 0.31,
+              "intensity": "medium",
+              "trend": "falling"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Young urban Germans are anxious about economic stagnation and housing affordability, with migration policy becoming an increasingly polarising topic.",
+          "sources": [
+            "llm_synthesis",
+            "reddit",
+            "gdelt"
+          ],
+          "confidence": 0.71,
+          "freshness_hours": 6
+        }
+      }
+    },
+    "EG": {
+      "inflation": 24.1,
+      "unemployment": 6.9,
+      "gini": 0.315,
+      "gdp_growth": 3.8,
+      "consumer_confidence": 38.4,
+      "news_sentiment": -0.22,
+      "topic_salience": {
+        "inflation": 0.88,
+        "foreign_currency": 0.81,
+        "government_subsidies": 0.72
+      },
+      "segment_sentiments": {
+        "urban_18_34": {
+          "segment_key": "urban_18_34",
+          "segment_description": "urban residents, ages 18–34",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.31,
+            "resignation": 0.65,
+            "trust_in_institutions": 0.28,
+            "community_solidarity": 0.42,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.38
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.89,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "currency_devaluation_and_forex_access": {
+              "sentiment": -0.85,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "government_subsidy_policy": {
+              "sentiment": -0.72,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "employment_and_wage_stagnation": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "purchasing_power_erosion": {
+              "sentiment": -0.81,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "institutional_accountability": {
+              "sentiment": -0.58,
+              "intensity": "medium",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Urban young adults in Egypt face acute economic distress driven by 24.1% inflation and persistent currency pressure (forex salience 0.81), creating widespread anxiety and anger despite modest 3.8% GDP growth. Consumer confidence at 38.4 and negative news sentiment (-0.22) reflect deep skepticism; subsidy debates (salience 0.72) and wage stagnation amid 6.9% unemployment reinforce resignation and eroded institutional trust, though community bonds and political engagement remain modest as the segment absorbs rather than actively resists structural economic strain.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        },
+        "urban_35_54": {
+          "segment_key": "urban_35_54",
+          "segment_description": "urban residents, ages 35–54",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.31,
+            "resignation": 0.65,
+            "trust_in_institutions": 0.28,
+            "community_solidarity": 0.42,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.38
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.89,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "currency_devaluation_and_forex_access": {
+              "sentiment": -0.84,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "government_subsidy_policy": {
+              "sentiment": -0.76,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "purchasing_power_erosion": {
+              "sentiment": -0.81,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "wage_stagnation_vs_inflation": {
+              "sentiment": -0.79,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "access_to_imported_goods": {
+              "sentiment": -0.74,
+              "intensity": "high",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "passive",
+          "narrative": "Urban residents aged 35–54 in Egypt face acute economic stress driven by 24.1% inflation and persistent foreign currency constraints, with salience data showing inflation (0.88) and forex access (0.81) as dominant concerns. This cohort—typically mid-career earners and household heads—exhibits high anxiety (0.78) and anger (0.72) alongside low institutional trust (0.28) and economic optimism (0.22), reflecting structural erosion of real wages and purchasing power. Consumer confidence at 38.4 and negative news sentiment (-0.22) reinforce a mood of resignation (0.65) rather than mobilization; this segment is likely managing household budgets defensively rather than engaging in collective action, consistent with a passive behavioural posture.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        },
+        "urban_55plus": {
+          "segment_key": "urban_55plus",
+          "segment_description": "urban residents, ages 55+",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.28,
+            "resignation": 0.65,
+            "trust_in_institutions": 0.32,
+            "community_solidarity": 0.48,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.41
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.88,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "foreign_currency_scarcity": {
+              "sentiment": -0.82,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "government_subsidy_policy": {
+              "sentiment": -0.71,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "pension_adequacy": {
+              "sentiment": -0.75,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "healthcare_affordability": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "purchasing_power_erosion": {
+              "sentiment": -0.79,
+              "intensity": "very_high",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "resigned",
+          "narrative": "Urban residents aged 55+ in Egypt face acute economic distress amid 24.1% inflation and severe foreign currency constraints (salience 0.81), with consumer confidence at 38.4 indicating deep pessimism. This cohort—many on fixed pensions or limited savings—experiences disproportionate anxiety about purchasing power erosion and healthcare costs; the structural persistence of these conditions (months-long) has shifted mood from active complaint toward resignation and withdrawal from public engagement. Trust in institutions remains low (0.32), reflecting accumulated frustration with subsidy policy volatility and currency controls that directly erode their economic security.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        },
+        "rural_18_34": {
+          "segment_key": "rural_18_34",
+          "segment_description": "rural residents, ages 18–34",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.31,
+            "resignation": 0.65,
+            "trust_in_institutions": 0.28,
+            "community_solidarity": 0.52,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.38
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.89,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "foreign_currency_scarcity": {
+              "sentiment": -0.84,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "government_subsidy_cuts": {
+              "sentiment": -0.81,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "rural_agricultural_viability": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "falling"
+            },
+            "youth_employment_prospects": {
+              "sentiment": -0.74,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "access_to_basic_goods": {
+              "sentiment": -0.79,
+              "intensity": "high",
+              "trend": "rising"
+            }
+          },
+          "behavioural_posture": "resigned",
+          "narrative": "Rural youth (18–34) in Egypt face compounding structural pressures: 24.1% inflation erodes purchasing power for food, fuel, and agricultural inputs; 6.9% unemployment and limited rural job creation constrain economic mobility; foreign currency scarcity (salience 0.81) restricts access to imported goods and agricultural equipment. Consumer confidence at 38.4 reflects deep pessimism. This cohort exhibits high anxiety and anger over subsidy erosion and cost-of-living collapse, but low institutional trust (0.28) and modest political engagement (0.38) suggest fatalism rather than mobilization—a resigned posture reflecting limited perceived agency to influence outcomes. Community solidarity (0.52) remains moderate, anchored in family and kinship networks rather than civic institutions.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        },
+        "rural_35_54": {
+          "segment_key": "rural_35_54",
+          "segment_description": "rural residents, ages 35–54",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.31,
+            "resignation": 0.68,
+            "trust_in_institutions": 0.28,
+            "community_solidarity": 0.54,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.35
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.89,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "government_subsidies_adequacy": {
+              "sentiment": -0.76,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "foreign_currency_access": {
+              "sentiment": -0.81,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "agricultural_input_costs": {
+              "sentiment": -0.74,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "rural_wage_stagnation": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "institutional_responsiveness": {
+              "sentiment": -0.62,
+              "intensity": "medium",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "resigned",
+          "narrative": "Rural residents aged 35–54 in Egypt face acute economic strain driven by 24.1% inflation and persistent foreign currency constraints, with salience scores for inflation (0.88) and foreign currency (0.81) indicating these are top-of-mind concerns. This cohort—typically engaged in agriculture or small commerce—experiences compounded pressure from rising input costs, stagnant wages, and eroding purchasing power, reflected in consumer confidence of 38.4 and negative news sentiment (-0.22). While 3.8% GDP growth offers structural hope, rural populations historically lag in benefit distribution; the combination of high anxiety, elevated anger, and low institutional trust (0.28) suggests a segment caught between frustration and learned helplessness, with modest community solidarity (0.54) serving as a buffer against complete withdrawal.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        },
+        "rural_55plus": {
+          "segment_key": "rural_55plus",
+          "segment_description": "rural residents, ages 55+",
+          "emotions": {
+            "anger": 0.72,
+            "anxiety": 0.78,
+            "hope": 0.28,
+            "resignation": 0.68,
+            "trust_in_institutions": 0.32,
+            "community_solidarity": 0.55,
+            "economic_optimism": 0.22,
+            "political_engagement": 0.38
+          },
+          "charged_topics": {
+            "inflation_and_cost_of_living": {
+              "sentiment": -0.88,
+              "intensity": "very_high",
+              "trend": "rising"
+            },
+            "government_subsidies_and_removal": {
+              "sentiment": -0.82,
+              "intensity": "very_high",
+              "trend": "stable"
+            },
+            "foreign_currency_scarcity": {
+              "sentiment": -0.79,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "pension_adequacy": {
+              "sentiment": -0.75,
+              "intensity": "high",
+              "trend": "stable"
+            },
+            "agricultural_input_costs": {
+              "sentiment": -0.71,
+              "intensity": "high",
+              "trend": "rising"
+            },
+            "healthcare_access_and_affordability": {
+              "sentiment": -0.68,
+              "intensity": "high",
+              "trend": "stable"
+            }
+          },
+          "behavioural_posture": "resigned",
+          "narrative": "Rural residents aged 55+ in Egypt face acute economic distress driven by 24.1% inflation and persistent subsidy pressures, with salience data showing inflation (0.88) and foreign currency concerns (0.81) dominating their attention. This cohort—typically on fixed pensions or declining agricultural income—exhibits high anxiety (0.78) and anger (0.72) paired with resignation (0.68), reflecting structural vulnerability to price shocks and limited adaptive capacity; low consumer confidence (38.4) and negative news sentiment (-0.22) reinforce a sense of powerlessness rather than mobilization.",
+          "confidence": 0.62,
+          "sources": [
+            "llm_synthesis"
+          ],
+          "freshness_hours": 0.0
+        }
+      }
+    }
+  }
+}

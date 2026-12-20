@@ -1,0 +1,6 @@
+{
+  "_comment": "UAE — social graph parameters. Other fields inherit from default until hand-crafted.",
+  "avg_following": 290,
+  "follow_homophily": 0.55,
+  "schema_version": "1.0"
+}

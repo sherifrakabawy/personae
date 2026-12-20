@@ -1,0 +1,220 @@
+# Personae PCR — Political Orientation Domain
+# SPDX-License-Identifier: CC-BY-4.0
+# Sources: World Values Survey Wave 7 (2017-2022), Afrobarometer Round 9 (2021-23),
+#          Arab Barometer VII (2022-23), Pew Research Global Attitudes 2022-2024,
+#          European Social Survey Round 10 (2020), Latinobarómetro 2023.
+# All entries express probabilistic tendencies, not deterministic rules.
+# Political orientation is especially context-dependent — apply with nuance.
+
+entries:
+
+  # --- Age × political orientation ---
+  - demographic:
+      age_band: "18-34"
+    variable: left_of_centre_economic_views
+    r: 0.18
+    ci_95: [0.12, 0.24]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Young adults globally lean slightly more economically progressive (support for
+      redistribution, social services) than older cohorts. Effect is modest and
+      context-dependent — in post-communist Eastern Europe and MENA the pattern
+      is weaker or reversed. Much stronger in Western Europe and Latin America.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: income_redistribution (E035).
+
+  - demographic:
+      age_band: "18-34"
+    variable: anti_establishment_sentiment
+    r: 0.22
+    ci_95: [0.16, 0.28]
+    population: Global youth (Pew Research Global Attitudes 2022, 19 countries)
+    moderator: >
+      Younger adults show consistently higher distrust of established political
+      parties and institutions, though this does not translate uniformly into
+      any single political direction — it can manifest as progressive activism,
+      populist support, or political disengagement.
+    source: >
+      Pew Research Center. (2022). "Young adults increasingly disconnected from
+      established institutions." Global Attitudes Survey Spring 2022.
+
+  - demographic:
+      age_band: "55+"
+    variable: support_for_established_order
+    r: 0.25
+    ci_95: [0.19, 0.31]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Older cohorts show preference for continuity and established political order.
+      Effect is stronger in countries with recent democratic consolidation where
+      older adults experienced prior instability. Weakens in Scandinavian countries.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: confidence_in_government (E001).
+
+  # --- Education × political orientation ---
+  - demographic:
+      education: tertiary
+    variable: liberal_social_values
+    r: 0.29
+    ci_95: [0.23, 0.35]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Tertiary education is one of the strongest predictors of liberal social
+      values (tolerance, openness, secularism). Effect is robust globally but
+      is weaker in Muslim-majority countries where religious norms moderate
+      the secularising effect of education. Does NOT reliably predict economic
+      left-right orientation.
+    source: >
+      Inglehart, R. & Norris, P. (2019). Cultural Backlash: Trump, Brexit, and
+      Authoritarian Populism. Cambridge University Press. Chapter 3.
+
+  - demographic:
+      education: primary
+    variable: authoritarian_political_preferences
+    r: 0.21
+    ci_95: [0.15, 0.27]
+    population: Global (WVS Wave 7, pooled)
+    moderator: >
+      Lower education correlates with preference for strong-leader governance
+      models globally, though effect is strongly moderated by local political
+      context and economic security. This is not a value judgement — economic
+      insecurity and limited civic infrastructure predict these preferences
+      more strongly than education alone.
+    source: >
+      Norris, P. & Inglehart, R. (2019). Cultural Backlash. Cambridge University
+      Press. Also: Afrobarometer Round 9 (2023). Variable: prefer_strong_leader.
+
+  # --- Residence × political orientation ---
+  - demographic:
+      residence: rural
+    variable: conservative_social_values
+    r: 0.27
+    ci_95: [0.21, 0.33]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      Rural residence is consistently associated with more conservative social
+      values globally — traditional family norms, religious observance, national
+      identity emphasis. Effect is structural (community homogeneity, religious
+      institutions as anchors) rather than purely economic.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: values_scale (Y001).
+
+  - demographic:
+      residence: urban
+    variable: political_protest_participation
+    r: 0.19
+    ci_95: [0.13, 0.25]
+    population: Global urban adults (ESS Round 10, 37 countries + WVS Wave 7)
+    moderator: >
+      Urban residents are more likely to have participated in protests, petitions,
+      or political demonstrations. Driven by higher density, proximity to political
+      centres, and greater access to activist networks. Effect is strong in MENA
+      where urban protests (Arab Spring legacy) are a salient recent memory.
+    source: >
+      European Social Survey Round 10 Data. (2020). Variable: pbldmn (political
+      demonstration participation). Also: Arab Barometer VII (2023) — protest
+      experience variable.
+
+  # --- Gender × political orientation ---
+  - demographic:
+      gender: female
+    variable: support_for_gender_equality_policies
+    r: 0.34
+    ci_95: [0.28, 0.40]
+    population: Global (WVS Wave 7, 57 countries)
+    moderator: >
+      One of the most consistent gender gaps in political attitudes. Women
+      more strongly support gender equality policies, quota systems, and
+      female political representation. Effect is robust across all world
+      regions including MENA, though absolute levels of support vary.
+    source: >
+      Haerpfer, C., et al. (Eds.) (2022). World Values Survey Wave 7 (2017-2022).
+      JD Systems Institute & WVSA. Variable: equal_rights_for_women (D059).
+      Also: Pew Research Center (2020). Global Attitudes on Gender Equality.
+
+  - demographic:
+      gender: female
+    variable: welfare_state_support
+    r: 0.16
+    ci_95: [0.10, 0.22]
+    population: Global (WVS Wave 7; ESS Round 10 for Europe)
+    moderator: >
+      Women show modestly higher support for social welfare programmes globally.
+      Effect is partly mediated by women's greater reliance on public services
+      and social safety nets. Stronger in high-income countries where welfare
+      state politics are salient; weaker in low-income settings where the
+      welfare state barely exists.
+    source: >
+      Iversen, T. & Rosenbluth, F. (2010). Women, Work, and Politics. Yale
+      University Press. Also: WVS Wave 7, government responsibility variable.
+
+  # --- Wealth × political orientation ---
+  - demographic:
+      wealth_tier: high
+    variable: economic_conservative_fiscal_views
+    r: 0.31
+    ci_95: [0.23, 0.39]
+    population: Global high-income adults (WVS Wave 7, pooled)
+    moderator: >
+      Higher-wealth individuals show stronger preference for low taxation,
+      property rights protection, and limited redistribution. This is one of
+      the most stable economic-political correlations globally. Does NOT
+      predict social conservatism — high-wealth urban segments in many countries
+      are socially liberal but economically conservative.
+    source: >
+      Meltzer, A.H. & Richard, S.F. (1981). A rational theory of the size of
+      government. Journal of Political Economy, 89(5), 914-927. Empirical update:
+      WVS Wave 7, income redistribution variable (E035), top income quintile.
+
+  - demographic:
+      wealth_tier: low
+    variable: populist_redistribution_support
+    r: 0.29
+    ci_95: [0.22, 0.36]
+    population: Global low-income adults (WVS Wave 7, bottom 20th percentile)
+    moderator: >
+      Low-wealth adults show stronger support for redistributive policies and
+      populist economic platforms that promise material improvement. Effect
+      translates into diverse political directions — socialist, nationalist, or
+      religious-populist — depending on local political supply. The economic
+      grievance is consistent; the political outlet varies.
+    source: >
+      Mudde, C. & Kaltwasser, C.R. (2017). Populism: A Very Short Introduction.
+      Oxford University Press. Also: WVS Wave 7, E035 redistribution variable.
+
+  # --- MENA-specific: political Islam dimension ---
+  - demographic:
+      religion: Muslim
+      residence: rural
+    variable: support_for_religious_law_in_governance
+    r: 0.28
+    ci_95: [0.20, 0.36]
+    population: Muslim adults in MENA and Sub-Saharan Africa (Arab Barometer VII;
+      Afrobarometer Round 9)
+    moderator: >
+      Rural Muslims in MENA and SSA show higher support for integration of
+      Islamic principles into governance and law. Effect is NOT uniform across
+      Muslim populations — urban, educated, higher-income Muslims show much
+      lower or near-zero correlations. Strongly context-dependent.
+    source: >
+      Arab Barometer. (2023). Wave VII Survey Data. Variable: sharia_governance.
+      Princeton University. Also: Afrobarometer (2023). Round 9, variable: Q93A.
+
+  - demographic:
+      religion: Muslim
+      education: tertiary
+    variable: support_for_secular_governance
+    r: 0.19
+    ci_95: [0.11, 0.27]
+    population: Tertiary-educated Muslims, MENA (Arab Barometer VII 2022-23)
+    moderator: >
+      Higher-educated Muslims in MENA show modestly higher support for
+      secular governance models, though the effect is smaller than in
+      non-Muslim contexts. There is no contradiction between personal
+      religious practice and support for civil law — these coexist commonly.
+    source: >
+      Arab Barometer. (2023). Wave VII Survey Data. Variable: secular_state.
+      Princeton University.

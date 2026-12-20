@@ -1,0 +1,6 @@
+{
+  "_comment": "Saudi Arabia — social graph parameters. Other fields inherit from default until hand-crafted.",
+  "avg_following": 370,
+  "follow_homophily": 0.74,
+  "schema_version": "1.0"
+}

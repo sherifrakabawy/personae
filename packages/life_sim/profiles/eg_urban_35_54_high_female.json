@@ -1,0 +1,520 @@
+{
+  "country_iso": "EG",
+  "segment_key": "urban_35_54_high_female",
+  "segment_description": "Affluent middle-aged urban Egyptian woman, 35\u201354, high wealth. Successful entrepreneur, senior executive, or specialist doctor in New Cairo, Zamalek, or Sheikh Zayed. Income >$2,000/mo plus investments and property. Private banking; USD and EUR deposits; owns flat(s); children in international school; travels abroad seasonally. Bilingual; active in philanthropic causes; mentors younger women professionals.",
+  "persona_archetype": "the Cairo power woman entrepreneur",
+  "narrative_summary": "I'm a 42-year-old management consultant and part-time property investor based in New Cairo, managing a portfolio of commercial clients across the Middle East while raising two children in an international school. My mornings start with Fajr prayer and a review of my investment accounts (USD and EUR deposits held with my private banker at one of Cairo's wealth management firms), then a 25-minute drive through Cairo traffic to my office near Smart Village. I mentor younger women professionals in my sector, sit on the board of a women's healthcare NGO, and travel to Europe or the Gulf 5\u20136 weeks annually for both business and family holidays.",
+  "housing": {
+    "tenure": "owns",
+    "dwelling_type": "apartment",
+    "neighbourhood_type": "affluent_urban",
+    "neighbourhood_example": "New Cairo, Zamalek, Sheikh Zayed",
+    "monthly_housing_cost_pct_income": 0.12,
+    "cohabitants": "spouse, two children (ages 8-16), domestic staff (housekeeper/nanny)",
+    "home_ownership_aspiration": true
+  },
+  "occupation": {
+    "sector": "professional_services_or_entrepreneurship",
+    "role": "senior executive, entrepreneur, or specialist physician",
+    "employer_type": "multinational_corporation_or_self_employed",
+    "employment_stability": "stable",
+    "monthly_net_income_usd": 3500.0,
+    "income_variability": "mixed",
+    "commute_method": "private_car_with_driver",
+    "commute_duration_minutes": 25,
+    "has_secondary_income": true,
+    "secondary_income_description": "rental income from second property, investment dividends (USD/EUR deposits), consulting fees, or business equity returns; estimated 30-40% of primary income"
+  },
+  "monthly_budget": {
+    "net_income_usd": 3500.0,
+    "housing_usd": 800.0,
+    "food_groceries_usd": 450.0,
+    "transport_usd": 200.0,
+    "utilities_usd": 180.0,
+    "mobile_data_usd": 35.0,
+    "education_usd": 1200.0,
+    "healthcare_usd": 150.0,
+    "entertainment_usd": 300.0,
+    "remittances_usd": 200.0,
+    "debt_repayments_usd": 0.0,
+    "savings_usd": 800.0,
+    "discretionary_usd": 185.0,
+    "financial_stress_level": "low",
+    "month_end_balance": "surplus"
+  },
+  "daily_routine": {
+    "weekday_pattern": {
+      "wake_time": "06:00",
+      "morning_routine": "Prays Fajr at home or mosque (Al-Noor Mosque in New Cairo), showers, light skincare routine, reviews emails and WhatsApp messages from team while having coffee, checks children's school schedules",
+      "breakfast_habit": "home_prepared_light",
+      "breakfast_details": "Fresh juice (mango or guava from local vendor), white cheese, olives, whole wheat bread, sometimes boiled eggs; consumed at home or in car",
+      "commute_description": "Private car with driver (typically 6:45\u20137:15 AM departure), routes vary: Ring Road via 90th Street to New Cairo office, or Zamalek bridge if meeting clients in downtown; driver handles traffic (Cairo congestion 45\u201390 min depending on route); uses commute time for calls, reading financial reports, or mentoring junior staff via WhatsApp",
+      "commute_duration_minutes": 25,
+      "work_hours": "08:00\u201317:30",
+      "work_location_details": "Corner office in New Cairo business district (near AUC or Smart Village), or private clinic in Zamalek if physician; meetings with board members, international clients via Zoom, lunch meetings at Nile-view restaurants",
+      "lunch_habit": "restaurant_or_catered",
+      "lunch_details": "Often business lunch: grilled fish or chicken at Zamalek restaurants (Sequoia, Nile-side venues), or catered salads/mezze brought to office; occasionally home-delivered via Uber Eats or Talabat (premium options); avoids heavy meals to maintain energy",
+      "afternoon_routine": "Back-to-back meetings, mentoring sessions with junior female staff (often 1\u20132 hours weekly), review of investment portfolio with private banker via secure video call, preparation for evening philanthropic board meeting or networking event",
+      "evening_routine": "Departs office 17:30\u201318:00, driver collects from office; stops at Carrefour or Spinneys in New Cairo or Zamalek for groceries/wine selection if hosting dinner; arrives home 18:30\u201319:00; changes into casual wear, checks on children's homework (international school curriculum), reviews household staff tasks",
+      "dinner_habit": "home_cooked_or_restaurant",
+      "dinner_details": "3\u20134 nights home-cooked (cook prepares mezze, grilled proteins, salads, sometimes international cuisine); 1\u20132 nights restaurant (Zamalek or New Cairo fine dining: Nile-side venues, Italian, French); weeknight dinners typically 20:00\u201321:00 with family; uses meal time to discuss children's school, business challenges, or philanthropic initiatives",
+      "evening_social": "Attends board meetings for NGO (women's empowerment or healthcare charity) 1\u20132 evenings/week; hosts informal dinners for professional network or mentees; active on LinkedIn and WhatsApp business groups; reads financial press or international news (Al Jazeera English, BBC, local Egyptian news)",
+      "bedtime": "23:00\u201323:30",
+      "sleep_notes": "Often checks emails or investment alerts until 22:45; uses sleep apps or reads; maintains 6\u20137 hours sleep"
+    },
+    "weekend_pattern": {
+      "friday_routine": "Flexible morning; may pray Jumu'ah at local mosque or home; brunch with family at upscale venue (Nile-side restaurant, hotel brunch buffet in New Cairo); afternoon shopping at City Stars or Zamalek boutiques; evening dinner with spouse or close friends; attends cultural event (art gallery opening, theatre in Zamalek) 1\u20132 times/month",
+      "saturday_routine": "Morning: gym or yoga class (private studio or Four Seasons gym membership); late breakfast; family time with children (school activities, tutoring sessions); afternoon: visits to philanthropic project sites (women's cooperative, clinic in underserved area) or mentoring session with younger professional woman; evening: dinner party hosting (6\u201310 guests) or restaurant outing with spouse",
+      "sunday_routine": "Flexible; some attend Coptic church if Christian, or spiritual reflection if Muslim; family brunch; afternoon: children's extracurricular activities (international school sports, music lessons); evening: meal prep planning with cook, review of week ahead, early dinner, family time",
+      "travel_frequency": "Travels abroad 4\u20136 weeks/year: summer holiday (June\u2013July, typically Europe or Turkey), winter break (December, often Gulf or Europe), occasional business trips (London, Dubai, Paris for conferences or investment meetings)",
+      "weekend_social": "Hosts dinner parties 2\u20133 times/month; attends networking brunches; mentors 1\u20132 younger women professionals monthly; participates in charity galas or fundraising events; maintains close friendships with 4\u20136 professional women (WhatsApp group active daily)"
+    },
+    "financial_habits": {
+      "income_monthly_usd": 2500,
+      "income_sources": "Salary (\u20a61.2\u20131.8M/month from senior executive or medical practice), investment returns (property rentals, stock portfolio), business dividends if entrepreneur",
+      "banking": "Private banking relationship (Banque du Caire, CIB, or ADIB private banking); holds USD and EUR accounts; uses online banking and mobile app daily",
+      "currency_preference": "Conducts major transactions in USD or EUR; maintains EGP for local expenses; aware of inflation impact (24.1%) on purchasing power",
+      "investment_portfolio": "Real estate (owns 2\u20133 properties: primary residence in New Cairo/Zamalek, rental property, potential overseas property); stock market participation; gold holdings; private equity or business stakes"
+    },
+    "consumption_patterns": {
+      "grocery_shopping": "Spinneys, Carrefour, or premium local markets (Zamalek farmers market); buys imported goods (olive oil, cheese, wine); organic/health-conscious choices; weekly budget \u20a63,000\u20135,000 ($60\u2013100 USD)",
+      "dining_out": "Restaurants 4\u20136 times/week (mix of fine dining and casual); prefers Zamalek, New Cairo, or Heliopolis venues; wine/alcohol consumption (imported wines, craft cocktails); average meal \u20a6500\u20131,500 ($10\u201330 USD) per person",
+      "transportation": "Private car with driver (monthly cost \u20a68,000\u201312,000 fuel + driver salary); occasional taxi/Uber for flexibility; owns vehicle (typically mid-to-luxury sedan: Toyota Camry, BMW, or Mercedes); international flights business/premium economy",
+      "healthcare": "Private clinics and hospitals (Dar Al-Fouad, Nile Badrawi, Cleopatra Hospital); international health insurance; preventive care focus; annual check-ups abroad",
+      "education": "Children in international schools (AUC School, Maadi British School, Lyc\u00e9e Fran\u00e7ais, or similar); annual tuition \u20a6200,000\u2013400,000 per child ($4,000\u20138,000 USD); tutoring and extracurriculars",
+      "leisure": "Gym/yoga membership (\u20a62,000\u20133,000/month); spa treatments (monthly); cultural events (theatre, art galleries); book club or professional development courses"
+    },
+    "cultural_practices": {
+      "religious_observance": "Prays daily (Fajr consistently, other prayers as schedule allows); observes Ramadan (fasting, iftar with family/colleagues, increased charitable giving); celebrates Islamic holidays; some secular lifestyle choices (alcohol consumption, mixed social gatherings)",
+      "family_structure": "Married or divorced/widowed; 2\u20133 children (ages 8\u201318, in international school); extended family relationships maintained but independent household; may support aging parents financially",
+      "language": "Fluent Arabic (Egyptian dialect) and English; may speak French or German; code-switches in professional and social contexts",
+      "social_circles": "Professional network (board members, executives, physicians); philanthropic community; international expat circles; close female friendships; mentoring relationships with younger women",
+      "media_consumption": "English-language news (BBC, Al Jazeera English, international press); Egyptian media (ON TV, CBC, local news); LinkedIn and professional podcasts; Netflix/streaming services; WhatsApp groups for business and social coordination"
+    },
+    "stress_factors": {
+      "inflation_impact": "Concerned about 24.1% inflation eroding savings and investment returns; adjusts spending cautiously; maintains USD/EUR buffers",
+      "political_economic_uncertainty": "Monitors currency fluctuations and capital controls; considers international investments as hedge; cautious optimism about 3.8% GDP growth",
+      "work_life_balance": "Manages demanding career with family responsibilities; delegates household tasks to staff; occasional stress from mentoring burden; uses travel and wellness activities to decompress",
+      "gender_dynamics": "Navigates male-dominated corporate/medical sectors; advocates for women's advancement; balances traditional family expectations with professional ambitions"
+    },
+    "aspirations": {
+      "professional": "Expand business or advance to C-suite; establish thought leadership in field; mentor next generation of women leaders",
+      "financial": "Diversify investments internationally; secure children's education and future; build generational wealth",
+      "philanthropic": "Deepen impact in women's empowerment, healthcare access, or education; potentially establish named foundation",
+      "personal": "Maintain health and wellness; travel to new destinations; strengthen family bonds; achieve work-life integration (not balance)"
+    }
+  },
+  "consumption": {
+    "grocery_channel": "both",
+    "grocery_frequency": "weekly",
+    "preferred_grocery_stores": [
+      "Carrefour New Cairo",
+      "Spinneys Zamalek",
+      "Alfa Market Sheikh Zayed",
+      "local organic market Maadi"
+    ],
+    "brand_orientation": "premium_quality_conscious",
+    "restaurant_frequency": "2-3x_week",
+    "restaurant_type": "upscale_casual_dining",
+    "restaurant_examples": [
+      "Cilantro New Cairo",
+      "Zooba",
+      "Tamra",
+      "international_chains_AUC_area"
+    ],
+    "fashion_approach": "designer_and_local_boutique",
+    "fashion_brands": [
+      "Zara",
+      "H&M",
+      "local_designers_Khan_El_Khalili",
+      "Galeries_Lafayette_Cairo"
+    ],
+    "technology_tier": "flagship_smartphone",
+    "technology_devices": [
+      "iPhone_14_or_15",
+      "iPad",
+      "MacBook"
+    ],
+    "financial_services": [
+      "Banque_du_Caire_private_banking",
+      "ADIB_Egypt",
+      "CIB_Egypt",
+      "Fawry_for_bill_payments"
+    ],
+    "investment_vehicles": [
+      "USD_EUR_deposits",
+      "Egyptian_real_estate",
+      "mutual_funds",
+      "gold_jewelry"
+    ],
+    "payment_method": "mixed",
+    "payment_details": [
+      "credit_card_Visa_Mastercard",
+      "bank_transfer",
+      "cash_for_informal_transactions",
+      "mobile_wallet_Fawry"
+    ],
+    "ecommerce_usage": "frequently",
+    "ecommerce_platforms": [
+      "Jumia_Egypt",
+      "Noon_Egypt",
+      "Amazon_via_VPN_or_regional",
+      "international_luxury_sites"
+    ],
+    "mobility_services": [
+      "private_car_with_driver",
+      "Uber_Cairo",
+      "Uber_Eats",
+      "Careem",
+      "occasional_taxi_for_short_trips"
+    ],
+    "healthcare_services": [
+      "private_clinics_New_Cairo",
+      "Dar_Al_Fouad_Hospital",
+      "Cleopatra_Hospital",
+      "international_health_insurance"
+    ],
+    "education_services": [
+      "international_schools_AUC_area",
+      "British_International_School",
+      "German_International_School",
+      "private_tutoring_centers"
+    ],
+    "beauty_wellness": [
+      "high_end_salons_Zamalek",
+      "dermatology_clinics",
+      "gym_membership_upscale",
+      "spa_services_hotels"
+    ],
+    "entertainment_leisure": [
+      "cinema_multiplexes",
+      "golf_clubs_Katameya",
+      "yacht_clubs",
+      "international_travel_agencies"
+    ],
+    "travel_patterns": "seasonal_abroad",
+    "travel_destinations": [
+      "Europe_summer",
+      "UAE_shopping",
+      "Turkey_medical_tourism",
+      "London_Paris_annual"
+    ],
+    "philanthropic_channels": [
+      "Egyptian_NGOs",
+      "women_empowerment_programs",
+      "education_foundations",
+      "direct_community_support"
+    ],
+    "media_consumption": [
+      "international_news_BBC_CNN",
+      "Egyptian_news_OnTV",
+      "Netflix_subscription",
+      "podcasts_business_development"
+    ],
+    "social_platforms": [
+      "Instagram",
+      "LinkedIn",
+      "WhatsApp_business_groups",
+      "Facebook_community_networks"
+    ],
+    "language_preference": "bilingual_Arabic_English",
+    "currency_holding": "mixed_EGP_USD_EUR",
+    "inflation_coping_strategy": "diversified_assets_and_international_exposure",
+    "economic_sentiment": "cautiously_optimistic_with_hedging"
+  },
+  "digital_social": {
+    "smartphone_hours_per_day": 5.2,
+    "primary_social_platforms": [
+      "WhatsApp",
+      "Instagram",
+      "Facebook",
+      "LinkedIn"
+    ],
+    "news_sources": [
+      "BBC Arabic",
+      "Al Jazeera English",
+      "Egypt Today",
+      "Twitter/X",
+      "Financial Times (subscription)",
+      "Reuters"
+    ],
+    "uses_streaming": true,
+    "streaming_platforms": [
+      "Netflix",
+      "OSN (Orbit Showtime Network)",
+      "Shahid VIP",
+      "YouTube Premium"
+    ],
+    "banking_digital_vs_branch": "mostly_digital",
+    "primary_bank": "Banque du Caire or CIB (Commercial International Bank)",
+    "digital_banking_apps": [
+      "CIB Mobile",
+      "Banque du Caire app",
+      "Wise (for EUR/USD transfers)",
+      "Google Pay",
+      "Apple Pay"
+    ],
+    "whatsapp_groups": [
+      "Family (extended, 15+ members)",
+      "Executive women's network (professional mentoring)",
+      "New Cairo neighbourhood mothers (school coordination)",
+      "Zamalek book club and cultural events",
+      "Charity/NGO board members (women's empowerment focus)",
+      "University alumni network"
+    ],
+    "whatsapp_usage_pattern": "constant_throughout_day",
+    "email_usage": "heavy_professional",
+    "video_call_platforms": [
+      "WhatsApp",
+      "Zoom",
+      "Google Meet"
+    ],
+    "e_commerce_platforms": [
+      "Jumia Egypt",
+      "Noon",
+      "Amazon (international, for books/specialty items)",
+      "Carrefour online",
+      "Spinneys online"
+    ],
+    "food_delivery_apps": [
+      "Uber Eats",
+      "Talabat",
+      "Zomato"
+    ],
+    "ride_sharing": [
+      "Uber",
+      "Uber Black (preferred)",
+      "Careem"
+    ],
+    "community_involvement": [
+      "philanthropic",
+      "professional_mentoring",
+      "cultural"
+    ],
+    "philanthropic_focus": [
+      "women's education and entrepreneurship",
+      "healthcare access",
+      "child welfare"
+    ],
+    "ngos_involved_with": [
+      "Coptic Orphans",
+      "Misr El Kheir Foundation",
+      "Nahdet El Mahrousa",
+      "Women's rights organizations"
+    ],
+    "religious_practice": "regular",
+    "religious_affiliation": "Muslim or Coptic Christian",
+    "ramadan_observance": "fasts_and_participates_in_iftar_gatherings",
+    "civic_engagement": "active_voter",
+    "voting_participation": "consistent",
+    "political_interest": "moderate_to_high",
+    "professional_networks": [
+      "Egyptian Women Entrepreneurs Association",
+      "Industry-specific professional bodies",
+      "International business networks"
+    ],
+    "language_proficiency": [
+      "Arabic (native)",
+      "English (fluent)",
+      "French (conversational)"
+    ],
+    "international_travel_frequency": "2_to_3_times_per_year",
+    "travel_destinations": [
+      "UAE (Dubai, Abu Dhabi)",
+      "Europe (London, Paris, Switzerland)",
+      "Turkey",
+      "USA"
+    ],
+    "travel_booking_platforms": [
+      "Booking.com",
+      "Expedia",
+      "Airbnb",
+      "Travel agents (for complex itineraries)"
+    ],
+    "online_learning": [
+      "LinkedIn Learning",
+      "Coursera",
+      "Executive education programs"
+    ],
+    "podcast_listening": true,
+    "podcast_genres": [
+      "Business and entrepreneurship",
+      "News and current affairs",
+      "Self-development",
+      "Arabic language podcasts"
+    ],
+    "online_shopping_frequency": "weekly",
+    "preferred_payment_methods": [
+      "Credit card (Visa/Mastercard)",
+      "Bank transfer",
+      "Digital wallets"
+    ],
+    "currency_holdings": [
+      "EGP (Egyptian Pound)",
+      "USD",
+      "EUR"
+    ],
+    "investment_platforms": [
+      "Egyptian stock exchange (EGX)",
+      "Real estate investment",
+      "International brokerage accounts"
+    ],
+    "children_digital_platforms": [
+      "Google Classroom",
+      "Microsoft Teams",
+      "International school apps"
+    ],
+    "smart_home_adoption": "moderate",
+    "smart_devices": [
+      "Smart thermostat",
+      "Security cameras",
+      "Smart lighting"
+    ],
+    "fitness_tracking": true,
+    "fitness_apps": [
+      "Apple Health",
+      "Fitbit",
+      "Peloton Digital"
+    ],
+    "health_apps": [
+      "Vezeeta (doctor appointments)",
+      "Cura (telemedicine)",
+      "WhatsApp with personal physician"
+    ],
+    "online_content_creation": "occasional",
+    "content_creation_platforms": [
+      "LinkedIn (professional articles)",
+      "Instagram (lifestyle, mentoring content)"
+    ],
+    "digital_security_practices": "high",
+    "vpn_usage": true,
+    "password_manager_usage": true,
+    "online_banking_security": "two_factor_authentication_enabled",
+    "concerns_about_digital_privacy": true,
+    "digital_payment_adoption": "high",
+    "cash_usage": "occasional_for_small_transactions",
+    "screen_time_awareness": "moderate_concern",
+    "work_life_balance_digital": "struggles_with_constant_connectivity"
+  },
+  "health": {
+    "diet_quality": "high",
+    "diet_notes": "Mix of Mediterranean and modern international cuisine. Regular consumption of fresh vegetables, olive oil, grilled fish, and lean proteins. Access to premium supermarkets (Carrefour, Spinneys) in New Cairo/Zamalek. Occasional traditional Egyptian dishes (koshari, falafel) but typically prepared at home or upscale restaurants. Avoids street food. Mindful of portion control and calorie intake. Occasional alcohol (wine) at social gatherings.",
+    "exercise_habit": "regular",
+    "healthcare_access": "private_clinic_and_hospital",
+    "has_health_insurance": true,
+    "health_insurance_type": "private_comprehensive_with_international_coverage",
+    "common_health_stressors": [
+      "work_related_stress_and_burnout",
+      "hypertension",
+      "thyroid_disorders",
+      "sleep_disruption",
+      "anxiety",
+      "sedentary_desk_work"
+    ],
+    "mental_health_awareness": "high",
+    "primary_care_provider": "private_clinic_in_new_cairo_or_zamalek",
+    "specialist_access": "international_hospitals_and_private_clinics",
+    "preventive_care_practices": [
+      "annual_health_screening",
+      "dental_checkups_twice_yearly",
+      "gynecological_exams",
+      "blood_pressure_monitoring"
+    ],
+    "fitness_activities": [
+      "gym_membership_upscale_facility",
+      "yoga_or_pilates_classes",
+      "occasional_swimming",
+      "walking_in_gated_community"
+    ],
+    "healthcare_spending_breakdown": {
+      "private_clinic_visits": "$40-60_per_visit",
+      "specialist_consultations": "$80-150_per_session",
+      "preventive_screening": "$200-300_annually",
+      "medications_and_supplements": "$30-50_monthly",
+      "fitness_and_wellness": "$50-80_monthly",
+      "mental_health_counseling": "$60-100_per_session_occasional"
+    },
+    "insurance_coverage_notes": "Likely holds comprehensive private health insurance through employer or purchased independently. May include international coverage for travel. Covers private hospital stays, specialist care, and some preventive services. Out-of-pocket costs for premium services (cosmetic procedures, alternative medicine).",
+    "healthcare_challenges": [
+      "navigating_egyptian_healthcare_bureaucracy",
+      "limited_time_for_health_appointments_due_to_work",
+      "cost_of_premium_private_care_despite_high_income",
+      "concerns_about_medication_authenticity_in_local_pharmacies",
+      "stress_management_in_high_pressure_professional_environment"
+    ],
+    "health_priorities": [
+      "preventive_health_screening",
+      "stress_management_and_mental_wellness",
+      "maintaining_fitness_and_weight",
+      "managing_chronic_conditions_proactively",
+      "access_to_quality_gynecological_care"
+    ],
+    "healthcare_preferences": "Prefers English-speaking private doctors in upscale clinics. Trusts international standards and accreditation. Willing to travel to Gulf countries (UAE, Saudi Arabia) or Europe for specialized treatment if needed. Values convenience and minimal wait times. Interested in wellness and preventive medicine.",
+    "medication_access": "Obtains prescriptions from private doctors; uses reputable pharmacies (Pharmacy 2000, Boots) in affluent areas. May purchase medications from Gulf countries during travel. Skeptical of counterfeit drugs; verifies authenticity.",
+    "reproductive_health": "Regular gynecological care. Likely completed family planning. May use private fertility or menopause management services if needed.",
+    "mental_health_engagement": "Growing awareness; may consult psychologist or counselor for stress management. Professional stigma decreasing in affluent urban circles. Prefers confidential, English-speaking practitioners.",
+    "alternative_medicine_use": "Occasional interest in yoga, meditation, or herbal supplements. Not primary healthcare approach but complementary to conventional medicine.",
+    "healthcare_decision_making": "Informed consumer; researches conditions and treatments. Seeks second opinions from trusted specialists. Influenced by international health trends and recommendations from peer network.",
+    "seasonal_health_considerations": [
+      "heat_stress_during_summer_months",
+      "respiratory_issues_during_cairo_pollution_peaks",
+      "travel_related_health_precautions_during_vacations"
+    ],
+    "family_health_influence": "Manages healthcare for children in international schools (vaccination records, school health requirements). May advise aging parents on healthcare decisions. Concerned about family health history (diabetes, hypertension common in Egyptian demographics).",
+    "philanthropic_health_involvement": "May support healthcare initiatives for underprivileged populations through NGOs or corporate social responsibility programs. Mentors younger women on work-life balance and health management."
+  },
+  "annual_calendar": {},
+  "aspirations": {
+    "top_aspirations": [
+      "Expand her business portfolio into real estate development or hospitality\u2014leverage existing networks in New Cairo/Sheikh Zayed to secure prime land before prices escalate further",
+      "Establish a formal mentorship foundation or NGO supporting women entrepreneurs in Egypt, creating institutional legacy beyond personal wealth",
+      "Secure children's future abroad\u2014ensure eldest can study at top UK or US university, potentially with pathway to work visa and residency",
+      "Build a diversified investment portfolio in USD/EUR to hedge against EGP devaluation and inflation erosion of savings",
+      "Acquire a second property in a gated compound (likely New Administrative Capital or upscale Zamalek) as both asset and family retreat"
+    ],
+    "top_worries": [
+      "Currency devaluation and capital controls\u2014EGP weakness makes USD deposits attractive but creates anxiety about repatriation and cross-border fund movement",
+      "Political/economic instability triggering sudden policy shifts affecting business operations, property rights, or ability to move money internationally",
+      "Inflation (24.1%) eroding purchasing power of EGP income despite high nominal salary; international school fees, household staff wages, and imported goods rising faster than income",
+      "Succession planning for business\u2014concern about whether children will have interest/capability to manage enterprises, or if she must sell at unfavorable terms",
+      "Social pressure and security concerns\u2014balancing visible wealth (cars, properties, travel) with kidnapping/robbery risks and social resentment in economically stressed Egypt",
+      "Healthcare access\u2014aging parents' medical needs and uncertainty about quality of Egyptian private healthcare vs. need to travel to Turkey/UAE for specialized treatment"
+    ],
+    "five_year_goal": "Consolidate business operations into a holding company structure; acquire 2\u20133 additional investment properties (likely in New Administrative Capital or premium Zamalek locations); establish USD 500k+ liquid emergency fund in offshore accounts; position eldest child for international university admission; formalize philanthropic work into registered foundation with sustainable funding model",
+    "financial_trajectory": "stable_with_volatility",
+    "attitude_toward_future": "cautiously_optimistic_but_defensive",
+    "context_notes": {
+      "income_reality": "Monthly net ~$3,500\u20135,000 USD equivalent from salary + business dividends; significant portion held in USD/EUR to avoid EGP inflation; property rental income adds 15\u201325% annually",
+      "spending_pressures": "International school fees (AUC, AISM, or similar) \u20a6300k\u2013500k/month per child; household staff (driver, cook, cleaner) \u20a680k\u2013150k/month; imported groceries and dining in Zamalek/New Cairo; seasonal travel to Europe/Gulf; property maintenance on multiple units",
+      "banking_behavior": "Maintains accounts at Banque du Caire, ADIB, or Barclays Egypt; uses private banking services; holds significant USD cash at home or in safe deposit boxes due to capital control anxiety; invests in stocks (EGX30), real estate, and occasionally gold",
+      "cultural_context": "Navigates dual identity\u2014professional cosmopolitan woman fluent in English/French vs. Egyptian social expectations around family, modesty, and women's roles; likely active in women's business associations, charity galas, and international NGOs; may observe Ramadan socially while maintaining secular professional lifestyle",
+      "vulnerability": "Despite high income, exposed to currency risk, political uncertainty, and brain drain pressure (considering emigration for children's future); inflation erodes real purchasing power even at high nominal income; business success tied to political connections and stability"
+    }
+  },
+  "survey_relevant_facts": [
+    "Owns primary residence in New Cairo outright; housing costs represent only 12% of income ($800/month), freeing capital for investments and discretionary spending.",
+    "Generates 30\u201340% of primary income ($3,500/month) from secondary sources: rental income from a second property, investment dividends, and consulting fees\u2014creating income stability despite business volatility.",
+    "Employs full-time domestic staff (housekeeper and nanny), outsourcing household labour to manage dual professional and family responsibilities.",
+    "Spends $1,200/month on children's international school fees\u2014the single largest discretionary expense after housing, reflecting commitment to English-language education and global mobility.",
+    "Maintains private car with driver ($200/month transport budget), avoiding Cairo's congested public transit and using commute time for professional calls and mentoring.",
+    "Holds USD and EUR deposits with private banking relationships, actively managing currency exposure and investment returns outside the Egyptian pound.",
+    "Travels internationally 4\u20136 weeks annually (summer Europe, winter Gulf, occasional business trips to London/Dubai), with family holidays and professional conferences integrated into annual planning.",
+    "Allocates $800/month to savings despite high income\u2014disciplined financial planning reflects long-term wealth-building mindset and investment portfolio management.",
+    "Sends $200/month in remittances (likely to extended family or philanthropic causes), balancing personal wealth accumulation with social obligation.",
+    "Experiences low financial stress (month-end surplus, zero debt) and has discretionary budget of $185/month beyond core expenses, enabling lifestyle flexibility.",
+    "Active in philanthropic board work (women's empowerment or healthcare NGO) 1\u20132 evenings weekly, integrating social impact into professional identity and social calendar.",
+    "Bilingual professional (Arabic and English) with regular consumption of international media (Al Jazeera English, BBC, LinkedIn), positioning her within globally-connected professional networks.",
+    "Hosts dinner parties and networking events 2\u20133 times monthly, using home entertaining as both social practice and professional relationship-building tool.",
+    "Mentors junior female professionals formally (1\u20132 hours weekly) and informally through WhatsApp and LinkedIn, viewing professional development of other women as personal mission."
+  ],
+  "generated_at": "2026-04-02T08:13:25.140571+00:00",
+  "llm_model_used": "claude-haiku-4-5-20251001",
+  "generation_context": {
+    "inflation": 24.1,
+    "unemployment": 6.9,
+    "gini": 0.315,
+    "gdp_growth": 3.8,
+    "consumer_confidence": 38.4
+  },
+  "schema_version": "1.0"
+}

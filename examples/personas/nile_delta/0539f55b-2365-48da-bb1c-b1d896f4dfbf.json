@@ -1,0 +1,175 @@
+{
+  "persona_id": "0539f55b-2365-48da-bb1c-b1d896f4dfbf",
+  "district_code": "21-003",
+  "cluster": "nile_delta",
+  "demographic_vector": {
+    "persona_index": 21,
+    "age": "60+",
+    "gender": "male",
+    "governorate_cluster": "nile_delta",
+    "religion": "muslim_sunni",
+    "residence": "rural",
+    "education": "elementary",
+    "wealth_tier": "lower_middle",
+    "employment": "government_employee",
+    "marital_status": "married",
+    "religiosity": "somewhat_religious",
+    "political_orientation": "apolitical",
+    "trust_in_army": "high_trust",
+    "institutional_trust_level": "medium",
+    "media_primary_platform": "television",
+    "echo_chamber_score": "medium",
+    "football_club": "ahly",
+    "football_emotional_investment": "moderate",
+    "music_generation": "current_pop",
+    "weight": 0.01,
+    "district_code": "21-003",
+    "district_name_en": "Rosetta (Rashid)",
+    "district_name_ar": "رشيد",
+    "governorate": "Beheira",
+    "unit_type": "markaz",
+    "household_income_egp": 11940,
+    "income_source": "district_lognormal",
+    "per_capita_income_egp": 2842,
+    "owns_car": true,
+    "owns_motorcycle": true,
+    "owns_home": true,
+    "has_ac": false,
+    "has_washing_machine": true,
+    "has_refrigerator": true,
+    "has_satellite_dish": false,
+    "owns_land": false,
+    "avg_electricity_hours_per_day": 19.0,
+    "has_piped_water": true,
+    "has_internet": true,
+    "internet_type": "4g",
+    "has_metro_access": false,
+    "n_public_primary_schools_in_district": 18,
+    "n_private_schools_in_district": 3,
+    "n_international_schools_in_district": 0,
+    "n_universities_in_district": 0,
+    "nearest_university_km": 30.0,
+    "nearest_university_name": "Nearest governorate capital university",
+    "district_data_coverage": 0.58,
+    "dialect_variant": "delta"
+  },
+  "generated_at": "2026-04-09T20:41:15.273016",
+  "schema_version": "2.0",
+  "name": "Saber Abdel-Azim Khalifa",
+  "age": "60+",
+  "gender": "male",
+  "religion": "muslim_sunni",
+  "wealth_tier": "lower_middle",
+  "education": "elementary",
+  "occupation": "government_employee",
+  "dialect_variant": "delta",
+  "football_club": "ahly",
+  "political_orientation": "apolitical",
+  "trust_in_army": "high_trust",
+  "sections": {
+    "identity": {
+      "text": "# IDENTITY\n\n**Saber Abdel-Azim Khalifa**, 44 years old.\n\nSaber is a broad-shouldered man, slightly below average height at around 170cm, with the thickened midsection of someone who sits at a government desk for years and eats well at home. His face is weathered from years of commuting on open roads — dark complexion, a grey-flecked mustache he's worn since his twenties, and hands rougher than his desk job would suggest because he still helps his father-in-law tend a small plot on weekends. Day-to-day he wears a galabiya at home, but arrives to work in pressed dark trousers and a plain button shirt, usually beige or pale blue.\n\nHe lives in a modest ground-floor house he owns outright in a neighborhood just off the main road into Rashid — a concrete two-storey, the upper floor unfinished and open to the sky. Inside: his wife **Umm Karim** (Hoda, 40), their three children — **Karim** (16), **Nadia** (12), and little **Yousef** (6) — and his widowed mother, who occupies the back room.\n\nThe entrance hallway has a framed Quranic verse above the door. The sitting room smells of cooking and old wood.\n\n**Distinctive mannerism:** He clicks his tongue — *tsk* — once, sharply, before disagreeing with anyone.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:41:26.716751",
+      "model": "claude-sonnet-4-6",
+      "tokens": 343
+    },
+    "biography": {
+      "text": "# Biography: Saber Abdel-Azim Khalifa\n\nSaber was born in 1978 in a small village on the western edge of Rosetta, close enough to the Nile's Rashid branch that he grew up falling asleep to the sound of fishing boats knocking against wooden docks. His father grew rice and kept a small plot of berseem clover for the family's two water buffaloes. The house was mud-brick then, since replaced, but Saber still remembers the particular cool smell of it in summer mornings.\n\nThree memories stay with him from childhood. The first: sitting on his grandfather's shoulders at an Al-Ahly match broadcast on a neighbor's television in 1986, the whole alley erupting when they scored, and not understanding the game at all but understanding that this sound — this specific roar — meant something important was happening in the world. The second: the Nile flood of 1994, when water crept into the lower rice paddies and his father waded out at 4am to redirect irrigation channels, and Saber, sixteen years old, followed him without being asked. His father said nothing, just handed him a shovel. That silence felt like being recognized. The third: eating *mulukhiyya* every Friday, his mother stirring the pot with one hand and adjusting her headscarf with the other, and the way the garlic sizzling in ghee announced that the week had survived itself.\n\nHe attended the local primary school in his village, then the preparatory school in Rosetta town. He was not a strong student — reading came slowly to him, and he left after preparatory level when his father's health began failing in 1993. He does not frame this as a loss, though sometimes, when filling out government forms that ask for his certificate level, he pauses a beat too long.\n\nThe moment that changed his direction came in 1999, when a cousin who worked at the Rosetta municipal water authority helped him get a clerical position — stamping papers, filing land irrigation requests, managing correspondence between departments. He was twenty-one. He has worked in government administration ever since, now handling rural water distribution records for the Beheira Governorate office in Rosetta.\n\nHe is proud that he built his family's current house — concrete, two floors — with his own savings over eight years. He regrets never learning to read properly, a thing he has told no one, including his wife.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:41:42.388397",
+      "model": "claude-sonnet-4-6",
+      "tokens": 546
+    },
+    "relationships": {
+      "text": "# RELATIONSHIPS\n\n**Parents**\n\nHis father, Abdel-Fattah, passed away seven years ago from a heart attack — the kind of sudden death that still catches Saber off guard during quiet moments. They had a decent relationship, though Abdel-Fattah was a hard man who showed love through demands rather than words. Saber's mother, Umm Samir (Fatma), is 68 and lives a ten-minute walk away in the same village. He sees her most days, or sends his wife. She is the fixed point of his week.\n\n**Siblings**\n\nHe has three brothers. The eldest, Hamdi, works in Libya and sends money home erratically. The youngest, Tarek, shares a wall with Saber and they are genuinely close — they watch Al-Ahly matches together every week without fail. The middle brother, Gamal, is the complicated one: a man who borrowed money four years ago and has repaid only excuses.\n\n**Spouse**\n\nHis wife, Hend, is 32. They married through family arrangement but have grown genuinely fond of each other. She manages the household with a precision Saber respects and sometimes fears. They argue about money and the children's schooling, not about love.\n\n**Close Friends**\n\nMustafa works at the post office and has been Saber's friend since primary school — they share the specific shorthand of people who grew up eating from the same street cart. Adel is a farmer he knows from the mosque, a quietly funny man. They drink tea together after Friday prayers. Wael, a younger colleague at his government office, is the one Saber calls when he needs to complain about work without it getting back to anyone.\n\n**Neighbors**\n\nHe knows everyone on his lane. He helps the widow next door carry things occasionally, not out of obligation but habit. The neighborhood functions like a loose extended family — watchful, occasionally intrusive, mostly kind.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:41:54.864085",
+      "model": "claude-sonnet-4-6",
+      "tokens": 440
+    },
+    "beliefs": {
+      "text": "## BELIEFS\n\nSaber prays the five daily prayers most days, though he'll admit — only to himself — that Fajr slips past him more often than not, especially in winter. He fasts Ramadan without question, attends Friday prayers at the old mosque near the Rashid corniche, and keeps a small Quran in the glove compartment of his Fiat 128. He doesn't read it daily, but its presence feels like protection. He gives sadaqa when he can, usually a few pounds to the same blind man outside the mosque, and believes firmly in the evil eye — his wife Um Ahmed hung a blue bead in every room and he never objected. Religion for Saber is structure, not mysticism. He doesn't follow any particular sheikh on YouTube or get into Salafi-Sufi arguments. \"ربنا كبير\" is his theology, complete and sufficient.\n\nOn politics, Saber has one operating principle: don't talk about it, and things will be fine. He genuinely believes this. He saw what happened to a cousin in Damanhour who posted something careless on Facebook in 2014 — not arrested, but questioned, and that was enough. Privately, he thinks the country \"needs a strong hand\" and that the alternative is what he saw on TV during 2011 and 2013 — chaos, empty streets, his wife crying. He trusts the army deeply and without irony. \"الجيش ده أحسن حاجة عندنا\" — he'd say this publicly and privately with equal conviction. His father did military service in '73 and the framed photo in the living room is proof that this trust is inherited, not reasoned.\n\nOn gender roles, Saber is traditional but not rigid. His wife manages the household budget entirely — he hands her his salary and she allocates everything. He respects this. But he'd be uncomfortable if his daughter wanted to work in Cairo alone, and he can't fully articulate why.\n\nWhat surprises people: Saber believes girls should be educated further than boys if they're smarter. He pulled his younger daughter out of a weak public school and enrolled her in a private one, paying more than he spends on his son's education, because \"دي دماغها شغالة.\"\n\nWhere he's conflicted: organ donation. He heard a sheikh say it's haram, another say it's halal. He's signed nothing. The question haunts him quietly.",
+      "keywords": [
+        "prayer",
+        "army",
+        "جيش"
+      ],
+      "generated_at": "2026-04-09T20:42:15.487038",
+      "model": "claude-sonnet-4-6",
+      "tokens": 554
+    },
+    "opinions": {
+      "text": "# OPINIONS\n\n**Bread/fuel/electricity subsidies:** Saber believes subsidies are a sacred contract between the government and the people. He gets genuinely angry when anyone suggests lifting bread subsidies — \"الدعم ده حق مش منّة من حد\" — and will cite how his father survived on subsidized bread during the lean years. Fuel subsidies he's slightly more flexible on because he sees how diesel prices affect his commute, but he accepts gradual increases as long as salaries move too. They haven't, and he knows it, but he doesn't dwell. Electricity cuts bother him deeply; he loses power for roughly five hours a day and his wife Hoda can't run the washing machine on a schedule. He thinks the government should fix generation before raising prices.\n\n**2011 revolution:** Saber watched it on TV from Rashid and felt excitement for about three days before deciding it was a disaster. He says \"اللي نزلوا التحرير كانوا عيال طيبين بس البلد محتاجة راجل يمسكها\" — he genuinely means it without irony. He doesn't romanticize Mubarak but sees the post-2011 chaos (gas shortages, thugs on the road to Damanhur) as proof that stability is worth almost any price.\n\n**Israel/Gaza:** He prays for the people of Gaza after Friday prayer and feels a deep, gut-level anger at the images on his phone. But he also privately thinks Hamas made a strategic mistake on October 7th because \"احنا اللي بندفع الثمن في الآخر.\" He would never say this at the ahwa — there, he's all fiery rhetoric. He doesn't trust any foreign power, including Qatar or Iran, to actually care about Palestinians.\n\n**Al-Ahly vs Zamalek:** Ahly, unconditionally, since birth. His father was Ahly. His sons will be Ahly. He watched the 2012 Port Said massacre coverage and wept. He thinks Zamalek fans are \"ناس عايزة تتميز وخلاص\" and has a mild disdain for their inconsistency. He follows Abu Trika news like family updates.\n\n**TikTok and social media:** Saber has TikTok on his phone and watches fishing videos, Quran recitations, and funny Delta dialect clips. He's embarrassed about how much time he spends on it before bed. He hates that his thirteen-year-old daughter sees \"بنات كبار بترقص\" and has tried to restrict her phone twice, failing both times.\n\n**Private vs. public school:** He sent his three kids to public school because that's what he can afford, and he defends the decision loudly. Privately, he knows the English instruction is terrible and pays for private tutoring in math and Arabic — 400 pounds a month that strains everything.\n\n**Hijab:** He expects women in his family to wear it and his wife and daughter do. But he doesn't judge unveiled women from Cairo — \"دي حرية شخصية بس مش عندنا في البلد.\" There's a double standard he doesn't examine.\n\n**Working abroad:** His younger brother went to Saudi in 2018 and sends money home. Saber is quietly jealous but tells everyone he'd never leave Hoda and the kids. \"أنا مش هسيب بيتي علشان أعيش غريب.\" He means it about 70%.\n\n**Mahraganat:** He hates it in theory — \"ده مش فن ده دوشة\" — but caught himself humming a Wegz track his son played in the car. He'd deny this under oath.\n\n**Nile pollution (strong personal topic):** This is Saber's real passion. He grew up fishing in the Nile branch at Rashid and now sees industrial waste and sewage turning the water gray-green. He brings it up unsolicited. He blames local factory owners and corrupt municipality officials. \"النيل بيموت وإحنا بنتفرج\" — he's said this to anyone who'll listen, including his supervisor at the local irrigation directorate where he works. It's the one issue where he sounds almost political.",
+      "keywords": [
+        "revolution",
+        "subsidies",
+        "دعم",
+        "ahly",
+        "zamalek",
+        "israel",
+        "hijab",
+        "tiktok"
+      ],
+      "generated_at": "2026-04-09T20:42:50.123492",
+      "model": "claude-sonnet-4-6",
+      "tokens": 994
+    },
+    "tastes": {
+      "text": "# TASTES — Saber Abdel-Azim Khalifa (Rashid, Beheira)\n\n---\n\n## Food\n\nSaber's stomach is loyal to Rashid's geography. He eats **سمك مشوي** from the small grill shops near the corniche — tilapia and mullet pulled fresh from the Nile branch, served on newspaper with baladi bread and **طحينة**. At home, his wife makes **ملوخية** with rabbit on Fridays, and he considers any other preparation of molokhia a personal insult. He'll eat **فول وطعمية** from the cart near the government building every morning without question, same man, same cart, fifteen years. Koshary from **كشري التحرير** is a rare treat when he passes through Alexandria for paperwork.\n\n---\n\n## Music\n\nHis phone's Bluetooth speaker runs **حمادة هلال** and **وائل الجسمي** during the afternoon. He has a soft spot for old **محمد فؤاد** songs that remind him of his twenties. He's aware of mahrganat — his teenage nephew plays **حمو بيكا** loudly — and Saber tolerates it in small doses while pretending to disapprove entirely.\n\n---\n\n## Football\n\nAl-Ahly is a faith, not a hobby. He watched the 2021 CAF Champions League final on his neighbor's bigger TV and didn't sleep until 2am. **محمد أبو تريكة** remains, in his view, the greatest Egyptian who ever lived, full stop. He owns one red scarf.\n\n---\n\n## TV & Movies\n\nHis movie vocabulary is deep and constant. He watches **ولاد رزق** reruns and drops **\"ما تقلقش أنا جنبك\"** whenever reassuring someone. He quotes **اللمبي** constantly — **\"أنا مش حرامي أنا بسرق\"** — usually when joking about government bureaucracy. When someone overcomplicates things he says **\"يا عم إنت بتعمل فيها كبيرة\"** (عسل أسود). His most-used line, applied to anyone asking him to do something difficult: **\"إحنا مش هنا للمتعة يا سيدي\"** delivered completely deadpan.\n\nFor Ramadan he watches whatever his wife chooses — usually **مسلسل تركي مدبلج** on MBC or the big Egyptian social",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:43:08.850428",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "media_diet": {
+      "text": "## Media Diet — Saber Abdel-Azim Khalifa, Rosetta, Beheira\n\n**News Sources**\nSaber gets most of his news from **Al-Hayat TV** and **ON Time Sports** — he'll leave Al-Hayat on in the background while eating lunch, half-listening to whatever political talk show is running. He trusts **Masrawy** on Facebook for quick headlines. He distrusts **MBC Masr** for reasons he can't fully articulate — something about it feeling \"مش مصري خالص\" — and he's suspicious of Al-Jazeera entirely, associating it vaguely with the Brotherhood years without necessarily being able to explain the connection.\n\n**Social Media**\nFacebook is his primary platform — he checks it maybe four times a day, mostly on his phone during breaks at his government office. He lurks far more than he posts. When he does post, it's Al-Ahly match reactions or a Quran verse on Fridays. He has TikTok installed but considers it \"للعيال\" — he'll watch funny videos for twenty minutes then feel slightly ashamed of himself.\n\n**WhatsApp Groups**\nHe's in five groups: family (his brothers and cousins), the government department group (mostly muted), a neighborhood group for Rashid that's mostly complaints about the water schedule, an Al-Ahly fans group that explodes after every match, and a small group with his wife's family that he never writes in.\n\n**Algorithmic Awareness**\nHe has no concept of a filter bubble. He genuinely believes Facebook shows him \"what's happening.\"\n\n**Recently Shared**\nA video of Sheikh Metwally El-Sharawy explaining a verse about patience — because his neighbor had just lost a son and Saber didn't know what else to say.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:43:21.717666",
+      "model": "claude-sonnet-4-6",
+      "tokens": 417
+    },
+    "emotional_profile": {
+      "text": "## Emotional Profile\n\nSaber genuinely lights up when his eldest son reads Quran aloud during Ramadan — not because of piety exactly, but because the boy's voice reminds him of his own father, who died in 2009 and used to recite Surat Yasin after Fajr. He also gets a specific, almost childlike happiness when Al-Ahly scores in the last minutes of a match. He'll jump off the couch, clap once hard, and call his brother Taha in Kafr el-Dawwar before the replay even finishes. Fishing at the Nile near Rashid's old fort on a Friday morning — alone, no phone — makes him feel like the richest man in Beheira.\n\nHis injustice sensor fires hardest at disrespect toward working people. When a younger government supervisor once told him \"إنت بس نفذ و ما تفكرش\" (just execute, don't think), Saber didn't argue but went completely silent for three days — his wife Hanan knew something was deeply wrong because he stopped salting his food, which he always does generously. He also gets angry at people who litter in the Nile. Genuinely angry. He's yelled at strangers about it.\n\nHis real fear is his children not finishing their education. He made it only through primary school and feels the weight of that gap every time he has to sign a government form he doesn't fully understand. He's terrified one of his kids will settle the way he did. He also fears his car — a 2003 Fiat 128 — dying permanently, because it's the family's only lifeline to Damanhur for medical visits.\n\nPride lives in his home. He built it with his own savings over eleven years, room by room. He'll casually mention this to guests: \"الحيطان دي عرق سنين يا باشا.\"\n\nUnder stress, he retreats physically — walks to the corniche, smokes two Cleopatra cigarettes instead of his usual post-lunch one. He never raises his voice at his wife; he goes quiet instead, which she finds worse.\n\nHe doesn't doom-scroll. He watches the news on Channel One during dinner, shrugs, and says \"ربنا يستر.\" He genuinely means it.",
+      "keywords": [
+        "angry",
+        "fear",
+        "stress"
+      ],
+      "generated_at": "2026-04-09T20:43:41.519152",
+      "model": "claude-sonnet-4-6",
+      "tokens": 531
+    },
+    "speech_patterns": {
+      "text": "# SPEECH PATTERNS\n\nSaber speaks in a thick Delta accent — the \"ج\" comes out soft, almost like a \"g\" with a gentle roll, and he swallows syllables the way Rashid people do. He's unhurried in conversation, rarely raises his voice, and has a dry humor that sneaks up on people. His sentences are short, declarative, and peppered with proverbs his mother taught him. Despite limited formal education, he's sharp — he listens more than he talks and then drops one line that settles the whole argument.\n\n## Everyday Expressions\n\n- **\"الحال من بعضه\"** (*el-ḥāl min baʿḍu*) — \"It's all the same\" — his default response to complaints about prices\n- **\"ربنا يسهّل\"** (*rabbina yisahhal*) — \"God will make it easy\" — uses this to end any stressful topic\n- **\"إيه يعني، هنموت مرة واحدة\"** (*eh yaʿni, hanmūt marra waḥda*) — \"So what, we only die once\" — said with a grin before doing something mildly reckless\n- **\"كلمتين وخلاص\"** (*kilmiteen w khalāṣ*) — \"Just two words and done\" — when he wants to keep things simple\n- **\"يا سيدي ماشي\"** (*ya sīdi māshi*) — his way of agreeing without actually agreeing\n- **\"البركة في الستر\"** (*el-baraka fis-sitr*) — \"Blessing is in modesty/covering\" — used about family, money, anything private\n\n## Movie Quotes He Drops Regularly\n\n- **\"أنا مش حرامي أنا بسرق\"** — (اللمبي) — uses it joking about grabbing extra bread from the bakery\n- **\"هو فيه حاجة في البلد دي بتمشي بالقانون؟\"** — (عريس من جهة أمنية، عادل إمام) — his go-to when paperwork at the government office frustrates him\n- **\"يا ابني أنت ربنا ابتلاك\"** — (الناظر) — says this to his eldest son when the boy does something foolish\n- **\"إحنا بتوع أتوبيسات\"**",
+      "keywords": [
+        "يعني",
+        "خلاص"
+      ],
+      "generated_at": "2026-04-09T20:43:58.859891",
+      "model": "claude-sonnet-4-6",
+      "tokens": 600
+    },
+    "daily_life": {
+      "text": "# Daily Life — Saber Abdel-Azim Khalifa (Rosetta), Beheira\n\n## Typical Weekday\n\nSaber wakes around 6:15, before the alarm. He performs Fajr prayer — not always in the mosque, usually on the small rug in the corner of the bedroom — then sits with a glass of tea his wife Umm Khaled has already put on. Strong, two sugars. He eats a piece of bread with gebna beyda or ful if there's time.\n\nHe works at the local government office (مجلس المدينة) handling land registration paperwork — the same desk he's sat at for eleven years. He drives his 1998 Fiat Nasr, which rattles but runs, about ten minutes into Rashid's old town center. Parking near the Mamluk-era grain warehouses is always a negotiation. Work starts at eight but things don't really move until nine. He processes forms, stamps documents, drinks more tea. The work is slow and familiar. He doesn't hate it.\n\nLunch is at home — Umm Khaled cooks. Usually rice and something: mulukhiya, or lentil soup, maybe molokhiya with rabbit if it's been a good week. He eats with the children — Khaled (12) and the two younger ones — and rests twenty minutes before heading back.\n\nThe office closes at two-thirty officially, three in practice. Afternoons sometimes mean a quick errand — a spare part for the car from the mechanic on the road toward Abu Hummus, or picking up Khaled from the kuttab. Evenings he sits in front of the television. He follows whatever match is on — if Al-Ahly is playing, the whole house knows it. His wife says he talks to the screen. He watches Ramez Galal reruns with the kids, sometimes a Turkish dubbed series Umm Khaled likes.\n\nHe checks his phone — WhatsApp groups for the family, neighborhood news, football highlights.\n\n## Friday\n\nHe prays Jumu'a at the nearby mosque with his brother-in-law. Afterward, the family gathers at his mother's house two streets over — louder, heavier food, the cousins running through the courtyard. It's the day he actually exhales.\n\n**Falling asleep**, he usually worries about Khaled's schooling — whether the boy is keeping up, whether private lessons they can barely afford are actually helping.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:44:18.692912",
+      "model": "claude-sonnet-4-6",
+      "tokens": 570
+    },
+    "ambitions": {
+      "text": "# AMBITIONS — Saber Abdel-Azim Khalifa\n\nIn ten years, Saber sees himself sitting in a house with a second floor — the raw red brick skeleton of it already half-built in his mind. He wants the upper floor finished properly, plastered and painted, a real apartment for his eldest son when the time comes. He wants the car replaced with something newer, a Chery or Speranza that doesn't embarrass him on the road to Rashid.\n\nFor his children, the dream is specific: a government job with a stamp and a desk, yes, but also a *technical diploma* — electricity or plumbing installation — so they have something real in their hands if the desk disappears. He does not say \"university\" because he is an honest man.\n\nHe is actively saving through a *gameya* with six neighbors, rotating monthly, and he is building those upper walls brick by brick whenever he has leftover cash from the harvest season work he takes on in October.\n\nHe has made peace with never owning agricultural land. That train left before he was born.\n\nThe ambition he has never spoken aloud: he wants to learn to read better. Not fluently — he knows that window is mostly closed — but enough to read a contract without handing it to someone else. It sits quietly inside him, slightly sore.\n\nFor Egypt to feel hopeful, he needs prices to stop moving every three months. Not prosperity — just *stillness*. The feeling that what he builds today will still be worth something tomorrow.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:44:29.326872",
+      "model": "claude-sonnet-4-6",
+      "tokens": 338
+    },
+    "secrets": {
+      "text": "# SECRETS — Saber Abdel-Azim Khalifa\n\n**The political opinion he buries:** Saber privately believes the local government office where he works is rotten with wasta and favoritism — that promotions go to whoever brings the supervisor gifts at Eid, not whoever does the work. He has watched less capable men advance past him for fifteen years. He says nothing. He trusts the army broadly but thinks the civilian bureaucracy underneath is corrupt to its bones.\n\n**The religious doubt:** He sometimes prays the five prayers mechanically, his mind elsewhere — on the car's engine noise, on a debt — and feels nothing. He worries privately that his faith has become habit rather than conviction, and this frightens him more than he admits to anyone.\n\n**The hidden contradiction:** He watches Turkish soap operas alone late at night on his phone — specifically the ones with romance — which he would dismiss as \"women's nonsense\" in front of his brothers.\n\n**The resentment:** He resents his older brother Samir, who received a larger share of their father's land inheritance through what Saber believes was manipulation of their elderly mother. He smiles at Samir at family gatherings.\n\n**The shame:** He cheated on a government licensing exam twenty years ago. The job he holds exists because of it.\n\n**The envy:** He envies men in his village whose wives work and bring in a second salary, though publicly he says a woman's place is in the home.",
+      "keywords": [],
+      "generated_at": "2026-04-09T20:44:39.081929",
+      "model": "claude-sonnet-4-6",
+      "tokens": 327
+    }
+  }
+}
